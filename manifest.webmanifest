@@ -1,0 +1,16 @@
+{
+  "name": "Datactu, une donnée par jour",
+  "short_name": "Datactu",
+  "description": "Une donnée publique par jour, en une dataviz interactive.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7ecda",
+  "theme_color": "#ff6a3d",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

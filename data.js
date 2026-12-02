@@ -1,0 +1,82 @@
+/* Datactu : une entrée par jour, la plus récente en premier.
+   field = [couleur de fond jour, couleur de fond nuit] du thème. */
+var BIRTHS=[904698,902039,877459,872946,877093,883726,916370,911161,888764,832066,774546,747181,770196,761004,782438,826055,831004,823260,775441,787429,796138,805543,795790,800560,796101,793071,790078,774755,741306,740774,759058,764028,757384,767906,775796,807405,803234,792745,793044,799361,806822,829352,818705,828404,824641,832799,823394,821047,811510,818565,798948,783640,769553,758590,753383,735196,742052,725997,677803,660787,645000];
+var DEATHS=[552757,538864,551852,562370,582481,551304,562613,558500,567389,560763,568378,565168,544046,554729,549388,554958,562428,550724,567755,550259,560393,554738,535389,532527,537527,534386,532887,529814,540533,528121,540313,544604,539267,543409,547266,540601,541029,545241,562467,519470,538081,526920,531162,542575,548541,551218,545057,569868,569236,559293,593680,593865,606274,609648,613243,668922,661585,675122,639269,643168,651000];
+if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique incomplète");
+
+window.DAYS=[
+{
+  date:"2026-12-02",
+  kind:"duel",
+  theme:"Société",field:["#ff6a3d","#8a2a12"],
+  src:["Insee","état civil"],
+  title:"Plus de décès que de naissances",
+  lede:"En 2025, la France a enregistré 6 000 décès de plus que de naissances.",
+  card:"Solde naturel 2025 : −6 000",
+  ig:{ro:[["645 000","naissances"],["651 000","décès"],["−6 000","solde naturel"]],chartCaption:"Naissances et décès en France, chaque année depuis 1965.",big:"−6 000",bigLabel:"C'est l'écart entre naissances et décès en France en 2025. Une première depuis 1945.",why:"Ce n'est pas un pic de décès qui fait basculer la courbe, c'est la chute des naissances : 832 799 en 2010, 645 000 en 2025. La fécondité tombe à 1,56 enfant par femme."},
+  data:{start:1965,a:BIRTHS,b:DEATHS,aName:"Naissances",bName:"Décès",break:2014,breakNote:"Mayotte incluse",prov:2025,diffName:"solde naturel",note:"croisement"},
+  prose:[
+    "En 2025, 645 000 bébés sont nés en France et 651 000 personnes sont mortes. L'écart entre les deux, le solde naturel, tombe à −6 000 : c'est la première fois depuis la fin de la Seconde Guerre mondiale qu'il passe sous zéro. En France métropolitaine, le seuil avait déjà été franchi en 2024.",
+    "Ce n'est pas une vague de décès qui fait basculer la courbe. Les décès montent doucement depuis le début des années 2010, à mesure que les générations nombreuses de l'après-guerre vieillissent. Le vrai moteur, c'est la chute des naissances : 832 799 en 2010, 645 000 en 2025, soit près de 190 000 bébés de moins chaque année en quinze ans.",
+    "La fécondité suit la même pente. Elle tombe à 1,56 enfant par femme en 2025, contre 1,61 en 2024, son niveau le plus bas depuis la fin de la Première Guerre mondiale.",
+    "La population continue malgré tout d'augmenter : environ 69,1 millions d'habitants au 1er janvier 2026, soit +0,25 % en un an. Cette hausse vient uniquement du solde migratoire, estimé à +176 000 personnes. Dans ses projections, l'Insee anticipe qu'à partir de 2037 il ne suffira plus à compenser le déficit naturel, et que la population commencera alors à baisser."
+  ],
+  sources:[
+    {t:"Insee Première n° 2087, Bilan démographique 2025",u:"https://www.insee.fr/fr/statistiques/8719824",d:"janvier 2026"},
+    {t:"Insee, Bilan démographique 2025, chiffres détaillés",u:"https://www.insee.fr/fr/statistiques/8721209",d:"13 janvier 2026"},
+    {t:"Vidal, synthèse du bilan Insee",u:"https://www.vidal.fr/actualites/37334-la-baisse-des-naissances-s-est-poursuivie-en-2025-en-france-les-deces-sont-desormais-plus-nombreux-insee.html",d:"recoupement"},
+    {t:"Insee, Démographie : évolutions récentes et à venir (projections)",u:"https://www.insee.fr/fr/statistiques/8996934",d:"2026"}
+  ],
+  caveat:"Chiffres 2025 provisoires. De 1965 à 2013 : France hors Mayotte ; à partir de 2014 : France entière, d'où le léger saut sur la courbe."
+},
+{
+  date:"2026-12-01",
+  kind:"bars",
+  theme:"Transports",field:["#ffd23f","#6e5600"],
+  src:["RATP","trafic annuel entrant par station"],
+  title:"Saint-Lazare, première porte du métro",
+  lede:"48,6 millions d'entrées en 2025, juste devant la Gare du Nord.",
+  card:"Saint-Lazare : 48,6 M d'entrées",
+  ig:{ro:[["48,6 M","Saint-Lazare"],["47,9 M","Gare du Nord"],["+18 %","Gare de Lyon"]],chartCaption:"Les 10 stations de métro les plus fréquentées en 2025, en millions d'entrées.",big:"48,6 M",bigLabel:"C'est le nombre d'entrées à la station Gare Saint-Lazare en 2025, la plus fréquentée du métro.",why:"Gare de Lyon signe la plus forte hausse du top 10 : de 34,6 à 40,7 millions d'entrées en un an, soit +18 %. La Défense est la seule à reculer."},
+  data:{unit:"millions d'entrées",unitShort:"M",legend:["Première station","Autres stations"],extra:{v:"+17,6 %",l:"Gare de Lyon en un an"},years:["2024","2025"],rows:[
+    ["Gare Saint-Lazare",47.4,48.6],["Gare du Nord",47.0,47.9],["Gare de Lyon",34.6,40.7],["Montparnasse-Bienvenüe",29.3,32.9],["Gare de l'Est",20.6,20.9],["Les Halles",17.2,18.1],["République",15.9,16.6],["Bibliothèque F. Mitterrand",14.6,16.6],["Châtelet",12.7,13.6],["La Défense",14.6,13.5]
+  ]},
+  prose:[
+    "Chaque année, la RATP compte les voyageurs qui entrent dans chaque station, depuis la rue ou depuis le réseau SNCF. En 2025, Gare Saint-Lazare reste en tête avec 48,6 millions d'entrées, juste devant Gare du Nord (47,9 millions). Les deux stations étaient déjà au coude-à-coude en 2024, à 47,4 et 47,0 millions.",
+    "Le haut du classement est occupé par les grandes gares : Saint-Lazare, Nord, Lyon, Montparnasse-Bienvenüe et Est prennent les cinq premières places. Les voyageurs qui y descendent d'un train de banlieue ou de grande ligne et passent ensuite dans le métro sont comptés comme entrants.",
+    "La plus forte progression du top 10 est à Gare de Lyon : de 34,6 à 40,7 millions d'entrées, soit +18 % en un an. Bibliothèque François-Mitterrand gagne 2 millions d'entrées et rejoint République à 16,6 millions. La Défense est la seule station du classement à reculer, de 14,6 à 13,5 millions.",
+    "Sur l'ensemble du réseau, la fréquentation du métro en 2025 dépasse de 1,1 % son niveau d'avant le Covid, selon le bilan des déplacements de la Ville de Paris."
+  ],
+  sources:[
+    {t:"Ville de Paris, bilan des déplacements 2025 : transports en commun (source RATP)",u:"https://cdn.paris.fr/paris/2026/07/15/paris_ra2025-transports-en-commun-7-pages-06-07-copie-k95i.pdf",d:"juillet 2026"},
+    {t:"Ville de Paris, bilan des déplacements 2024 (Saint-Lazare à 47,4 M)",u:"https://cdn.paris.fr/paris/2025/09/05/paris_ra2024-transports-en-commun-7-pages-04-09-copie-t2Hg.pdf",d:"septembre 2025"},
+    {t:"RATP, trafic annuel entrant par station (open data)",u:"https://data.ratp.fr/explore/dataset/trafic-annuel-entrant-par-station-du-reseau-ferre-2019/",d:"série"}
+  ],
+  caveat:"Les voyageurs en correspondance ne sont pas comptés : une station de passage comme Châtelet paraît donc plus calme qu'elle ne l'est."
+},
+{
+  date:"2026-11-30",
+  kind:"strip",
+  theme:"Travail",field:["#8fd3ff","#14435f"],
+  src:["OCDE","heures travaillées par travailleur"],
+  title:"1 498 heures de travail par an",
+  lede:"C'est la moyenne d'un travailleur en France, selon l'OCDE.",
+  card:"France : 1 498 h par an",
+  ig:{ro:[["1 498 h","France"],["1 332 h","Allemagne"],["1 800 h","États-Unis"]],chartCaption:"Heures travaillées par an et par travailleur, pays de l'OCDE.",big:"1 498 h",bigLabel:"C'est le temps de travail annuel moyen d'un travailleur en France, temps partiels compris.",why:"Moins qu'aux États-Unis (1 800 h), plus qu'en Allemagne (1 332 h). Mais rapporté à toute la population, la France passe derrière : environ 666 heures par habitant contre 724."},
+  data:{unit:"heures par an et par travailleur",years:["2000","Dernière donnée"],min:1250,max:2450,focus:["France","Allemagne","États-Unis","Mexique"],highlight:"France",readout:["France","Allemagne","États-Unis"],unitShort:"h",avgLabel:"moyenne OCDE",othersLabel:"Autres pays de l'OCDE",avg:[1825,1736],rows:[
+    ["Australie",1852,1633],["Autriche",1675,1442],["Belgique",1589,1586],["Canada",1787,1687],["Chili",2263,1912],["Costa Rica",2362,2183],["Tchéquie",1900,1824],["Danemark",1466,1369],["Estonie",1884,1610],["Finlande",1650,1492],["France",1558,1498],["Allemagne",1466,1332],["Grèce",1998,1874],["Hongrie",1932,1671],["Islande",1696,1421],["Irlande",1933,1639],["Israël",2033,1870],["Italie",1850,1716],["Japon",1821,1598],["Corée du Sud",null,1833],["Lettonie",1728,1588],["Lituanie",1630,1673],["Luxembourg",1602,1459],["Mexique",2174,2205],["Pays-Bas",1464,1436],["Nouvelle-Zélande",1836,1723],["Norvège",1457,1386],["Pologne",1869,1776],["Portugal",1770,1764],["Slovaquie",1816,1619],["Slovénie",1710,1599],["Espagne",1753,1633],["Suède",1486,1421],["Suisse",1713,1512],["Royaume-Uni",1558,1533],["États-Unis",1832,1800]
+  ]},
+  prose:[
+    "Un travailleur en France fait en moyenne 1 498 heures par an. Le calcul de l'OCDE divise toutes les heures réellement travaillées par le nombre de personnes en emploi, salariés comme indépendants, temps partiels compris. Les congés, les jours fériés et les arrêts maladie sont donc déduits.",
+    "Avec ce chiffre, la France est en dessous de la moyenne de l'OCDE (1 736 heures) et des États-Unis (1 800 heures), mais au-dessus de l'Allemagne (1 332 heures), où le temps partiel est très répandu. En haut du classement, on trouve le Mexique (2 205 heures) et le Costa Rica (2 183 heures).",
+    "Depuis 2000, le temps de travail moyen a baissé dans presque tous les pays de l'OCDE : 1 558 heures à l'époque en France, 1 825 heures en moyenne dans l'OCDE. Seuls le Mexique et la Lituanie travaillent davantage aujourd'hui qu'en 2000.",
+    "Rapporté à toute la population, le classement s'inverse : environ 666 heures par habitant en France, contre 724 en Allemagne, parce qu'une plus grande part de la population allemande est en emploi. Et à temps complet, les salariés allemands travaillent plus que les Français : 1 790 heures contre 1 673 en 2023."
+  ],
+  sources:[
+    {t:"OCDE, indicateur « Hours worked »",u:"https://www.oecd.org/en/data/indicators/hours-worked.html",d:"série"},
+    {t:"Compilation des séries OCDE par pays (Wikipédia)",u:"https://en.wikipedia.org/wiki/List_of_countries_by_average_annual_labor_hours",d:"recoupement"},
+    {t:"Public Sénat, heures par habitant France / Allemagne",u:"https://www.publicsenat.fr/actualites/emploi/budget-2026-les-francais-travaillent-ils-vraiment-100-heures-de-moins-que-les-allemands-comme-laffirme-amelie-de-montchalin",d:"recoupement"}
+  ],
+  caveat:"L'OCDE prévient que ces séries servent surtout à suivre un pays dans le temps : les méthodes nationales diffèrent, les écarts entre pays sont des ordres de grandeur. Pas de donnée 2000 pour la Corée du Sud."
+}
+];
