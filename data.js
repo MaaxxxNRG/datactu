@@ -6,6 +6,32 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+  date:"2026-12-03",
+  kind:"bars",
+  theme:"Politique",field:["#a9b8ff","#232f6b"],
+  src:["PLF 2027","crédits de paiement par mission du budget général"],
+  title:"Défense : +6,7 milliards au projet 2027",
+  lede:"Le projet de budget 2027 lui accorde 73,2 milliards d'euros.",
+  card:"PLF 2027 : Défense +6,7 Md€",
+  ig:{ro:[["73,2 Md€","Défense en 2027"],["90,9 Md€","Enseignement scolaire"],["+14,1 Md€","Engagements financiers"]],chartCaption:"Les 10 plus grosses missions du projet de budget 2027, en milliards d'euros.",big:"+10 %",bigLabel:"C'est la hausse des crédits de la Défense dans le projet de budget 2027 : de 66,5 à 73,2 milliards d'euros.",why:"Seule la mission Engagements financiers de l'État, qui porte la charge de la dette, augmente davantage : +14,1 milliards. Travail et emploi recule de 2 milliards. Ce sont des propositions du Gouvernement, encore en débat au Parlement."},
+  data:{unit:"milliards d'euros",unitShort:"Md€",legend:["Première mission","Autres missions"],extra:{v:"+6,7 Md€",l:"Défense en un an"},years:["2026 (voté)","2027 (projet)"],rows:[
+    ["Enseignement scolaire",89.62,90.86],["Engagements financiers",60.34,74.45],["Défense",66.48,73.15],["Solidarité, insertion",31.28,32.19],["Recherche, ens. supérieur",31.63,32.05],["Sécurités",25.84,26.64],["Écologie et mobilités",22.76,23.41],["Cohésion des territoires",22.49,22.51],["Travail et emploi",20.82,18.85],["Justice",12.97,13.43]
+  ]},
+  prose:[
+    "Le projet de loi de finances pour 2027, déposé le 1er octobre 2026, prévoit 73,2 milliards d'euros de crédits de paiement pour la mission Défense, contre 66,5 milliards dans la loi de finances 2026. C'est 6,7 milliards de plus, soit une hausse de 10 % en un an.",
+    "Au total, les dépenses du budget général passeraient de 452,7 à 474,9 milliards d'euros. Enseignement scolaire reste la première mission, à 90,9 milliards (+1,2 milliard). Le texte n'est pas adopté : le 4 novembre 2026, l'Assemblée nationale a rejeté sa première partie, consacrée aux recettes, par 458 voix contre 0 et 2 abstentions (scrutin n° 9759). Le projet est donc rejeté en première lecture et le Sénat l'examine dans sa version initiale.",
+    "La plus forte hausse ne concerne pas la Défense, mais la mission Engagements financiers de l'État, qui porte la charge de la dette : de 60,3 à 74,5 milliards, soit +14,1 milliards. La commission des finances du Sénat relie la progression de la charge de la dette à la fois à l'augmentation de l'encours et à la remontée des taux. À l'inverse, la mission Travail, emploi et administration des ministères sociaux recule de 20,8 à 18,9 milliards.",
+    "Ces montants restent des propositions du Gouvernement : ils peuvent changer au fil du débat parlementaire. Ils sont exprimés en euros courants, sans correction de l'inflation. Les remboursements et dégrèvements d'impôts (144,5 milliards), qui sont des restitutions aux contribuables, ne figurent pas dans ce classement."
+  ],
+  sources:[
+    {t:"Projet de loi de finances pour 2027 (n° 3210), tableau de comparaison par mission",u:"https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf",d:"1er octobre 2026"},
+    {t:"Assemblée nationale, scrutin n° 9759 sur la première partie du PLF 2027",u:"https://www.assemblee-nationale.fr/dyn/17/scrutins/9759",d:"4 novembre 2026"},
+    {t:"Sénat, rapport sur la mission Engagements financiers de l'État (PLF 2027)",u:"https://www.senat.fr/rap/l26-156-313/l26-156-3132.html",d:"novembre 2026"},
+    {t:"DépensesPubliques.fr, budget de l'État 2027 par mission",u:"https://depensespubliques.fr/budget-etat",d:"recoupement"}
+  ],
+  caveat:"Crédits de paiement en euros courants, hors remboursements et dégrèvements ; intitulés de missions abrégés. Certaines missions changent de périmètre entre 2026 et 2027 : l'écart mêle alors hausse des crédits et transferts."
+},
+{
   date:"2026-12-02",
   kind:"duel",
   theme:"Société",field:["#ff6a3d","#8a2a12"],
