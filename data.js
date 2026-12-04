@@ -6,6 +6,32 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+  date:"2026-12-04",
+  kind:"bars",
+  theme:"Environnement",field:["#7ee08a","#1d5b2a"],
+  src:["RTE","Bilan électrique 2025, échanges aux frontières"],
+  title:"La France exporte un record d'électricité",
+  lede:"En 2025, son solde exportateur atteint 92,3 térawattheures.",
+  card:"Électricité : export record 92,3 TWh",
+  ig:{ro:[["92,3 TWh","solde exportateur 2025"],["26,2 TWh","vers l'Italie"],["0,2 TWh","avec l'Espagne"]],chartCaption:"Solde net des échanges d'électricité de la France par frontière, en TWh, 2024 et 2025.",big:"92,3",bigLabel:"En térawattheures, c'est le solde exportateur d'électricité de la France en 2025. Un record, deux ans de suite.",why:"La production a progressé, portée par le nucléaire (373 TWh), alors que la consommation est restée stable, à 451 TWh. L'Italie devient le premier débouché, et les échanges avec l'Espagne sont presque à l'équilibre."},
+  data:{unit:"térawattheures (solde net exporté)",unitShort:"TWh",legend:["Premier débouché","Autres frontières"],extra:{v:"+3,3 TWh",l:"solde total en un an"},years:["2024","2025"],rows:[
+    ["Italie",22.3,26.2],["Allemagne et Belgique",27.2,23.1],["Grande-Bretagne",20.1,22.6],["Suisse",16.7,20.1],["Espagne",2.8,0.2]
+  ]},
+  prose:[
+    "En 2025, la France a exporté 92,3 térawattheures (TWh) d'électricité de plus qu'elle n'en a importé, selon le bilan électrique de RTE. C'est un record historique pour la deuxième année consécutive, après 89 TWh en 2024. Le solde est exportateur à toutes les frontières, sauf avec l'Espagne, où il est quasiment à l'équilibre (0,2 TWh).",
+    "En un an, le solde total progresse de 3,3 TWh. L'Italie devient le premier débouché, avec 26,2 TWh contre 22,3 TWh en 2024. Les soldes avec la Grande-Bretagne (de 20,1 à 22,6 TWh) et la Suisse (de 16,7 à 20,1 TWh) augmentent aussi. À l'inverse, celui avec l'Allemagne et la Belgique, que RTE regroupe, recule de 27,2 à 23,1 TWh, et celui avec l'Espagne passe de 2,8 à 0,2 TWh.",
+    "RTE et la direction générale du Trésor expliquent ce record par une production élevée face à une consommation modérée. La production atteint 547,5 TWh, dont 373 TWh d'origine nucléaire, grâce à une meilleure disponibilité du parc ; le Trésor cite aussi la mise en service de l'EPR de Flamanville 3 au printemps 2025. La consommation, corrigée des effets de la météo et du calendrier, reste stable, à 451 TWh.",
+    "Ce chiffre mesure des volumes, pas des recettes : il ne dit pas à quel prix l'électricité a été vendue. Or l'électricité a aussi été très abondante à certaines heures : en 2025, les prix de gros ont été négatifs pendant 513 heures, contre 352 l'année précédente, selon RTE."
+  ],
+  sources:[
+    {t:"RTE, Bilan électrique 2025, principaux résultats",u:"https://assets.rte-france.com/prod/public/2026-02/Bilan-electrique-2025-principaux-resultats.pdf",d:"février 2026"},
+    {t:"RTE, Bilan électrique 2025, chapitre Échanges (soldes par frontière 2024 et 2025)",u:"https://analysesetdonnees.rte-france.com/en/annual-review-2025/trade",d:"2026"},
+    {t:"Direction générale du Trésor, Offre et demande d'électricité face au nouvel équilibre nucléaire",u:"https://www.tresor.economie.gouv.fr/Articles/2026/01/23/flash-conjoncture-france-offre-et-demande-d-electricite-face-au-nouvel-equilibre-nucleaire",d:"23 janvier 2026"},
+    {t:"JeChange, 92,3 TWh exportés en 2025 : soldes par frontière",u:"https://www.jechange.fr/energie/electricite/news/92-3-twh-electricite-exportee-2025-a-qui-va-argent",d:"recoupement"}
+  ],
+  caveat:"Soldes nets (exportations moins importations), France métropolitaine ; RTE ne sépare pas l'Allemagne et la Belgique. Valeurs 2024 issues du bilan 2024 de RTE ; à cause des arrondis, la somme des frontières peut différer du total de 0,1 TWh."
+},
+{
   date:"2026-12-03",
   kind:"bars",
   theme:"Politique",field:["#a9b8ff","#232f6b"],
