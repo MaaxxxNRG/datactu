@@ -6,6 +6,32 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+  date:"2026-12-05",
+  kind:"bars",
+  theme:"Culture",field:["#5fe0d2","#0e5049"],
+  src:["CNC","fréquentation mensuelle des salles de cinéma"],
+  title:"Cinéma : 2026 dépasse déjà 2025",
+  lede:"165,55 millions d'entrées fin novembre, contre 156,2 millions sur 2025.",
+  card:"Cinéma : 165,55 M d'entrées fin novembre",
+  ig:{ro:[["165,55 M","entrées, janv.-nov. 2026"],["156,2 M","sur toute l'année 2025"],["20,41 M","en août, record"]],chartCaption:"Entrées en salles par trimestre, en millions, 2025 et 2026 (octobre-novembre : deux mois seulement).",big:"+22,4 %",bigLabel:"C'est la hausse des entrées au cinéma de janvier à novembre 2026, par rapport à la même période de 2025.",why:"Fin novembre, les salles ont déjà accueilli plus de spectateurs que sur toute l'année 2025. L'été a fait la différence : 20,41 millions d'entrées en août, le meilleur mois d'août depuis le début du suivi, en 1980."},
+  data:{unit:"millions d'entrées",unitShort:"M",legend:["Période la plus forte","Autres périodes"],extra:{v:"+22,4 %",l:"sur onze mois en un an"},years:["2025","2026"],rows:[
+    ["Janvier-mars",40.85,46.22],["Avril-juin",34.46,44.34],["Juillet-septembre",33.83,46.95],["Oct.-nov. (2 mois)",26.14,28.01]
+  ]},
+  prose:[
+    "Entre le 1er janvier et le 30 novembre 2026, les salles de cinéma françaises ont enregistré 165,55 millions d'entrées, selon les estimations du CNC publiées le 2 décembre. C'est 22,4 % de plus que sur la même période de 2025 (135,29 millions). Le cumul dépasse déjà les 156,2 millions d'entrées de toute l'année 2025.",
+    "2025 avait été une année en demi-teinte, en recul de 13,6 % par rapport à 2024, qui avait totalisé 181,5 millions d'entrées. Le rebond de 2026 va au-delà d'un simple rattrapage : sur les onze premiers mois, la fréquentation dépasse de 2,8 % celle de 2024.",
+    "L'été a fait la différence. En août, 20,41 millions d'entrées ont été enregistrées, deux fois plus qu'en août 2025 (9,96 millions) : c'est le meilleur mois d'août depuis le début du suivi mensuel, en 1980. Les deux films les plus vus de l'année ne sont pas français : Spider-Man : Brand New Day (8,5 millions d'entrées) et L'Odyssée (plus de 8,1 millions). Sur onze mois, la part de marché des films américains passe de 29,4 % à 42,0 %, celle des films français de 39,9 % à 41,3 %.",
+    "Tous les mois ne progressent pas : septembre (−3,6 %) et novembre (−2,0 %) reculent sur un an. Le CNC précise que ses estimations mensuelles sont fiables à 5 % près et que les parts de marché sont à prendre avec prudence. Enfin, ces chiffres comptent des entrées, pas des spectateurs différents : une personne qui va dix fois au cinéma compte dix fois."
+  ],
+  sources:[
+    {t:"CNC, fréquentation des salles fin novembre 2026 (tableau mensuel)",u:"https://www.cnc.fr/professionnels/communiques-de-presse/avec-plus-de-165-millions-dentree-fin-novembre-la-frequentation-depasse-deja-celle-de-lannee-2025_2711476",d:"2 décembre 2026"},
+    {t:"CNC, août 2026 : un record depuis 1980",u:"https://www.cnc.fr/professionnels/communiques-de-presse/avec-pres-de-20-millions-dentrees-dans-les-salles-de-cinema-le-mois-daout-2026-etablit-un-record-depuis-1980_2647280",d:"2 septembre 2026"},
+    {t:"The Media Leader, les salles ont déjà dépassé 2025 avec 165,55 millions d'entrées",u:"https://fr.themedialeader.com/les-salles-ont-deja-depasse-2025-avec-16555-millions-dentrees/",d:"recoupement"},
+    {t:"AlloCiné, 2026 dépasse déjà la fréquentation de toute l'année 2025",u:"https://www.allocine.fr/article/fichearticle_gen_carticle=1000235358.html",d:"recoupement"}
+  ],
+  caveat:"Estimations provisoires du CNC, fiables à 5 % près pour un mois isolé. Trimestres calculés en additionnant les chiffres mensuels arrondis : leur total diffère du cumul publié de 0,03 million d'entrées."
+},
+{
   date:"2026-12-04",
   kind:"bars",
   theme:"Environnement",field:["#7ee08a","#1d5b2a"],
