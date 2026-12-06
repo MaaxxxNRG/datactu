@@ -6,6 +6,32 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+  date:"2026-12-06",
+  kind:"bars",
+  theme:"Économie",field:["#c9a7ff","#3d2470"],
+  src:["Eurostat","taux de chômage mensuels, données corrigées des variations saisonnières"],
+  title:"Le chômage remonte dans la zone euro",
+  lede:"6,6 % en octobre 2026, son plus haut niveau depuis septembre 2023.",
+  card:"Zone euro : chômage à 6,6 % en octobre",
+  ig:{ro:[["11,63 M","de chômeurs"],["+507 000","chômeurs en un an"],["8,3 %","en France"]],chartCaption:"Taux de chômage en octobre 2025 (pointillé) et en octobre 2026, en % de la population active, corrigés des variations saisonnières.",big:"6,6 %",bigLabel:"C'est le taux de chômage de la zone euro en octobre 2026, contre 6,3 % un an plus tôt.",why:"La hausse touche la plupart des pays, surtout l'Estonie, l'Italie et l'Autriche ; la Grèce fait exception, de 8,9 % à 7,7 %. Les jeunes sont les plus exposés : 15,7 % de chômage chez les moins de 25 ans."},
+  data:{unit:"% de la population active",unitShort:"%",legend:["Taux le plus élevé","Autres pays"],extra:{v:"+0,3 pt",l:"zone euro en un an"},years:["Oct. 2025","Oct. 2026"],rows:[
+    ["Finlande",10.1,10.5],["Espagne",10.2,10.3],["France",8.0,8.3],["Estonie",6.8,8.2],["Grèce",8.9,7.7],["Luxembourg",6.6,7.4],["Zone euro",6.3,6.6],["Autriche",5.8,6.6],["Italie",5.7,6.5],["Allemagne",3.8,4.1]
+  ]},
+  prose:[
+    "En octobre 2026, le taux de chômage de la zone euro atteint 6,6 % de la population active, selon les données corrigées des variations saisonnières publiées par Eurostat le 2 décembre. Cela représente 11,632 millions de chômeurs, soit 47 000 de plus qu'en septembre et 507 000 de plus qu'en octobre 2025.",
+    "Le taux était de 6,5 % en septembre et de 6,3 % un an plus tôt : c'est son plus haut niveau depuis septembre 2023. Dans l'ensemble de l'Union européenne, il reste à 6,2 % depuis juillet, contre 6,0 % en octobre 2025. Chez les moins de 25 ans, il atteint 15,7 % dans la zone euro, avec 125 000 jeunes chômeurs de plus en un an.",
+    "Eurostat ne commente pas les causes, mais la hausse se lit pays par pays. Sur un an, le taux gagne 1,4 point en Estonie, 0,8 point en Italie, en Autriche et au Luxembourg, 0,3 point en Allemagne et en France, où il atteint 8,3 %. Les économistes interrogés par Reuters attendaient un taux stable, à 6,5 %. Pour la banque ING, le marché du travail refroidit lentement et graduellement.",
+    "Tous les pays ne suivent pas : la Grèce passe de 8,9 % à 7,7 % et les Pays-Bas restent à 4,0 %. Selon ING, le chômage demeure bien inférieur à sa moyenne historique. La Finlande (10,5 %) et l'Espagne (10,3 %) gardent les taux les plus élevés de l'Union, la Tchéquie le plus bas (3,0 %). Ces estimations mensuelles sont provisoires et peuvent être révisées."
+  ],
+  sources:[
+    {t:"Eurostat, « Euro area unemployment at 6.6% », communiqué Euro indicators",u:"https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap",d:"2 décembre 2026"},
+    {t:"La DH, dépêche : le chômage de la zone euro au plus haut depuis 2023",u:"https://www.dhnet.be/dernieres-depeches/2026/12/02/le-taux-de-chomage-dans-la-zone-euro-a-son-plus-haut-niveau-depuis-2023-32KNOOLLJJD2DGUUUHS6KKIMSI/",d:"2 décembre 2026"},
+    {t:"FX Broker Trust, Eurozone unemployment rises to 6.6% (consensus Reuters, analyse ING)",u:"https://www.fxbrokertrust.com/insights/eurozone-unemployment-rises-to-66-above-expectations",d:"recoupement"},
+    {t:"The Edge, taux de chômage par État membre en octobre 2026",u:"https://edgeconsultancykw.com/euro-area-unemployment-rises-6-6-percent-october-eu-6-2-percent/",d:"recoupement"}
+  ],
+  caveat:"Taux de chômage au sens du BIT (15-74 ans), corrigés des variations saisonnières ; la zone euro compte 21 pays. Estimations mensuelles provisoires : Eurostat a par exemple révisé les chiffres de septembre 2026 de plusieurs pays."
+},
+{
   date:"2026-12-05",
   kind:"bars",
   theme:"Culture",field:["#5fe0d2","#0e5049"],
