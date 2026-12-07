@@ -6,6 +6,32 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+  date:"2026-12-07",
+  kind:"bars",
+  theme:"Éducation",field:["#ffb547","#6b3a00"],
+  src:["OCDE","PISA 2025, scores moyens des élèves de 15 ans"],
+  title:"Maths : les élèves perdent 16 points",
+  lede:"458 points au test PISA 2025, contre 474 en 2022.",
+  card:"PISA 2025 : −16 points en maths",
+  ig:{ro:[["458","points en maths"],["456","en compréhension de l'écrit"],["5 %","d'élèves très performants en maths"]],chartCaption:"Score moyen de la France à PISA en 2022 (pointillé) et en 2025, en points, par domaine.",big:"−16 pts",bigLabel:"C'est le recul de la France en mathématiques à PISA entre 2022 et 2025 : de 474 à 458 points.",why:"Le recul touche aussi la lecture (−18 points), alors que les sciences restent quasi stables. La baisse concerne l'ensemble de l'OCDE, mais l'écart social reste marqué en France : 95 points en maths entre élèves très favorisés et très défavorisés."},
+  data:{unit:"points (score moyen PISA)",unitShort:"pts",legend:["Score le plus élevé","Autres domaines"],extra:{v:"−16 pts",l:"en maths depuis 2022"},years:["2022","2025"],rows:[
+    ["Sciences",487,483],["Mathématiques",474,458],["Compréhension de l'écrit",474,456]
+  ]},
+  prose:[
+    "Au test PISA 2025, passé en mai 2025 par environ 6 500 élèves de 15 ans dans 289 établissements, la France obtient 458 points en culture mathématique, 456 en compréhension de l'écrit et 483 en culture scientifique. L'OCDE a publié ces résultats en septembre 2026.",
+    "En trois ans, le score recule de 16 points en mathématiques, contre 474 en 2022, et de 18 points en compréhension de l'écrit, contre 474 également. Il reste quasi stable en sciences, avec 4 points de moins qu'en 2022 (487). En mathématiques, la France perd huit places par rapport aux autres pays participants, selon la DEPP, le service statistique du ministère de l'Éducation nationale.",
+    "Le recul n'est pas propre à la France : selon l'OCDE, les résultats moyens en mathématiques et en lecture de ses pays membres sont les plus faibles jamais observés dans PISA. La DEPP souligne aussi le poids de l'origine sociale : en mathématiques, 95 points séparent les élèves très favorisés des élèves très défavorisés. Seuls 5 % des élèves français sont très performants dans cette matière.",
+    "Ces scores sont des moyennes calculées sur un échantillon, avec une marge d'erreur : PISA ne publie pas de classement officiel, et quelques points d'écart entre deux pays ne sont souvent pas significatifs. Le test mesure des compétences à 15 ans, à un moment donné ; il ne dit pas tout de ce que les élèves apprennent à l'école."
+  ],
+  sources:[
+    {t:"DEPP, Note d'information n° 26.40 : PISA 2025, culture mathématique",u:"https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-40pisa-mathspdf-520231.pdf",d:"septembre 2026"},
+    {t:"Ministère de l'Éducation nationale, PISA 2025 : une baisse des résultats commune à l'OCDE",u:"https://www.education.gouv.fr/sites/default/files/document/pisa-2025-une-baisse-des-r-sultats-commune-l-ocde-un-rel-vement-poursuivre-520338.pdf",d:"septembre 2026"},
+    {t:"OCDE, PISA 2025 : forte baisse de niveau en lecture et en mathématiques",u:"https://www.oecd.org/fr/about/news/press-releases/2026/09/pisa-2025-students-reading-and-mathematics-performance-declined-sharply-across-the-oecd.html",d:"septembre 2026"},
+    {t:"L'Étudiant, PISA 2025 : le niveau des élèves français continue de reculer",u:"https://www.letudiant.fr/lycee/pisa-2025-le-niveau-des-eleves-francais-continue-de-reculer.html",d:"recoupement"}
+  ],
+  caveat:"Scores moyens estimés sur un échantillon d'environ 6 500 élèves de 15 ans, passation en mai 2025. Les moyennes de l'OCDE varient selon le groupe de pays retenu : elles ne figurent donc pas dans le graphique."
+},
+{
   date:"2026-12-06",
   kind:"bars",
   theme:"Économie",field:["#c9a7ff","#3d2470"],
