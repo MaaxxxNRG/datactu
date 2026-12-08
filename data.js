@@ -10,7 +10,7 @@ window.DAYS=[
   kind:"bars",
   theme:"Santé",field:["#ff9ec4","#6d1d42"],
   src:["Santé publique France","surveillance renforcée des arboviroses en France hexagonale"],
-  title:"Virus du Nil : 237 cas, record battu",
+  title:"Record de cas de virus du Nil",
   lede:"237 cas autochtones en 2026, près de quatre fois plus qu'en 2025.",
   card:"Virus du Nil : 237 cas en 2026",
   ig:{ro:[["237","cas de virus du Nil en 2026"],["32","départements touchés"],["218","cas de chikungunya en 2026"]],chartCaption:"Cas autochtones en France hexagonale en 2025 (pointillé) et en 2026, par virus. Données 2026 au 30 novembre.",big:"×3,8",bigLabel:"Les cas autochtones de virus du Nil occidental ont presque quadruplé : 62 en 2025, 237 en 2026.",why:"Le virus touche cette année 32 départements dans huit régions, dont l'Île-de-France. À l'inverse, les cas autochtones de chikungunya et de dengue reculent de près des trois quarts par rapport à 2025."},
