@@ -6,6 +6,32 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+  date:"2026-12-08",
+  kind:"bars",
+  theme:"Santé",field:["#ff9ec4","#6d1d42"],
+  src:["Santé publique France","surveillance renforcée des arboviroses en France hexagonale"],
+  title:"Virus du Nil : 237 cas, record battu",
+  lede:"237 cas autochtones en 2026, près de quatre fois plus qu'en 2025.",
+  card:"Virus du Nil : 237 cas en 2026",
+  ig:{ro:[["237","cas de virus du Nil en 2026"],["32","départements touchés"],["218","cas de chikungunya en 2026"]],chartCaption:"Cas autochtones en France hexagonale en 2025 (pointillé) et en 2026, par virus. Données 2026 au 30 novembre.",big:"×3,8",bigLabel:"Les cas autochtones de virus du Nil occidental ont presque quadruplé : 62 en 2025, 237 en 2026.",why:"Le virus touche cette année 32 départements dans huit régions, dont l'Île-de-France. À l'inverse, les cas autochtones de chikungunya et de dengue reculent de près des trois quarts par rapport à 2025."},
+  data:{unit:"cas autochtones",unitShort:"cas",legend:["Virus le plus fréquent","Autres virus"],extra:{v:"×3,8",l:"virus du Nil depuis 2025"},years:["2025","2026"],rows:[
+    ["Virus du Nil occidental",62,237],["Chikungunya",809,218],["Dengue",30,8]
+  ]},
+  prose:[
+    "Au 30 novembre 2026, fin de la période de surveillance renforcée, Santé publique France recense 237 cas autochtones d'infection par le virus du Nil occidental en France hexagonale, c'est-à-dire de personnes contaminées sur place. C'est quatre de plus qu'une semaine plus tôt. Le bulletin publié le 2 décembre est le dernier de la saison.",
+    "En 2025, 62 cas autochtones avaient été signalés, un total déjà supérieur à celui de toutes les années précédentes. Celui de 2026 est 3,8 fois plus élevé. Les cas se répartissent cette année dans 32 départements de huit régions, dont 8 en Occitanie, 7 en Île-de-France et 5 en Auvergne-Rhône-Alpes. Pour 22 cas, le lieu de contamination n'a pas pu être identifié.",
+    "Le bulletin ne détaille pas les causes de cette hausse ; le bilan complet de la saison doit être publié en 2027. Pour les autres arboviroses, la tendance est inverse : 218 cas autochtones de chikungunya, répartis en 31 épisodes, et 8 cas de dengue en 2026, contre 809 et 30 en 2025. Santé publique France reliait le niveau exceptionnel du chikungunya en 2025 à l'épidémie de l'océan Indien, notamment à La Réunion.",
+    "Ces chiffres ne comptent que les cas détectés et signalés par la surveillance. Le recul du chikungunya et de la dengue ne signifie pas que ces virus ont disparu des radars : entre le 1er mai et le 29 novembre 2026, 575 cas importés de dengue et 176 de chikungunya ont été déclarés chez des personnes contaminées hors de l'Hexagone."
+  ],
+  sources:[
+    {t:"Santé publique France, bulletin de la surveillance renforcée du 2 décembre 2026 (chikungunya, dengue, Zika, West Nile)",u:"https://www.santepubliquefrance.fr/en/vector-borne-diseases/chikungunya/national-bulletin/chikungunya-dengue-zika-and-west-nile-virus-8",d:"2 décembre 2026"},
+    {t:"Santé publique France, West Nile en France hexagonale en 2025 : bilan de la surveillance humaine",u:"https://invs.santepubliquefrance.fr/sites/default/files/2026-05/bullnat_west_nile_20260506.pdf",d:"6 mai 2026"},
+    {t:"Santé publique France, chikungunya, dengue et Zika en France hexagonale : bilan 2025",u:"https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-et-zika-en-france-hexagonale-bilan-2025",d:"6 mai 2026"},
+    {t:"Vidal, Virus du Nil occidental : une année 2026 largement record en France",u:"https://www.vidal.fr/actualites/38678-virus-du-nil-occidental-une-annee-2026-largement-record-en-france.html",d:"recoupement, décembre 2026"}
+  ],
+  caveat:"Cas autochtones signalés en France hexagonale par la surveillance renforcée, du 1er mai au 30 novembre ; les données 2026 sont provisoires. Les cas non diagnostiqués n'apparaissent pas dans ces totaux."
+},
+{
   date:"2026-12-07",
   kind:"bars",
   theme:"Éducation",field:["#ffb547","#6b3a00"],
