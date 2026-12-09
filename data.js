@@ -6,6 +6,32 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+  date:"2026-12-09",
+  kind:"bars",
+  theme:"Politique",field:["#a9b8ff","#232f6b"],
+  src:["Assemblée nationale","scrutins publics de la 17e législature"],
+  title:"134 pour, 0 contre sur l'esclavage",
+  lede:"Les députés adoptent un texte sur la réparation, avec 49 abstentions.",
+  card:"Réparation de l'esclavage : 134 pour, 0 contre",
+  ig:{ro:[["134","voix pour"],["0","voix contre"],["49","abstentions"]],chartCaption:"Scrutin n° 10287 du 3 décembre 2026 : députés ayant voté (pointillé) et votes pour, par groupe. Aucun vote contre.",big:"183",bigLabel:"députés ont pris part au vote, soit moins d'un tiers des 577 sièges de l'Assemblée.",why:"Le texte crée deux comités : l'un évalue le préjudice de la traite et de l'esclavage, l'autre les sommes dues à Haïti au titre de la rançon de 1825. Il doit maintenant être examiné par le Sénat."},
+  data:{unit:"députés",unitShort:"",legend:["Groupe en tête","Autres groupes"],extra:{v:"0",l:"vote contre"},years:["Votants du groupe","Votes pour"],rows:[
+    ["LFI-NFP",44,44],["EcoS",34,34],["SOC",26,26],["EPR",13,11],["GDR",11,11],["Dem",7,5],["HOR",6,2],["DR",4,1],["RN",36,0],["UDR",2,0]
+  ]},
+  prose:[
+    "Le jeudi 3 décembre 2026, l'Assemblée nationale a adopté en première lecture la proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (scrutin public n° 10287). Sur 183 votants, 134 députés ont voté pour, aucun contre, et 49 se sont abstenus.",
+    "Le texte a été déposé le 9 juin 2026 par Steevy Gustave (Écologiste et Social). Il s'inscrit dans la continuité de la loi Taubira de 2001, qui a reconnu la traite et l'esclavage comme crimes contre l'humanité. Il crée un comité de personnalités qualifiées chargé de déterminer le préjudice et d'examiner les conditions de sa réparation, et un second comité chargé d'évaluer les sommes dues par l'État à Haïti au titre de la rançon de 150 millions de francs-or imposée en 1825.",
+    "Les 134 voix pour viennent de huit groupes : La France insoumise - Nouveau Front Populaire (44), Écologiste et Social (34), Socialistes et apparentés (26), Ensemble pour la République (11), Gauche Démocrate et Républicaine (11), Les Démocrates (5), Horizons & Indépendants (2) et Droite Républicaine (1). Les 36 votants du Rassemblement National et les 2 de l'Union des droites pour la République se sont abstenus, comme 13 députés d'autres groupes. En séance, plusieurs abstentionnistes ont mis en doute la possibilité d'une réparation matérielle ou son financement.",
+    "Seuls 183 députés ont pris part au vote, soit moins d'un tiers des 577 sièges. Le texte ne chiffre aucune réparation : il confie l'évaluation aux comités, dont les missions doivent être fixées par décret. Il doit encore être examiné par le Sénat."
+  ],
+  sources:[
+    {t:"Assemblée nationale, analyse du scrutin n° 10287, réparation des préjudices de la traite et de l'esclavage (première lecture)",u:"https://www.assemblee-nationale.fr/dyn/17/scrutins/10287",d:"3 décembre 2026"},
+    {t:"Assemblée nationale, proposition de loi n° 2895 visant à la réparation des préjudices résultant de la traite et de l'esclavage",u:"https://www.assemblee-nationale.fr/dyn/17/textes/l17b2895_proposition-loi.pdf",d:"9 juin 2026"},
+    {t:"LCP, Esclavage : l'Assemblée nationale vote à l'unanimité un texte visant à « examiner les conditions » d'une « réparation »",u:"https://lcp.fr/actualites/esclavage-l-assemblee-nationale-vote-a-l-unanimite-un-texte-visant-a-examiner-les",d:"3 décembre 2026"},
+    {t:"Poligraph, scrutin n° 10287 de l'Assemblée nationale, détail des votes par groupe",u:"https://poligraph.fr/parlement/votes/2026-12-03-scrutin-10287-l-ensemble-de-la-proposition-de-loi-visant-a-la",d:"recoupement"}
+  ],
+  caveat:"Scrutin public du 3 décembre 2026 ; les votants sont les députés présents ou ayant délégué leur vote. Les groupes LIOT et les non-inscrits n'ont exprimé aucun vote et ne figurent pas dans le graphique ; les groupes sont désignés par leur sigle officiel."
+},
+{
   date:"2026-12-08",
   kind:"bars",
   theme:"Santé",field:["#ff9ec4","#6d1d42"],
