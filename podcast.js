@@ -7,6 +7,7 @@ window.SHOW={
   cover:"podcast/pochette.jpg",
   smartlink:"https://smartlink.ausha.co/n-importe-quoi",
   links:[
+    ["YouTube","https://www.youtube.com/@npquoipodcast"],
     ["Spotify","https://open.spotify.com/show/3IyTiTmLybOb2QWcEpgfv9"],
     ["Apple Podcasts","https://podcasts.apple.com/fr/podcast/n-importe-quoi/id6846535528"],
     ["Deezer","https://www.deezer.com/show/1003875712"],

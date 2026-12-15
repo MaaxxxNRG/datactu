@@ -364,6 +364,10 @@ footer .wrap{padding-bottom:30px}
 footer{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 130px)}
 @media (max-width:900px){.pv-hero{grid-template-columns:minmax(0,1fr)}.bridge .wrap{grid-template-columns:auto minmax(0,1fr)}.bridge .acts{grid-column:1/-1;justify-content:flex-start}}
 @media (max-width:560px){.bar .wrap{flex-wrap:wrap;height:auto;min-height:72px;padding-top:10px;padding-bottom:10px}.latest{grid-template-columns:minmax(0,1fr)}.latest img{max-width:220px}.eps>li{grid-template-columns:64px minmax(0,1fr) auto}.bridge img{width:72px;height:72px}.dock .hide-s{display:none}}
+.social{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.social span{color:inherit;opacity:.75}
+.social a{font-weight:700;text-decoration:none;border:2px solid currentColor;border-radius:var(--r-in);padding:8px 12px;min-height:40px;display:inline-flex;align-items:center}
+@media (hover:hover) and (pointer:fine){.social a:hover{background:var(--paper);color:var(--ink)}}
 </style>
 </head>
 <body>
@@ -435,8 +439,8 @@ footer{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 130px)}
 
 <footer>
   <div class="wrap">
-    <span>Datactu : un chiffre par jour, tiré d'une base de données publique.</span>
-    <span>Chaque chiffre renvoie à sa source.</span>
+    <span>Datactu : un chiffre par jour, tiré d'une base de données publique. Chaque chiffre renvoie à sa source.</span>
+    <nav class="social" aria-label="Réseaux sociaux"><span>Nous suivre</span><a href="https://www.instagram.com/dataactu/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@datactu" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@npquoipodcast" target="_blank" rel="noopener">YouTube</a></nav>
   </div>
 </footer>
 
