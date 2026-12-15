@@ -1,12 +1,14 @@
 /* Datactu : la page marche hors ligne, les données du jour sont toujours rechargées en priorité */
-const VERSION = "datactu-v20";
+const VERSION = "datactu-v21";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "favicon-32.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {
   const req = e.request; if (req.method !== "GET") return;
   const url = new URL(req.url);
-  const fresh = url.origin === location.origin && (url.pathname.endsWith("data.js") || req.mode === "navigate");
+  /* l'audio du podcast passe directement par le réseau : lecture par morceaux et pas de fichier de 30 Mo en cache */
+  if (url.origin === location.origin && url.pathname.endsWith(".mp3")) return;
+  const fresh = url.origin === location.origin && (url.pathname.endsWith("data.js") || url.pathname.endsWith("podcast.js") || url.pathname.endsWith("podcast-infos.js") || req.mode === "navigate");
   if (fresh) {
     e.respondWith(fetch(req).then(r => { const c = r.clone(); caches.open(VERSION).then(k => k.put(req, c)); return r; }).catch(() => caches.match(req).then(r => r || caches.match("index.html"))));
   } else {
