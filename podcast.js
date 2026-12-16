@@ -30,7 +30,7 @@ window.EPISODES=[
    audio:"https://audio.ausha.co/nRw1xHad9V60.mp3",cover:"podcast/ep2.jpg",
    url:"https://smartlink.ausha.co/n-importe-quoi/folle-histoire-tricot",
    related:[]},
-  {n:3,status:"à venir",theme:"Culture",
+  {n:3,status:"à venir",out:"2026-12-18",outTime:"7 h",theme:"Culture",
    title:"Non, les jeux vidéo ne rendent pas violents",
    hook:"Trente ans d'études passées au crible.",related:[]},
   {n:4,status:"à venir",theme:"Culture",

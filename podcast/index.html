@@ -939,7 +939,7 @@ function podPage(){
     </section>
     <section class="wrap pv-sec"><div class="pv-head"><h2>Tous les épisodes</h2><p class="sub">${LIVE.length} en ligne, ${SOON.length} en préparation</p></div>
       <ul class="eps">${EPS.map(e=>{const on=e.status==="en ligne";return`<li class="${on?"":"soon"}">${e.cover?`<img src="${esc(e.cover)}" alt="" loading="lazy">`:`<span class="ph" aria-hidden="true">${e.n}</span>`}
-        <div><span class="n">Épisode ${e.n}${on?`, ${esc(dayMonth(e.date))}`:e.out?`, sort le ${esc(dayMonth(e.out))}`:", à venir"}</span><h3>${esc(e.title)}</h3><p>${esc(e.hook)}</p></div>
+        <div><span class="n">Épisode ${e.n}${on?`, ${esc(dayMonth(e.date))}`:e.out?`, sort le ${esc(dayMonth(e.out))}${e.outTime?` à ${esc(e.outTime)}`:""}`:", à venir"}</span><h3>${esc(e.title)}</h3><p>${esc(e.hook)}</p></div>
         ${on?`<button class="play" type="button" data-play="${e.n}" aria-label="Écouter l'épisode">${ICON.play}</button>`:`<span class="st">Bientôt</span>`}${moreHtml(e)}</li>`}).join("")}</ul></section>
     ${rel.length?`<section class="pv-rel"><div class="wrap"><div class="arch-head"><h2>Les chiffres de l'épisode</h2><p>Dans Datactu, sur le même sujet</p></div><div class="arch-grid" id="relGrid"></div></div></section>`:""}`;
   const rg=$("#relGrid");
