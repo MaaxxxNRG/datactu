@@ -259,6 +259,20 @@ h1{color:var(--hl)}
 .chip{background:var(--hl);color:var(--field)}
 .card.ep .cb{border-top:0}
 .card.ep .ct{color:var(--pod-ink)!important}
+
+/* bilan de l'année : huit chiffres, chacun avec sa source */
+.bil{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.bil li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-content:start;background:var(--paper);border:2px solid var(--ink);border-radius:var(--r-in);padding:12px 14px}
+.bil .bn{grid-row:span 4;font-family:var(--f-head);font-weight:800;font-size:22px;line-height:1;color:var(--ink-3);font-variant-numeric:tabular-nums;padding-top:6px}
+.bil .bv{display:flex;align-items:center;gap:8px;margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(34px,4vw,44px);line-height:1;text-transform:uppercase;overflow-wrap:anywhere}
+.bil .bv svg{width:22px;height:22px;flex:none;color:var(--ink)}
+.bil .bw{margin:2px 0 0;font-weight:700;font-size:15px;line-height:1.3;color:var(--ink)}
+.bil .bd{margin:0;font-size:14px;line-height:1.45;color:var(--ink-2)}
+.bil a{font-size:13px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px;justify-self:start;margin-top:2px}
+@media (max-width:600px){.bil{grid-template-columns:minmax(0,1fr)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.prose h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(26px,3vw,32px);line-height:1.05;margin:30px 0 10px;color:var(--ink)}
+.prose h3:first-child{margin-top:0}
 /* ===== N'importe quoi : le podcast ===== */
 :root{--pod:#f7ecda;--pod-2:#fffaf1;--pod-3:#e0ccae;--pod-ink:#1b1310;--pod-ink-2:#5c4a3e;--sig:#ff6a3d;--sig-t:#c2410c;--on-sig:#1b1310;--ease:cubic-bezier(.23,1,.32,1)}
 @media (prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){--pod:#0d0911;--pod-2:#1b1421;--pod-3:#2f2438;--pod-ink:#f7ecdf;--pod-ink-2:#cdbcc9;--sig:#ff6a3d;--sig-t:#ff6a3d}}
@@ -457,7 +471,7 @@ footer a{color:#f5f0ea}
 
 <footer>
   <div class="wrap">
-    <div><span>Datactu : un chiffre par jour, tiré d'une base de données publique. Chaque chiffre renvoie à sa source.</span><div class="foot-links" style="margin-top:8px"><a href="mentions.html">Mentions légales et vie privée</a></div></div>
+    <div><span>Datactu : un chiffre par jour, tiré d'une base de données publique. Chaque chiffre renvoie à sa source.</span><div class="foot-links" style="margin-top:8px"><a href="apropos.html">À propos</a><a href="mentions.html">Mentions légales et vie privée</a></div></div>
     <nav class="social" aria-label="Réseaux sociaux"><span>Nous suivre</span><a href="https://www.instagram.com/dataactu/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@datactu" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@npquoipodcast" target="_blank" rel="noopener">YouTube</a></nav>
   </div>
 </footer>
@@ -488,7 +502,7 @@ footer a{color:#f5f0ea}
   const col=c=>/^#[0-9a-f]{3,8}$/i.test(c||"")?c:"#cccccc";
   try{
     window.DAYS=(window.DAYS||[]).map(clean);
-    window.DAYS.forEach(d=>{d.field=(d.field||[]).map(col);(d.sources||[]).forEach(s=>{s.u=url(s.u)})});
+    window.DAYS.forEach(d=>{d.field=(d.field||[]).map(col);(d.sources||[]).forEach(s=>{s.u=url(s.u)});if(d.data&&Array.isArray(d.data.items))d.data.items.forEach(it=>{it.u=url(it.u)})});
     window.EPISODES=(window.EPISODES||[]).map(clean);
     window.EPISODES.forEach(e=>{if(e.url)e.url=url(e.url)});
     if(window.SHOW)window.SHOW.links=(window.SHOW.links||[]).map(([n,u])=>[clean(n),url(u)]);
@@ -670,6 +684,21 @@ function vizBars(day){
   return null;
 }
 
+
+/* ============ VIZ : BILAN DE L'ANNÉE ============ */
+function vizBilan(day){
+  const D=day.data,items=D.items||[];
+  const e=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])).replace(/(\d) (\d{3})/g,"$1\u00a0$2").replace(/ (%|h\b)/g,"\u00a0$1");
+  const up='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 15 15 4M7 4h8v8"/></svg>',dn='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 5l11 11M15 8v8H7"/></svg>';
+  chart.innerHTML='<ol class="bil">'+items.map((it,i)=>`<li><span class="bn">${i+1}</span><p class="bv"><span>${e(it.v)}</span>${it.dir==="up"?up:it.dir==="down"?dn:""}<span class="sr">${it.dir==="up"?"en hausse":it.dir==="down"?"en baisse":""}</span></p><p class="bw">${e(it.w)}</p><p class="bd">${e(it.d)}</p><a href="${it.u}" target="_blank" rel="noopener">${e(it.s)}</a></li>`).join("")+'</ol>';
+  seg.innerHTML="";legend.innerHTML="";
+  setReadout((day.ig.ro||[]).map(r=>({v:r[0],l:r[1]})));
+  roYear.textContent=D.tone==="neg"?`Les mauvaises nouvelles de ${D.year||"l'année"}.`:`Les bonnes nouvelles de ${D.year||"l'année"}.`;
+  setTable(["Chiffre","Ce que c'est","Détail","Source"],items.map(it=>[e(it.v),e(it.w),e(it.d),`<a href="${it.u}" target="_blank" rel="noopener">${e(it.s)}</a>`]));
+  $("#hint").textContent=`${items.length} chiffres de l'année, chacun avec sa source.`;
+  const st=document.querySelector(".sheet-top");if(st)st.style.display="none";
+  return ()=>{if(st)st.style.display=""};
+}
 /* ============ VIZ : STRIP ============ */
 function vizStrip(day){
   const D=day.data,rows=D.rows;let yi=1,hl=null;
@@ -734,6 +763,8 @@ function mini(day){
     el("path",{d:p(D.a),fill:"none",stroke:css("--s1"),"stroke-width":2},s);el("path",{d:p(D.b),fill:"none",stroke:css("--s2"),"stroke-width":2},s);
   }else if(day.kind==="bars"){
     const mx=Math.max(...D.rows.map(r=>r[2]));[...D.rows].sort((a,b)=>b[2]-a[2]).slice(0,8).forEach((r,i)=>el("rect",{x:i*30+2,y:54-r[2]/mx*50,width:24,height:r[2]/mx*50,rx:2,fill:i===0?css("--s2"):css("--s1")},s));
+  }else if(day.kind==="bilan"){
+    (D.items||[]).slice(0,8).forEach((it,i)=>{const x=i*30+15,u=it.dir==="up";el("path",{d:u?`M${x-9} 44 L${x+9} 14 M${x-1} 14 H${x+9} V24`:`M${x-9} 14 L${x+9} 44 M${x+9} 34 V44 H${x-1}`,fill:"none",stroke:i%2?css("--s1"):css("--s2"),"stroke-width":3.5,"stroke-linecap":"round"},s)});
   }else{
     D.rows.forEach(r=>{const h=r[0]===D.highlight;el("circle",{cx:4+(r[2]-D.min)/(D.max-D.min)*232,cy:28,r:h?6:3.5,fill:h?css("--s2"):css("--s1"),opacity:h?1:.7},s)});
   }
@@ -929,12 +960,12 @@ function render(i,push=true){
   $("#title").textContent=day.title;
   $("#lede").textContent=day.lede;
   const nb=t=>t.replace(/(\d) (\d{3})/g,"$1\u00a0$2").replace(/ (%|h\b)/g,"\u00a0$1");
-  $("#prose").innerHTML=day.prose.map(p=>`<p>${nb(p)}</p>`).join("");
+  $("#prose").innerHTML=day.prose.map(p=>typeof p==="string"?`<p>${nb(p)}</p>`:p&&p.h?`<h3>${nb(String(p.h))}</h3>`:"").join("");
   $("#lede").textContent=nb(day.lede);
   $("#sources").innerHTML=day.sources.map(s=>`<li><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a><span>${s.d}</span></li>`).join("");
   $("#caveat").textContent=day.caveat;
   $("#tbl").classList.remove("on");$("#tblBtn").setAttribute("aria-expanded","false");$("#tblBtn").textContent="Voir les données";
-  cleanup=(day.kind==="duel"?vizDuel:day.kind==="bars"?vizBars:vizStrip)(day);
+  cleanup=(day.kind==="duel"?vizDuel:day.kind==="bars"?vizBars:day.kind==="bilan"?vizBilan:vizStrip)(day);
   $("#prev").disabled=i>=DAYS.length-1;$("#next").disabled=i<=0;
   document.title=`${day.title} | Datactu`;
   if(push&&view==="day")history.replaceState(null,"","#"+day.date);
