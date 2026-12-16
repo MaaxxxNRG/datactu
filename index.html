@@ -479,6 +479,22 @@ footer a{color:#f5f0ea}
 <script src="data.js"></script>
 <script src="podcast.js"></script>
 <script src="podcast-infos.js"></script>
+<script>/* Sécurité : les fichiers de données sont écrits par des tâches automatiques à partir du web.
+   Avant affichage, on retire tout chevron (pas de balise possible), on n'accepte que des liens http(s)
+   et des couleurs hexadécimales. */
+(function(){
+  const clean=v=>typeof v==="string"?v.replace(/</g,"\u2039").replace(/>/g,"\u203a"):Array.isArray(v)?v.map(clean):v&&typeof v==="object"?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,clean(x)])):v;
+  const url=u=>/^https?:\/\/[^\s"'<>`]+$/i.test(u||"")?u:"#";
+  const col=c=>/^#[0-9a-f]{3,8}$/i.test(c||"")?c:"#cccccc";
+  try{
+    window.DAYS=(window.DAYS||[]).map(clean);
+    window.DAYS.forEach(d=>{d.field=(d.field||[]).map(col);(d.sources||[]).forEach(s=>{s.u=url(s.u)})});
+    window.EPISODES=(window.EPISODES||[]).map(clean);
+    window.EPISODES.forEach(e=>{if(e.url)e.url=url(e.url)});
+    if(window.SHOW)window.SHOW.links=(window.SHOW.links||[]).map(([n,u])=>[clean(n),url(u)]);
+    const I=window.EP_INFO||{};for(const k in I){I[k]=clean(I[k]);(I[k].sources||[]).forEach(x=>{if(x.u)x.u=url(x.u)})}
+  }catch(e){}
+})();</script>
 <script>
 {
 /* ============ OUTILS ============ */
