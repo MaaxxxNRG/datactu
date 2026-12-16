@@ -275,8 +275,13 @@ h1{color:var(--hl)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .prose h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(26px,3vw,32px);line-height:1.05;margin:30px 0 10px;color:var(--ink)}
 .prose h3:first-child{margin-top:0}
-.perma{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-weight:700;font-size:15px}
-.perma a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.perma{display:flex;gap:14px 22px;flex-wrap:wrap;align-items:center;margin-top:22px}
+.perma .go{display:inline-flex;align-items:center;gap:12px;font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(26px,3.4vw,34px);line-height:1;color:var(--on-sig);background:var(--sig);border:2px solid var(--ink);border-radius:var(--r-in);padding:14px 22px;box-shadow:5px 5px 0 var(--shadow);text-decoration:none;transition:transform .16s var(--ease)}
+.perma .go svg{width:28px;height:28px;flex:none}
+.perma .go:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--shadow)}
+.perma .all{font-weight:700;font-size:15px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.read.teaser .prose>.cut,.read.teaser #sources,.read.teaser #caveat{display:none}
+a.card{text-decoration:none}
 .perma[hidden]{display:none}
 /* mode embed : la page d'un chiffre n'affiche que le graphique */
 html.embed .bar,html.embed .intro,html.embed #podView,html.embed main,html.embed footer,html.embed #dock{display:none!important}
@@ -466,9 +471,9 @@ footer a{color:#f5f0ea}
       <h2>Ce que dit ce chiffre</h2>
       <div>
         <div class="prose" id="prose"></div>
+        <p class="perma" id="perma" hidden><a class="go" id="permaA" href="#">Lire la suite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="all" href="chiffre/">Tous les chiffres</a></p>
         <ul class="sources" id="sources"></ul>
         <p class="caveat" id="caveat"></p>
-        <p class="perma" id="perma" hidden><a id="permaA" href="#">Lire cette analyse sur sa page</a><a href="chiffre/">Tous les chiffres</a></p>
       </div>
     </div>
   </section>
@@ -934,10 +939,10 @@ function podPage(){
         ${on?`<button class="play" type="button" data-play="${e.n}" aria-label="Écouter l'épisode">${ICON.play}</button>`:`<span class="st">Bientôt</span>`}${moreHtml(e)}</li>`}).join("")}</ul></section>
     ${rel.length?`<section class="pv-rel"><div class="wrap"><div class="arch-head"><h2>Les chiffres de l'épisode</h2><p>Dans Datactu, sur le même sujet</p></div><div class="arch-grid" id="relGrid"></div></div></section>`:""}`;
   const rg=$("#relGrid");
-  if(rg)rel.forEach(i=>{const d=DAYS[i];const b=h("button",{type:"button",class:"card",style:`--cl:${d.field[0]};--cdk:${d.field[1]}`});
+  if(rg)rel.forEach(i=>{const d=DAYS[i],pu=pageOf(d);const b=pu?h("a",{href:pu,class:"card",style:`--cl:${d.field[0]};--cdk:${d.field[1]}`}):h("button",{type:"button",class:"card",style:`--cl:${d.field[0]};--cdk:${d.field[1]}`});
     const band=h("span",{class:"cb"});band.appendChild(h("span",{class:"cd"},shortDate(d.date)+", "+d.theme.toLowerCase()));const ct=h("span",{class:"ct"});ct.textContent=d.title;band.appendChild(ct);b.appendChild(band);b.appendChild(mini(d));
     const cs=h("span",{class:"cs"});cs.textContent=`${d.src[0]}, ${d.card}`;b.appendChild(cs);
-    b.onclick=()=>{showView("day");render(i);scrollTo({top:0})};rg.appendChild(b)});
+    if(!pu)b.onclick=()=>{showView("day");render(i);scrollTo({top:0})};rg.appendChild(b)});
   pv.querySelectorAll("[data-play]").forEach(b=>b.onclick=()=>playEp(EPS.find(e=>e.n===+b.dataset.play)));
   pv.querySelectorAll("[data-playtxt]").forEach(b=>b.onclick=()=>playEp(EPS.find(e=>e.n===+b.dataset.playtxt)));
   pv.querySelectorAll("[data-at]").forEach(b=>b.onclick=()=>playEp(EPS.find(e=>e.n===+b.dataset.ep),+b.dataset.at));
@@ -986,22 +991,26 @@ function render(i,push=true){
 }
 /* chaque chiffre a aussi sa page fixe (pour les moteurs de recherche), si le site l'a générée */
 let PAGEMAP=null;
-function setPerma(day){const p=$("#perma");if(!p)return;const sl=PAGEMAP&&PAGEMAP[day.date];if(sl&&/^[a-z0-9-]+$/.test(sl)){$("#permaA").href="chiffre/"+sl+"/";p.hidden=false}else p.hidden=true}
-try{fetch("chiffre/urls.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){PAGEMAP=j;setPerma(DAYS[current])}}).catch(()=>{})}catch(e){}
+const pageOf=d=>{const sl=PAGEMAP&&PAGEMAP[d.date];return sl&&/^[a-z0-9-]+$/.test(sl)?"chiffre/"+sl+"/":null};
+/* sur l'accueil, le texte se limite au premier paragraphe : la suite et les sources sont sur la page du chiffre */
+function setPerma(day){const p=$("#perma");if(!p)return;const u=pageOf(day),rd=document.querySelector(".read");
+  let seen=false;[...$("#prose").children].forEach(el=>{const keep=!seen&&el.tagName==="P";if(keep)seen=true;el.classList.toggle("cut",!keep)});
+  if(u){$("#permaA").href=u;p.hidden=false;rd&&rd.classList.add("teaser")}else{p.hidden=true;rd&&rd.classList.remove("teaser")}}
+try{fetch("chiffre/urls.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){PAGEMAP=j;setPerma(DAYS[current]);archive()}}).catch(()=>{})}catch(e){}
 function archive(){
   const g=$("#archGrid");g.innerHTML="";
   const items=DAYS.map((d,i)=>({t:"d",date:d.date,d,i})).concat(LIVE.map(e=>({t:"e",date:e.date,e}))).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:(a.t==="d"?-1:1));
   items.forEach(x=>{
     if(x.t==="e"){g.appendChild(epCard(x.e));return}
     const d=x.d,i=x.i;
-    const b=h("button",{type:"button",class:"card","aria-current":String(i===current),style:`--cl:${d.field[0]};--cdk:${d.field[1]}`});
+    const pu=pageOf(d);const b=pu?h("a",{href:pu,class:"card","aria-current":String(i===current),style:`--cl:${d.field[0]};--cdk:${d.field[1]}`}):h("button",{type:"button",class:"card","aria-current":String(i===current),style:`--cl:${d.field[0]};--cdk:${d.field[1]}`});
     const band=h("span",{class:"cb"});
     band.appendChild(h("span",{class:"cd"},(i===0?"Aujourd'hui":shortDate(d.date))+", "+d.theme.toLowerCase()));
     const ct=h("span",{class:"ct"});ct.textContent=d.title;band.appendChild(ct);
     b.appendChild(band);
     b.appendChild(mini(d));
     const cs=h("span",{class:"cs"});cs.textContent=`${d.src[0]}, ${d.card}`;b.appendChild(cs);
-    b.onclick=()=>{showView("day");render(i);scrollTo({top:0,behavior:reduce?"auto":"smooth"})};
+    if(!pu)b.onclick=()=>{showView("day");render(i);scrollTo({top:0,behavior:reduce?"auto":"smooth"})};
     g.appendChild(b);
   });
   $("#archCount").textContent=`${DAYS.length} chiffres et ${LIVE.length} épisode${LIVE.length>1?"s":""}`;
