@@ -198,9 +198,21 @@ ${foot}
 `;
 fs.writeFileSync(path.join(outDir, "index.html"), list);
 
+/* ---- la page du podcast à sa vraie adresse /podcast/ : la même appli, ouverte sur le podcast ---- */
+{
+  let h = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
+  h = h.replace("<head>", '<head>\n<base href="/">');
+  h = h.replace('<link rel="canonical" href="https://datactu.fr/">', '<link rel="canonical" href="https://datactu.fr/podcast/">');
+  h = h.replace("<title>Datactu</title>", "<title>N'importe quoi, le podcast de Datactu</title>");
+  h = h.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="N\'importe quoi, le podcast de Datactu : une question simple, une enquête de plus de 30 minutes, au moins dix sources. Tous les épisodes à écouter, avec leurs chapitres et leurs sources.">');
+  if (!h.includes('<base href="/">')) throw new Error("index.html : balise <head> introuvable");
+  fs.mkdirSync(path.join(ROOT, "podcast"), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, "podcast", "index.html"), h);
+}
+
 /* ---- sitemap et robots ---- */
 const today = DAYS[0] ? DAYS[0].date : new Date().toISOString().slice(0, 10);
-const urls = [[SITE + "/", today, "daily"], [SITE + "/chiffre/", today, "daily"], [SITE + "/apropos.html", null, "monthly"]].concat(DAYS.map(d => [SITE + href(d), d.date, "yearly"]));
+const urls = [[SITE + "/", today, "daily"], [SITE + "/chiffre/", today, "daily"], [SITE + "/podcast/", today, "weekly"], [SITE + "/apropos.html", null, "monthly"]].concat(DAYS.map(d => [SITE + href(d), d.date, "yearly"]));
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, m, f]) => `  <url><loc>${u}</loc>${m ? `<lastmod>${m}</lastmod>` : ""}<changefreq>${f}</changefreq></url>`).join("\n")}\n</urlset>\n`);
 fs.writeFileSync(path.join(ROOT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`${DAYS.length} pages, sitemap de ${urls.length} adresses`);

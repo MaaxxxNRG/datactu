@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="datactu-site" content="1">
 <meta name="theme-color" content="#ff6a3d">
 <meta name="description" content="Une donnée publique par jour, en une dataviz interactive.">
 <link rel="manifest" href="manifest.webmanifest">
@@ -950,17 +951,20 @@ function podPage(){
   setPlayIcons();
 }
 /* le chiffre du jour garde l'adresse de l'accueil, sans # ; les anciens chiffres gardent leur #date */
-const dayURL=i=>i===0?location.pathname+location.search:"#"+DAYS[i].date;
+/* sur datactu.fr (balise datactu-site), le podcast a sa vraie adresse /podcast/ ; dans l'artefact, on reste sur des # */
+const SITE=!!document.querySelector('meta[name="datactu-site"]')&&!document.documentElement.classList.contains("embed");
+const dayURL=i=>SITE?(i===0?"/":"/#"+DAYS[i].date):(i===0?location.pathname+location.search:"#"+DAYS[i].date);
 function showView(v,push=true){
   view=v;const r=document.documentElement;
+  document.title=v==="pod"?"N'importe quoi, le podcast de Datactu":`${DAYS[current].title} | Datactu`;
   if(v==="pod"){r.dataset.view="pod";podPage()}else{delete r.dataset.view}
   const b=$("#podBtn");b.innerHTML=(v==="pod"?ICON.bars:ICON.head)+`<span class="lbl">${v==="pod"?"Le chiffre":"Le podcast"}</span>`;
   b.setAttribute("aria-label",v==="pod"?"Revenir au chiffre du jour":"Ouvrir la page du podcast");
   const tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute("content",css(v==="pod"?"--pod":"--field"));
-  if(push)history.replaceState(null,"",v==="pod"?"#podcast":dayURL(current));
+  if(push){if(SITE){const u=v==="pod"?"/podcast/":dayURL(current);if(location.pathname+location.hash!==u)history.pushState(null,"",u)}else history.replaceState(null,"",v==="pod"?"#podcast":dayURL(current))}
   scrollTo({top:0});
 }
-$("#podBtn").onclick=()=>{if(view==="pod"){showView("day",false);render(0)}else showView("pod")};
+$("#podBtn").onclick=()=>{if(view==="pod"){render(0,false);showView("day")}else showView("pod")};
 /* le lecteur se montre fermé au départ s'il reste une écoute en cours */
 let dockHidden=false;try{dockHidden=sessionStorage.getItem("nq-dock")==="off"}catch(e){}
 if(LIVE[0]&&!document.documentElement.classList.contains("embed")){curEp=LIVE[0];dockFill(curEp);mediaSession(curEp);aud.src=curEp.audio;const p0=loadPos(curEp);
@@ -1037,7 +1041,8 @@ let lastW=vw(),rt;addEventListener("resize",()=>{hideTip();clearTimeout(rt);rt=s
 const start=Math.max(0,DAYS.findIndex(d=>"#"+d.date===location.hash));
 render(start,false);
 if(document.documentElement.classList.contains("embed")&&parent!==window){const post=()=>{try{parent.postMessage({datactuH:Math.ceil(document.querySelector(".top").getBoundingClientRect().height)},location.origin)}catch(e){}};if(window.ResizeObserver)new ResizeObserver(post).observe(document.querySelector(".top"));addEventListener("load",post);post()}
-if(location.hash==="#podcast")showView("pod",false);
+{const onPod=SITE&&location.pathname.startsWith("/podcast");if(location.hash==="#podcast"||onPod){showView("pod",false);if(SITE&&!onPod)history.replaceState(null,"","/podcast/")}}
+if(SITE)addEventListener("popstate",()=>{if(location.pathname.startsWith("/podcast"))showView("pod",false);else{const k=DAYS.findIndex(d=>"#"+d.date===location.hash);showView("day",false);render(k>=0?k:0,false)}});
 addEventListener("hashchange",()=>{if(location.hash==="#podcast")showView("pod",false);else{const k=DAYS.findIndex(d=>"#"+d.date===location.hash);if(k>=0){showView("day",false);render(k,false)}}});
 }
 </script>
