@@ -1,5 +1,5 @@
 /* Datactu : la page marche hors ligne, les données du jour sont toujours rechargées en priorité */
-const VERSION = "datactu-v36";
+const VERSION = "datactu-v37";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "favicon-32.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
@@ -10,7 +10,8 @@ self.addEventListener("fetch", e => {
   if (url.pathname.endsWith(".mp3") || url.host.endsWith("ausha.co")) return;
   const fresh = url.origin === location.origin && (url.pathname.endsWith("data.js") || url.pathname.endsWith("podcast.js") || url.pathname.endsWith("podcast-infos.js") || url.pathname.endsWith("urls.json") || req.mode === "navigate");
   if (fresh) {
-    e.respondWith(fetch(req).then(r => { const c = r.clone(); caches.open(VERSION).then(k => k.put(req, c)); return r; }).catch(() => caches.match(req).then(r => r || caches.match("index.html"))));
+    /* « no-cache » : on redemande toujours au serveur si la page a changé, sans attendre la fin du cache de 10 minutes */
+    e.respondWith(fetch(url.href, { cache: "no-cache", credentials: "same-origin" }).then(r => { const c = r.clone(); caches.open(VERSION).then(k => k.put(req, c)); return r; }).catch(() => caches.match(req).then(r => r || caches.match("index.html"))));
   } else {
     e.respondWith(caches.match(req).then(r => r || fetch(req).then(n => { if (n.ok && (url.origin === location.origin || url.host.includes("fonts.g"))) { const c = n.clone(); caches.open(VERSION).then(k => k.put(req, c)); } return n; })));
   }
