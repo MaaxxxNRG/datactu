@@ -509,6 +509,8 @@ footer a{color:#f5f0ea}
 </div>
 <audio id="aud" preload="none"></audio>
 <script src="data.js"></script>
+<script>/* pochette du podcast introuvable : on retombe sur la pochette du podcast, sinon on masque l'image (plus jamais de « ? ») */
+document.addEventListener("error",e=>{const t=e.target;if(!t||t.tagName!=="IMG"||!/podcast\//.test(t.getAttribute("src")||""))return;const fb=(window.SHOW&&SHOW.cover)||"podcast/pochette.jpg";if(!t.dataset.fb&&!(t.getAttribute("src")||"").endsWith(fb)){t.dataset.fb="1";t.src=fb}else{t.style.visibility="hidden"}},true);</script>
 <script src="podcast.js"></script>
 <script src="podcast-infos.js"></script>
 <script>/* Sécurité : les fichiers de données sont écrits par des tâches automatiques à partir du web.
