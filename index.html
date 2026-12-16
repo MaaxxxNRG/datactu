@@ -260,9 +260,9 @@ h1{color:var(--hl)}
 .card.ep .cb{border-top:0}
 .card.ep .ct{color:var(--pod-ink)!important}
 /* ===== N'importe quoi : le podcast ===== */
-:root{--pod:#17111d;--pod-2:#241a2c;--pod-3:#3a2c45;--pod-ink:#f7ecdf;--pod-ink-2:#cdbcc9;--sig:#ff6a3d;--on-sig:#1b1310;--ease:cubic-bezier(.23,1,.32,1)}
-@media (prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){--pod:#0d0911;--pod-2:#1b1421;--pod-3:#2f2438}}
-:root:not([data-mode])[data-theme=dark],:root[data-mode=dark]{--pod:#0d0911;--pod-2:#1b1421;--pod-3:#2f2438}
+:root{--pod:#f2e8f4;--pod-2:#fcf8fd;--pod-3:#d9c6df;--pod-ink:#1d1422;--pod-ink-2:#57475e;--sig:#ff6a3d;--sig-t:#c2410c;--on-sig:#1b1310;--ease:cubic-bezier(.23,1,.32,1)}
+@media (prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){--pod:#0d0911;--pod-2:#1b1421;--pod-3:#2f2438;--pod-ink:#f7ecdf;--pod-ink-2:#cdbcc9;--sig:#ff6a3d;--sig-t:#ff6a3d}}
+:root:not([data-mode])[data-theme=dark],:root[data-mode=dark]{--pod:#0d0911;--pod-2:#1b1421;--pod-3:#2f2438;--pod-ink:#f7ecdf;--pod-ink-2:#cdbcc9;--sig:#ff6a3d;--sig-t:#ff6a3d}
 .btn.sig{background:var(--sig);color:var(--on-sig);border-color:var(--on-sig)}
 .btn .lbl{white-space:nowrap}
 /* vue podcast : la barre passe dans la nuit, le chiffre se cache */
@@ -272,10 +272,10 @@ h1{color:var(--hl)}
 #podView{display:none;background:var(--pod);color:var(--pod-ink)}
 [data-view=pod] #podView{display:block}
 .pv-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center;padding-top:36px;padding-bottom:52px}
-.pv-tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--sig)}
+.pv-tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--sig-t)}
 .pv-tag svg{width:18px;height:18px}
-.pv-word{font-family:var(--f-head);font-weight:800;text-transform:uppercase;line-height:.86;font-size:clamp(60px,9vw,140px);margin-top:14px;overflow-wrap:normal}
-.pv-word span{color:var(--sig)}
+.pv-word{font-family:var(--f-head);font-weight:800;text-transform:uppercase;line-height:.86;font-size:clamp(56px,7.6vw,118px);margin-top:14px;overflow-wrap:normal;min-width:0}
+.pv-word span{color:var(--sig-t)}
 .pv-pitch{font-size:20px;line-height:1.4;color:var(--pod-ink-2);margin-top:16px;max-width:32ch}
 .plat{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .plat a{font-size:14px;font-weight:700;color:var(--pod-ink);border:2px solid var(--pod-3);border-radius:var(--r-in);padding:9px 12px;text-decoration:none;transition:border-color .15s ease}
@@ -293,7 +293,7 @@ h1{color:var(--hl)}
 .eps{list-style:none;border-top:2px solid var(--pod-3)}
 .eps>li{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--pod-3)}
 .eps .ph{display:grid;place-items:center;aspect-ratio:1;border-radius:var(--r-in);border:2px solid var(--pod-3);font-family:var(--f-head);font-size:36px;color:var(--pod-3)}
-.eps .n{font-size:14px;font-weight:700;color:var(--sig)}
+.eps .n{font-size:14px;font-weight:700;color:var(--sig-t)}
 .eps>li.soon .n{color:var(--pod-ink-2)}
 .eps h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(22px,2.4vw,30px);line-height:.95;margin-top:4px}
 .eps p{font-size:15px;color:var(--pod-ink-2);margin-top:4px}
@@ -301,7 +301,7 @@ h1{color:var(--hl)}
 .eps .more{grid-column:1/-1}
 .more summary{display:inline-flex;gap:10px;align-items:baseline;cursor:pointer;font-weight:700;font-size:15px;color:var(--pod-ink);padding:8px 0;list-style:none}
 .more summary::-webkit-details-marker{display:none}
-.more summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border:2px solid var(--pod-3);border-radius:var(--r-in);font-size:15px;line-height:1;color:var(--sig)}
+.more summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border:2px solid var(--pod-3);border-radius:var(--r-in);font-size:15px;line-height:1;color:var(--sig-t)}
 .more[open] summary::before{content:"−"}
 .more summary span{font-weight:500;font-size:14px;color:var(--pod-ink-2)}
 .more-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;padding:12px 0 18px}
@@ -311,7 +311,7 @@ h1{color:var(--hl)}
 .chap{list-style:none;border-top:1px solid var(--pod-3)}
 .chap li{border-bottom:1px solid var(--pod-3)}
 .chap button,.chap span{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:12px;width:100%;text-align:left;padding:8px 4px;font-size:15px;color:var(--pod-ink);border-radius:var(--r-in)}
-.chap b{font-variant-numeric:tabular-nums;color:var(--sig);min-width:3.2em}
+.chap b{font-variant-numeric:tabular-nums;color:var(--sig-t);min-width:3.2em}
 @media (hover:hover) and (pointer:fine){.chap button:hover{background:var(--pod-2)}}
 .srcs{list-style:none;counter-reset:s;max-height:520px;overflow:auto;border-top:1px solid var(--pod-3);padding-right:6px}
 .srcs li{counter-increment:s;display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:8px 0;border-bottom:1px solid var(--pod-3);font-size:15px;line-height:1.4}
@@ -332,7 +332,7 @@ h1{color:var(--hl)}
 .bridge{background:var(--pod);color:var(--pod-ink);border-bottom:2px solid var(--ink)}
 .bridge .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center;padding-top:26px;padding-bottom:26px}
 .bridge img{width:96px;height:96px;border-radius:var(--r-in);border:2px solid var(--ink);display:block}
-.bridge .k{font-size:14px;font-weight:700;color:var(--sig);display:flex;gap:8px;align-items:center}
+.bridge .k{font-size:14px;font-weight:700;color:var(--sig-t);display:flex;gap:8px;align-items:center}
 .bridge .k svg{width:18px;height:18px}
 .bridge h2{font-size:clamp(28px,3.4vw,44px);margin-top:6px}
 .bridge p{font-size:15px;color:var(--pod-ink-2);margin-top:6px}
@@ -377,7 +377,7 @@ footer{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 130px)}
 
 /* repasse 16 déc. : le podcast garde ses couleurs quel que soit le chiffre du jour */
 .pv-word{color:var(--pod-ink)!important}
-.pv-word span{color:var(--sig)}
+.pv-word span{color:var(--sig-t)}
 /* pied de page : sombre dans les deux modes, label réseaux sur sa ligne sur téléphone */
 footer{background:#141117;color:#f5f0ea}
 footer a{color:#f5f0ea}
