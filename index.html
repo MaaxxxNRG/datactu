@@ -21,6 +21,7 @@
 <script>
 /* thème appliqué avant le rendu : jour, nuit ou système */
 (function(){try{var t=localStorage.getItem("datactu-theme");if(t==="light"||t==="dark")document.documentElement.dataset.mode=t}catch(e){}})();
+if(/[?&]embed\b/.test(location.search))document.documentElement.classList.add("embed");
 </script>
 <style>
 /* Hallmark · Carnival · app screen (daily data sheet) · playful-editorial · signature: the day's colour field to every edge, a poster headline, the chart pinned on a card you scrub */
@@ -277,6 +278,12 @@ h1{color:var(--hl)}
 .perma{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-weight:700;font-size:15px}
 .perma a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
 .perma[hidden]{display:none}
+/* mode embed : la page d'un chiffre n'affiche que le graphique */
+html.embed .bar,html.embed .intro,html.embed #podView,html.embed main,html.embed footer,html.embed #dock{display:none!important}
+html.embed .top{padding:0;border:0}
+html.embed .hero{padding:2px 8px 10px 2px;max-width:none;margin:0}
+html.embed .hero-grid{display:block}
+html.embed body{background:var(--field)}
 /* ===== N'importe quoi : le podcast ===== */
 :root{--pod:#f7ecda;--pod-2:#fffaf1;--pod-3:#e0ccae;--pod-ink:#1b1310;--pod-ink-2:#5c4a3e;--sig:#ff6a3d;--sig-t:#c2410c;--on-sig:#1b1310;--ease:cubic-bezier(.23,1,.32,1)}
 @media (prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){--pod:#0d0911;--pod-2:#1b1421;--pod-3:#2f2438;--pod-ink:#f7ecdf;--pod-ink-2:#cdbcc9;--sig:#ff6a3d;--sig-t:#ff6a3d}}
@@ -949,7 +956,7 @@ function showView(v,push=true){
 $("#podBtn").onclick=()=>showView(view==="pod"?"day":"pod");
 /* le lecteur se montre fermé au départ s'il reste une écoute en cours */
 let dockHidden=false;try{dockHidden=sessionStorage.getItem("nq-dock")==="off"}catch(e){}
-if(LIVE[0]){curEp=LIVE[0];dockFill(curEp);mediaSession(curEp);aud.src=curEp.audio;const p0=loadPos(curEp);
+if(LIVE[0]&&!document.documentElement.classList.contains("embed")){curEp=LIVE[0];dockFill(curEp);mediaSession(curEp);aud.src=curEp.audio;const p0=loadPos(curEp);
   if(p0>5){$("#dkCur").textContent=hms(p0);seek.value=Math.round(p0/curEp.secs*1000);pendingAt=p0}
   if(!dockHidden)dock.classList.remove("off");setPlayIcons()}
 
@@ -1018,6 +1025,7 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{if(!do
 let lastW=vw(),rt;addEventListener("resize",()=>{hideTip();clearTimeout(rt);rt=setTimeout(()=>{const w=vw();if(Math.abs(w-lastW)>40){lastW=w;render(current,false)}},200)});
 const start=Math.max(0,DAYS.findIndex(d=>"#"+d.date===location.hash));
 render(start,false);
+if(document.documentElement.classList.contains("embed")&&parent!==window){const post=()=>{try{parent.postMessage({datactuH:Math.ceil(document.querySelector(".top").getBoundingClientRect().height)},location.origin)}catch(e){}};if(window.ResizeObserver)new ResizeObserver(post).observe(document.querySelector(".top"));addEventListener("load",post);post()}
 if(location.hash==="#podcast")showView("pod",false);
 addEventListener("hashchange",()=>{if(location.hash==="#podcast")showView("pod",false);else{const k=DAYS.findIndex(d=>"#"+d.date===location.hash);if(k>=0){showView("day",false);render(k,false)}}});
 }

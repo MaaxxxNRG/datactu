@@ -42,16 +42,23 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .chip{display:inline-flex;gap:8px;align-items:center;background:var(--hl);color:var(--band);font-weight:700;font-size:14px;padding:5px 10px;border-radius:4px}
 .chip span{font-weight:500;opacity:.85}
 .when{font-size:15px;font-weight:500;margin:0 0 14px}
-h1{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(46px,8vw,104px);line-height:.92;margin:14px 0 14px;color:var(--hl);text-wrap:balance;overflow-wrap:break-word}
+h1{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(46px,6vw,88px);line-height:.92;margin:14px 0 14px;color:var(--hl);text-wrap:balance;overflow-wrap:break-word}
 .lede{font-size:clamp(19px,2.2vw,23px);line-height:1.4;max-width:40ch;margin:0}
-.big{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:20px 28px;align-items:end;margin-top:30px}
-.big b{font-family:var(--f-head);font-weight:800;font-size:clamp(72px,12vw,150px);line-height:.85;color:var(--hl);white-space:nowrap}
+.big{display:grid;gap:10px;margin-top:28px}
+.big b{font-family:var(--f-head);font-weight:800;font-size:clamp(68px,8vw,120px);line-height:.85;color:var(--hl);white-space:nowrap}
 .big p{margin:0;font-size:17px;line-height:1.45;max-width:46ch}
-.ro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 0;padding:0;list-style:none;max-width:760px}
+.ro{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:24px 0 0;padding:0;list-style:none}
+.ro li{display:flex;align-items:baseline;gap:12px}
 .ro li{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:6px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px}
 .ro b{display:block;font-family:var(--f-head);font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1;white-space:nowrap}
 .ro span{display:block;font-size:14px;color:var(--ink-2);margin-top:4px}
-.cta{margin-top:30px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn.ghost{background:transparent;color:var(--on-band);border-color:var(--on-band);box-shadow:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.viz{margin:0}
+.viz iframe{display:block;width:100%;height:560px;border:0;background:transparent}
+.viz figcaption{font-size:14px;margin-top:4px;max-width:60ch}
+.viz figcaption:empty{display:none}
 main{padding:44px 0 20px}
 h2{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(34px,5vw,48px);line-height:1;margin:0 0 18px}
 h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(25px,3.2vw,30px);line-height:1.05;margin:32px 0 10px}
@@ -84,22 +91,28 @@ h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:
 footer{margin-top:56px;background:#141117;color:#f5f0ea;padding:22px 0 calc(22px + env(safe-area-inset-bottom,0px));font-size:14px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 footer nav{display:flex;gap:16px;flex-wrap:wrap}
-@media (max-width:640px){.big{grid-template-columns:minmax(0,1fr)}.ro{grid-template-columns:minmax(0,1fr)}.ro li{display:flex;align-items:baseline;gap:12px}.bil,.pn{grid-template-columns:minmax(0,1fr)}.pn li:last-child a{text-align:left}.src li{grid-template-columns:minmax(0,1fr)}.list a{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:901px){.viz{position:sticky;top:20px}}
+@media (max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr);gap:0}.hl{display:contents}.hl>*{order:0}.viz{order:1;margin-top:24px}.hl>.big,.hl>.ro{order:2}}
+@media (max-width:640px){.bil,.pn{grid-template-columns:minmax(0,1fr)}.pn li:last-child a{text-align:left}.src li{grid-template-columns:minmax(0,1fr)}.list a{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 :root{--fl:#8fd3ff}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"1 498 heures de travail par an","description":"C'est la moyenne d'un travailleur en France, selon l'OCDE. C'est le temps de travail annuel moyen d'un travailleur en France, temps partiels compris.","datePublished":"2026-11-30T07:00:00+01:00","dateModified":"2026-11-30T07:00:00+01:00","inLanguage":"fr-FR","mainEntityOfPage":"https://datactu.fr/chiffre/1-498-heures-de-travail-par-an/","articleSection":"Travail","wordCount":196,"author":{"@type":"Organization","name":"Datactu","url":"https://datactu.fr/"},"publisher":{"@type":"Organization","name":"Datactu","url":"https://datactu.fr/","logo":{"@type":"ImageObject","url":"https://datactu.fr/icon-512.png"}},"citation":[{"@type":"CreativeWork","name":"OCDE, indicateur « Hours worked »","url":"https://www.oecd.org/en/data/indicators/hours-worked.html"},{"@type":"CreativeWork","name":"Compilation des séries OCDE par pays (Wikipédia)","url":"https://en.wikipedia.org/wiki/List_of_countries_by_average_annual_labor_hours"},{"@type":"CreativeWork","name":"Public Sénat, heures par habitant France / Allemagne","url":"https://www.publicsenat.fr/actualites/emploi/budget-2026-les-francais-travaillent-ils-vraiment-100-heures-de-moins-que-les-allemands-comme-laffirme-amelie-de-montchalin"}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="mark" href="/"><img src="/icon.svg" alt="" width="34" height="34"><span>Datactu</span></a><a class="btn" href="/#2026-11-30"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7"/></svg><span>Le graphique interactif</span></a></div></header>
-<section class="hero"><div class="wrap">
+<header class="top"><div class="wrap"><a class="mark" href="/"><img src="/icon.svg" alt="" width="34" height="34"><span>Datactu</span></a><nav class="acts"><a class="btn ghost" href="/chiffre/">Tous les chiffres</a><a class="btn" href="/"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9.5 10 3.5l7 6V17h-4.5v-4.5h-5V17H3z"/></svg><span>Accueil</span></a></nav></div></header>
+<section class="hero"><div class="wrap hgrid"><div class="hl">
   <p class="when"><time datetime="2026-11-30">lundi 30 novembre 2026</time></p>
   <span class="chip">OCDE <span>Travail</span></span>
   <h1>1&nbsp;498 heures de travail par an</h1>
   <p class="lede">C&#39;est la moyenne d&#39;un travailleur en France, selon l&#39;OCDE.</p>
   <div class="big"><b>1&nbsp;498&nbsp;h</b><p>C&#39;est le temps de travail annuel moyen d&#39;un travailleur en France, temps partiels compris.</p></div>
   <ul class="ro"><li><b>1&nbsp;498&nbsp;h</b><span>France</span></li><li><b>1&nbsp;332&nbsp;h</b><span>Allemagne</span></li><li><b>1&nbsp;800&nbsp;h</b><span>États-Unis</span></li></ul>
-  <p class="cta"><a class="btn" href="/#2026-11-30"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7"/></svg><span>Voir le graphique interactif</span></a></p>
+  </div>
+  <figure class="viz"><iframe id="viz" src="/index.html?embed=1#2026-11-30" title="Graphique interactif : 1 498 heures de travail par an"></iframe>
+  <noscript><p><a href="/#2026-11-30">Voir le graphique sur Datactu</a></p></noscript>
+  <figcaption>Heures travaillées par an et par travailleur, pays de l&#39;OCDE.</figcaption></figure>
 </div></section>
+<script>addEventListener("message",function(e){if(e.origin===location.origin&&e.data&&e.data.datactuH>100){document.getElementById("viz").style.height=Math.min(4000,e.data.datactuH)+"px"}})</script>
 <main><article class="wrap narrow">
   <h2>Ce que dit ce chiffre</h2>
   <div class="prose">

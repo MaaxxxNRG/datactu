@@ -52,16 +52,23 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .chip{display:inline-flex;gap:8px;align-items:center;background:var(--hl);color:var(--band);font-weight:700;font-size:14px;padding:5px 10px;border-radius:4px}
 .chip span{font-weight:500;opacity:.85}
 .when{font-size:15px;font-weight:500;margin:0 0 14px}
-h1{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(46px,8vw,104px);line-height:.92;margin:14px 0 14px;color:var(--hl);text-wrap:balance;overflow-wrap:break-word}
+h1{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(46px,6vw,88px);line-height:.92;margin:14px 0 14px;color:var(--hl);text-wrap:balance;overflow-wrap:break-word}
 .lede{font-size:clamp(19px,2.2vw,23px);line-height:1.4;max-width:40ch;margin:0}
-.big{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:20px 28px;align-items:end;margin-top:30px}
-.big b{font-family:var(--f-head);font-weight:800;font-size:clamp(72px,12vw,150px);line-height:.85;color:var(--hl);white-space:nowrap}
+.big{display:grid;gap:10px;margin-top:28px}
+.big b{font-family:var(--f-head);font-weight:800;font-size:clamp(68px,8vw,120px);line-height:.85;color:var(--hl);white-space:nowrap}
 .big p{margin:0;font-size:17px;line-height:1.45;max-width:46ch}
-.ro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 0;padding:0;list-style:none;max-width:760px}
+.ro{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:24px 0 0;padding:0;list-style:none}
+.ro li{display:flex;align-items:baseline;gap:12px}
 .ro li{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:6px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px}
 .ro b{display:block;font-family:var(--f-head);font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1;white-space:nowrap}
 .ro span{display:block;font-size:14px;color:var(--ink-2);margin-top:4px}
-.cta{margin-top:30px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn.ghost{background:transparent;color:var(--on-band);border-color:var(--on-band);box-shadow:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.viz{margin:0}
+.viz iframe{display:block;width:100%;height:560px;border:0;background:transparent}
+.viz figcaption{font-size:14px;margin-top:4px;max-width:60ch}
+.viz figcaption:empty{display:none}
 main{padding:44px 0 20px}
 h2{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(34px,5vw,48px);line-height:1;margin:0 0 18px}
 h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(25px,3.2vw,30px);line-height:1.05;margin:32px 0 10px}
@@ -94,9 +101,12 @@ h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:
 footer{margin-top:56px;background:#141117;color:#f5f0ea;padding:22px 0 calc(22px + env(safe-area-inset-bottom,0px));font-size:14px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 footer nav{display:flex;gap:16px;flex-wrap:wrap}
-@media (max-width:640px){.big{grid-template-columns:minmax(0,1fr)}.ro{grid-template-columns:minmax(0,1fr)}.ro li{display:flex;align-items:baseline;gap:12px}.bil,.pn{grid-template-columns:minmax(0,1fr)}.pn li:last-child a{text-align:left}.src li{grid-template-columns:minmax(0,1fr)}.list a{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:901px){.viz{position:sticky;top:20px}}
+@media (max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr);gap:0}.hl{display:contents}.hl>*{order:0}.viz{order:1;margin-top:24px}.hl>.big,.hl>.ro{order:2}}
+@media (max-width:640px){.bil,.pn{grid-template-columns:minmax(0,1fr)}.pn li:last-child a{text-align:left}.src li{grid-template-columns:minmax(0,1fr)}.list a{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 `;
+const HOME = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9.5 10 3.5l7 6V17h-4.5v-4.5h-5V17H3z"/></svg>';
 const ARROW = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7"/></svg>';
 const head = ({ title, desc, canon, img, fl, ld, noindex }) => `<!DOCTYPE html>
 <html lang="fr">
@@ -121,7 +131,7 @@ ${img ? `<meta property="og:image" content="${img}">\n<meta name="twitter:card" 
 <script>(function(){try{var t=localStorage.getItem("datactu-theme");if(t==="light"||t==="dark")document.documentElement.dataset.mode=t}catch(e){}})();</script>
 <style>/* Datactu · Carnival · page d'un chiffre */${CSS}:root{--fl:${fl}}</style>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>\n` : ""}</head>`;
-const top = cta => `<header class="top"><div class="wrap"><a class="mark" href="/"><img src="/icon.svg" alt="" width="34" height="34"><span>Datactu</span></a>${cta}</div></header>`;
+const top = cta => `<header class="top"><div class="wrap"><a class="mark" href="/"><img src="/icon.svg" alt="" width="34" height="34"><span>Datactu</span></a><nav class="acts">${cta}<a class="btn" href="/">${HOME}<span>Accueil</span></a></nav></div></header>`;
 const foot = `<footer><div class="wrap"><span>Datactu : un chiffre par jour, tiré d'une base de données publique.</span><nav><a href="/chiffre/">Tous les chiffres</a><a href="/apropos.html">À propos</a><a href="/mentions.html">Mentions légales</a></nav></div></footer>`;
 
 /* ---- une page par chiffre ---- */
@@ -139,17 +149,20 @@ function page(d, i) {
   if (img) ld.image = [img];
   return `${head({ title, desc, canon, img, fl, ld })}
 <body>
-${top(`<a class="btn" href="/#${esc(d.date)}">${ARROW}<span>Le graphique interactif</span></a>`)}
-<section class="hero"><div class="wrap">
+${top(`<a class="btn ghost" href="/chiffre/">Tous les chiffres</a>`)}
+<section class="hero"><div class="wrap hgrid"><div class="hl">
   <p class="when"><time datetime="${esc(d.date)}">${esc(longDate(d.date))}</time></p>
   <span class="chip">${esc((d.src || [])[0])} <span>${esc(d.theme)}</span></span>
   <h1>${nb(d.title)}</h1>
   <p class="lede">${nb(d.lede)}</p>
-  ${bil ? `<ul class="bil">${d.data.items.map(it => { const u = url(it.u); return `<li><b>${nb(it.v)}</b><strong>${nb(it.w)}</strong><p>${nb(it.d)}</p>${u ? `<a href="${esc(u)}" rel="noopener">${nb(it.s)}</a>` : `<span>${nb(it.s)}</span>`}</li>`; }).join("")}</ul>`
-       : `${ig.big ? `<div class="big"><b>${nb(ig.big)}</b><p>${nb(ig.bigLabel)}</p></div>` : ""}
+  ${bil ? "" : `${ig.big ? `<div class="big"><b>${nb(ig.big)}</b><p>${nb(ig.bigLabel)}</p></div>` : ""}
   ${(ig.ro || []).length ? `<ul class="ro">${ig.ro.map(r => `<li><b>${nb(r[0])}</b><span>${nb(r[1])}</span></li>`).join("")}</ul>` : ""}`}
-  <p class="cta"><a class="btn" href="/#${esc(d.date)}">${ARROW}<span>Voir le graphique interactif</span></a></p>
+  </div>
+  <figure class="viz"><iframe id="viz" src="/index.html?embed=1#${esc(d.date)}" title="Graphique interactif : ${esc(d.title)}"></iframe>
+  <noscript><p><a href="/#${esc(d.date)}">Voir le graphique sur Datactu</a></p></noscript>
+  <figcaption>${esc(ig.chartCaption || "")}</figcaption></figure>
 </div></section>
+<script>addEventListener("message",function(e){if(e.origin===location.origin&&e.data&&e.data.datactuH>100){document.getElementById("viz").style.height=Math.min(4000,e.data.datactuH)+"px"}})</script>
 <main><article class="wrap narrow">
   <h2>Ce que dit ce chiffre</h2>
   <div class="prose">
@@ -176,7 +189,7 @@ fs.writeFileSync(MAP_FILE, JSON.stringify(MAP, null, 1) + "\n");
 /* ---- page « Tous les chiffres » ---- */
 const list = `${head({ title: "Tous les chiffres | Datactu", desc: "Tous les chiffres publiés par Datactu : un chiffre par jour tiré de données publiques, expliqué et sourcé.", canon: SITE + "/chiffre/", fl: "#ff6a3d" })}
 <body>
-${top(`<a class="btn" href="/">${ARROW}<span>Le chiffre du jour</span></a>`)}
+${top("")}
 <section class="hero"><div class="wrap"><h1>Tous les chiffres</h1><p class="lede">Un chiffre par jour, tiré de données publiques, expliqué et sourcé.</p></div></section>
 <main><div class="wrap narrow"><ul class="list">${DAYS.map(d => `<li><a href="${href(d)}"><small><i style="background:${col((d.field || [])[0])}"></i>${esc(longDate(d.date))}</small><span>${nb(d.title)}</span></a></li>`).join("")}</ul></div></main>
 ${foot}

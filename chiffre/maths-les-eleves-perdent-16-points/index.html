@@ -44,16 +44,23 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .chip{display:inline-flex;gap:8px;align-items:center;background:var(--hl);color:var(--band);font-weight:700;font-size:14px;padding:5px 10px;border-radius:4px}
 .chip span{font-weight:500;opacity:.85}
 .when{font-size:15px;font-weight:500;margin:0 0 14px}
-h1{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(46px,8vw,104px);line-height:.92;margin:14px 0 14px;color:var(--hl);text-wrap:balance;overflow-wrap:break-word}
+h1{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(46px,6vw,88px);line-height:.92;margin:14px 0 14px;color:var(--hl);text-wrap:balance;overflow-wrap:break-word}
 .lede{font-size:clamp(19px,2.2vw,23px);line-height:1.4;max-width:40ch;margin:0}
-.big{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:20px 28px;align-items:end;margin-top:30px}
-.big b{font-family:var(--f-head);font-weight:800;font-size:clamp(72px,12vw,150px);line-height:.85;color:var(--hl);white-space:nowrap}
+.big{display:grid;gap:10px;margin-top:28px}
+.big b{font-family:var(--f-head);font-weight:800;font-size:clamp(68px,8vw,120px);line-height:.85;color:var(--hl);white-space:nowrap}
 .big p{margin:0;font-size:17px;line-height:1.45;max-width:46ch}
-.ro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 0;padding:0;list-style:none;max-width:760px}
+.ro{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:24px 0 0;padding:0;list-style:none}
+.ro li{display:flex;align-items:baseline;gap:12px}
 .ro li{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:6px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px}
 .ro b{display:block;font-family:var(--f-head);font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1;white-space:nowrap}
 .ro span{display:block;font-size:14px;color:var(--ink-2);margin-top:4px}
-.cta{margin-top:30px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn.ghost{background:transparent;color:var(--on-band);border-color:var(--on-band);box-shadow:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.viz{margin:0}
+.viz iframe{display:block;width:100%;height:560px;border:0;background:transparent}
+.viz figcaption{font-size:14px;margin-top:4px;max-width:60ch}
+.viz figcaption:empty{display:none}
 main{padding:44px 0 20px}
 h2{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(34px,5vw,48px);line-height:1;margin:0 0 18px}
 h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(25px,3.2vw,30px);line-height:1.05;margin:32px 0 10px}
@@ -86,22 +93,28 @@ h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:
 footer{margin-top:56px;background:#141117;color:#f5f0ea;padding:22px 0 calc(22px + env(safe-area-inset-bottom,0px));font-size:14px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 footer nav{display:flex;gap:16px;flex-wrap:wrap}
-@media (max-width:640px){.big{grid-template-columns:minmax(0,1fr)}.ro{grid-template-columns:minmax(0,1fr)}.ro li{display:flex;align-items:baseline;gap:12px}.bil,.pn{grid-template-columns:minmax(0,1fr)}.pn li:last-child a{text-align:left}.src li{grid-template-columns:minmax(0,1fr)}.list a{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:901px){.viz{position:sticky;top:20px}}
+@media (max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr);gap:0}.hl{display:contents}.hl>*{order:0}.viz{order:1;margin-top:24px}.hl>.big,.hl>.ro{order:2}}
+@media (max-width:640px){.bil,.pn{grid-template-columns:minmax(0,1fr)}.pn li:last-child a{text-align:left}.src li{grid-template-columns:minmax(0,1fr)}.list a{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 :root{--fl:#ffb547}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Maths : les élèves perdent 16 points","description":"458 points au test PISA 2025, contre 474 en 2022. C'est le recul de la France en mathématiques à PISA entre 2022 et 2025 : de 474 à 458 points.","datePublished":"2026-12-07T07:00:00+01:00","dateModified":"2026-12-07T07:00:00+01:00","inLanguage":"fr-FR","mainEntityOfPage":"https://datactu.fr/chiffre/maths-les-eleves-perdent-16-points/","articleSection":"Éducation","wordCount":234,"author":{"@type":"Organization","name":"Datactu","url":"https://datactu.fr/"},"publisher":{"@type":"Organization","name":"Datactu","url":"https://datactu.fr/","logo":{"@type":"ImageObject","url":"https://datactu.fr/icon-512.png"}},"citation":[{"@type":"CreativeWork","name":"DEPP, Note d'information n° 26.40 : PISA 2025, culture mathématique","url":"https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-40pisa-mathspdf-520231.pdf"},{"@type":"CreativeWork","name":"Ministère de l'Éducation nationale, PISA 2025 : une baisse des résultats commune à l'OCDE","url":"https://www.education.gouv.fr/sites/default/files/document/pisa-2025-une-baisse-des-r-sultats-commune-l-ocde-un-rel-vement-poursuivre-520338.pdf"},{"@type":"CreativeWork","name":"OCDE, PISA 2025 : forte baisse de niveau en lecture et en mathématiques","url":"https://www.oecd.org/fr/about/news/press-releases/2026/09/pisa-2025-students-reading-and-mathematics-performance-declined-sharply-across-the-oecd.html"},{"@type":"CreativeWork","name":"L'Étudiant, PISA 2025 : le niveau des élèves français continue de reculer","url":"https://www.letudiant.fr/lycee/pisa-2025-le-niveau-des-eleves-francais-continue-de-reculer.html"}],"image":["https://datactu.fr/ig/2026-12-07/slide-1.jpg"]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="mark" href="/"><img src="/icon.svg" alt="" width="34" height="34"><span>Datactu</span></a><a class="btn" href="/#2026-12-07"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7"/></svg><span>Le graphique interactif</span></a></div></header>
-<section class="hero"><div class="wrap">
+<header class="top"><div class="wrap"><a class="mark" href="/"><img src="/icon.svg" alt="" width="34" height="34"><span>Datactu</span></a><nav class="acts"><a class="btn ghost" href="/chiffre/">Tous les chiffres</a><a class="btn" href="/"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9.5 10 3.5l7 6V17h-4.5v-4.5h-5V17H3z"/></svg><span>Accueil</span></a></nav></div></header>
+<section class="hero"><div class="wrap hgrid"><div class="hl">
   <p class="when"><time datetime="2026-12-07">lundi 7 décembre 2026</time></p>
   <span class="chip">OCDE <span>Éducation</span></span>
   <h1>Maths&nbsp;: les élèves perdent 16 points</h1>
   <p class="lede">458 points au test PISA 2025, contre 474 en 2022.</p>
   <div class="big"><b>−16 pts</b><p>C&#39;est le recul de la France en mathématiques à PISA entre 2022 et 2025&nbsp;: de 474 à 458 points.</p></div>
   <ul class="ro"><li><b>458</b><span>points en maths</span></li><li><b>456</b><span>en compréhension de l&#39;écrit</span></li><li><b>5&nbsp;%</b><span>d&#39;élèves très performants en maths</span></li></ul>
-  <p class="cta"><a class="btn" href="/#2026-12-07"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7"/></svg><span>Voir le graphique interactif</span></a></p>
+  </div>
+  <figure class="viz"><iframe id="viz" src="/index.html?embed=1#2026-12-07" title="Graphique interactif : Maths : les élèves perdent 16 points"></iframe>
+  <noscript><p><a href="/#2026-12-07">Voir le graphique sur Datactu</a></p></noscript>
+  <figcaption>Score moyen de la France à PISA en 2022 (pointillé) et en 2025, en points, par domaine.</figcaption></figure>
 </div></section>
+<script>addEventListener("message",function(e){if(e.origin===location.origin&&e.data&&e.data.datactuH>100){document.getElementById("viz").style.height=Math.min(4000,e.data.datactuH)+"px"}})</script>
 <main><article class="wrap narrow">
   <h2>Ce que dit ce chiffre</h2>
   <div class="prose">

@@ -44,16 +44,23 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .chip{display:inline-flex;gap:8px;align-items:center;background:var(--hl);color:var(--band);font-weight:700;font-size:14px;padding:5px 10px;border-radius:4px}
 .chip span{font-weight:500;opacity:.85}
 .when{font-size:15px;font-weight:500;margin:0 0 14px}
-h1{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(46px,8vw,104px);line-height:.92;margin:14px 0 14px;color:var(--hl);text-wrap:balance;overflow-wrap:break-word}
+h1{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(46px,6vw,88px);line-height:.92;margin:14px 0 14px;color:var(--hl);text-wrap:balance;overflow-wrap:break-word}
 .lede{font-size:clamp(19px,2.2vw,23px);line-height:1.4;max-width:40ch;margin:0}
-.big{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:20px 28px;align-items:end;margin-top:30px}
-.big b{font-family:var(--f-head);font-weight:800;font-size:clamp(72px,12vw,150px);line-height:.85;color:var(--hl);white-space:nowrap}
+.big{display:grid;gap:10px;margin-top:28px}
+.big b{font-family:var(--f-head);font-weight:800;font-size:clamp(68px,8vw,120px);line-height:.85;color:var(--hl);white-space:nowrap}
 .big p{margin:0;font-size:17px;line-height:1.45;max-width:46ch}
-.ro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 0;padding:0;list-style:none;max-width:760px}
+.ro{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:24px 0 0;padding:0;list-style:none}
+.ro li{display:flex;align-items:baseline;gap:12px}
 .ro li{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:6px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px}
 .ro b{display:block;font-family:var(--f-head);font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1;white-space:nowrap}
 .ro span{display:block;font-size:14px;color:var(--ink-2);margin-top:4px}
-.cta{margin-top:30px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn.ghost{background:transparent;color:var(--on-band);border-color:var(--on-band);box-shadow:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.viz{margin:0}
+.viz iframe{display:block;width:100%;height:560px;border:0;background:transparent}
+.viz figcaption{font-size:14px;margin-top:4px;max-width:60ch}
+.viz figcaption:empty{display:none}
 main{padding:44px 0 20px}
 h2{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(34px,5vw,48px);line-height:1;margin:0 0 18px}
 h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(25px,3.2vw,30px);line-height:1.05;margin:32px 0 10px}
@@ -86,22 +93,28 @@ h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:
 footer{margin-top:56px;background:#141117;color:#f5f0ea;padding:22px 0 calc(22px + env(safe-area-inset-bottom,0px));font-size:14px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 footer nav{display:flex;gap:16px;flex-wrap:wrap}
-@media (max-width:640px){.big{grid-template-columns:minmax(0,1fr)}.ro{grid-template-columns:minmax(0,1fr)}.ro li{display:flex;align-items:baseline;gap:12px}.bil,.pn{grid-template-columns:minmax(0,1fr)}.pn li:last-child a{text-align:left}.src li{grid-template-columns:minmax(0,1fr)}.list a{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:901px){.viz{position:sticky;top:20px}}
+@media (max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr);gap:0}.hl{display:contents}.hl>*{order:0}.viz{order:1;margin-top:24px}.hl>.big,.hl>.ro{order:2}}
+@media (max-width:640px){.bil,.pn{grid-template-columns:minmax(0,1fr)}.pn li:last-child a{text-align:left}.src li{grid-template-columns:minmax(0,1fr)}.list a{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 :root{--fl:#ffd23f}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Passe Navigo : +24 % depuis 2020","description":"93,40 € par mois dès janvier, contre 75,20 € en 2020. Le passe Navigo mensuel coûtera 93,40 € au 1er janvier 2027, contre 75,20 € en 2020.","datePublished":"2026-12-15T07:00:00+01:00","dateModified":"2026-12-15T07:00:00+01:00","inLanguage":"fr-FR","mainEntityOfPage":"https://datactu.fr/chiffre/passe-navigo-24-depuis-2020/","articleSection":"Transports","wordCount":258,"author":{"@type":"Organization","name":"Datactu","url":"https://datactu.fr/"},"publisher":{"@type":"Organization","name":"Datactu","url":"https://datactu.fr/","logo":{"@type":"ImageObject","url":"https://datactu.fr/icon-512.png"}},"citation":[{"@type":"CreativeWork","name":"Île-de-France Mobilités, Le passe Navigo à 93,40 € en 2027 : pourquoi ?","url":"https://www.iledefrance-mobilites.fr/en/actualites/passe-navigo-augmentation-pourquoi"},{"@type":"CreativeWork","name":"Île-de-France Mobilités, rapport sur le budget primitif 2027 (séance du 9 décembre 2026)","url":"https://www.iledefrance-mobilites.fr/medias/portail-idfm/L7AJFgOhKepONabM_RapportBP2027.pdf"},{"@type":"CreativeWork","name":"Économie Matin, tous les nouveaux tarifs annoncés pour 2027","url":"https://www.economiematin.fr/?p=245347"},{"@type":"CreativeWork","name":"Déplacements Pros, le Navigo à 90,80 € en 2026","url":"https://www.deplacementspros.com/transport/nouvelle-augmentation-du-prix-du-passe-navigo-qui-passera-a-9080-euros-en-2026"}],"image":["https://datactu.fr/ig/2026-12-15/slide-1.jpg"]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="mark" href="/"><img src="/icon.svg" alt="" width="34" height="34"><span>Datactu</span></a><a class="btn" href="/#2026-12-15"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7"/></svg><span>Le graphique interactif</span></a></div></header>
-<section class="hero"><div class="wrap">
+<header class="top"><div class="wrap"><a class="mark" href="/"><img src="/icon.svg" alt="" width="34" height="34"><span>Datactu</span></a><nav class="acts"><a class="btn ghost" href="/chiffre/">Tous les chiffres</a><a class="btn" href="/"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9.5 10 3.5l7 6V17h-4.5v-4.5h-5V17H3z"/></svg><span>Accueil</span></a></nav></div></header>
+<section class="hero"><div class="wrap hgrid"><div class="hl">
   <p class="when"><time datetime="2026-12-15">mardi 15 décembre 2026</time></p>
   <span class="chip">Île-de-France Mobilités <span>Transports</span></span>
   <h1>Passe Navigo : +24&nbsp;% depuis 2020</h1>
   <p class="lede">93,40&nbsp;€ par mois dès janvier, contre 75,20&nbsp;€ en 2020.</p>
   <div class="big"><b>+24&nbsp;%</b><p>Le passe Navigo mensuel coûtera 93,40&nbsp;€ au 1er janvier 2027, contre 75,20&nbsp;€ en 2020.</p></div>
   <ul class="ro"><li><b>+2,60&nbsp;€</b><span>de plus par mois sur le Navigo</span></li><li><b>+6,4&nbsp;%</b><span>pour le ticket aéroport</span></li><li><b>2,60&nbsp;€</b><span>le ticket métro-train-RER</span></li></ul>
-  <p class="cta"><a class="btn" href="/#2026-12-15"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7"/></svg><span>Voir le graphique interactif</span></a></p>
+  </div>
+  <figure class="viz"><iframe id="viz" src="/index.html?embed=1#2026-12-15" title="Graphique interactif : Passe Navigo : +24 % depuis 2020"></iframe>
+  <noscript><p><a href="/#2026-12-15">Voir le graphique sur Datactu</a></p></noscript>
+  <figcaption>Prix des titres de transport en Île-de-France, en euros : 2026 (pointillé) et 2027 (barre). Imagine R : années scolaires 2026-2027 et 2027-2028.</figcaption></figure>
 </div></section>
+<script>addEventListener("message",function(e){if(e.origin===location.origin&&e.data&&e.data.datactuH>100){document.getElementById("viz").style.height=Math.min(4000,e.data.datactuH)+"px"}})</script>
 <main><article class="wrap narrow">
   <h2>Ce que dit ce chiffre</h2>
   <div class="prose">
