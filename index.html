@@ -13,6 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="Datactu">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Datactu</title>
+<link rel="canonical" href="https://datactu.fr/">
 <meta name="claude:search" content="Datactu, une page qui publie chaque jour un chiffre tiré d'une base de données publique, avec un graphique interactif, son explication et ses sources, et le podcast N'importe quoi qu'on écoute directement dans la page. Style magazine pop à couleurs franches, page podcast sombre, mode jour, nuit ou système.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -273,6 +274,9 @@ h1{color:var(--hl)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .prose h3{font-family:var(--f-head);font-weight:800;text-transform:uppercase;font-size:clamp(26px,3vw,32px);line-height:1.05;margin:30px 0 10px;color:var(--ink)}
 .prose h3:first-child{margin-top:0}
+.perma{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-weight:700;font-size:15px}
+.perma a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.perma[hidden]{display:none}
 /* ===== N'importe quoi : le podcast ===== */
 :root{--pod:#f7ecda;--pod-2:#fffaf1;--pod-3:#e0ccae;--pod-ink:#1b1310;--pod-ink-2:#5c4a3e;--sig:#ff6a3d;--sig-t:#c2410c;--on-sig:#1b1310;--ease:cubic-bezier(.23,1,.32,1)}
 @media (prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){--pod:#0d0911;--pod-2:#1b1421;--pod-3:#2f2438;--pod-ink:#f7ecdf;--pod-ink-2:#cdbcc9;--sig:#ff6a3d;--sig-t:#ff6a3d}}
@@ -457,6 +461,7 @@ footer a{color:#f5f0ea}
         <div class="prose" id="prose"></div>
         <ul class="sources" id="sources"></ul>
         <p class="caveat" id="caveat"></p>
+        <p class="perma" id="perma" hidden><a id="permaA" href="#">Lire cette analyse sur sa page</a><a href="chiffre/">Tous les chiffres</a></p>
       </div>
     </div>
   </section>
@@ -964,6 +969,7 @@ function render(i,push=true){
   $("#lede").textContent=nb(day.lede);
   $("#sources").innerHTML=day.sources.map(s=>`<li><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a><span>${s.d}</span></li>`).join("");
   $("#caveat").textContent=day.caveat;
+  setPerma(day);
   $("#tbl").classList.remove("on");$("#tblBtn").setAttribute("aria-expanded","false");$("#tblBtn").textContent="Voir les données";
   cleanup=(day.kind==="duel"?vizDuel:day.kind==="bars"?vizBars:day.kind==="bilan"?vizBilan:vizStrip)(day);
   $("#prev").disabled=i>=DAYS.length-1;$("#next").disabled=i<=0;
@@ -971,6 +977,10 @@ function render(i,push=true){
   if(push&&view==="day")history.replaceState(null,"","#"+day.date);
   archive();
 }
+/* chaque chiffre a aussi sa page fixe (pour les moteurs de recherche), si le site l'a générée */
+let PAGEMAP=null;
+function setPerma(day){const p=$("#perma");if(!p)return;const sl=PAGEMAP&&PAGEMAP[day.date];if(sl&&/^[a-z0-9-]+$/.test(sl)){$("#permaA").href="chiffre/"+sl+"/";p.hidden=false}else p.hidden=true}
+try{fetch("chiffre/urls.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){PAGEMAP=j;setPerma(DAYS[current])}}).catch(()=>{})}catch(e){}
 function archive(){
   const g=$("#archGrid");g.innerHTML="";
   const items=DAYS.map((d,i)=>({t:"d",date:d.date,d,i})).concat(LIVE.map(e=>({t:"e",date:e.date,e}))).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:(a.t==="d"?-1:1));
