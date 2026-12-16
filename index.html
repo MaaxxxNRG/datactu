@@ -949,16 +949,18 @@ function podPage(){
   pv.querySelectorAll("[data-more]").forEach(b=>b.onclick=()=>{const d=$("#more-"+b.dataset.more);if(d){d.open=true;d.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}});
   setPlayIcons();
 }
+/* le chiffre du jour garde l'adresse de l'accueil, sans # ; les anciens chiffres gardent leur #date */
+const dayURL=i=>i===0?location.pathname+location.search:"#"+DAYS[i].date;
 function showView(v,push=true){
   view=v;const r=document.documentElement;
   if(v==="pod"){r.dataset.view="pod";podPage()}else{delete r.dataset.view}
   const b=$("#podBtn");b.innerHTML=(v==="pod"?ICON.bars:ICON.head)+`<span class="lbl">${v==="pod"?"Le chiffre":"Le podcast"}</span>`;
   b.setAttribute("aria-label",v==="pod"?"Revenir au chiffre du jour":"Ouvrir la page du podcast");
   const tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute("content",css(v==="pod"?"--pod":"--field"));
-  if(push)history.replaceState(null,"",v==="pod"?"#podcast":"#"+DAYS[current].date);
+  if(push)history.replaceState(null,"",v==="pod"?"#podcast":dayURL(current));
   scrollTo({top:0});
 }
-$("#podBtn").onclick=()=>showView(view==="pod"?"day":"pod");
+$("#podBtn").onclick=()=>{if(view==="pod"){showView("day",false);render(0)}else showView("pod")};
 /* le lecteur se montre fermé au départ s'il reste une écoute en cours */
 let dockHidden=false;try{dockHidden=sessionStorage.getItem("nq-dock")==="off"}catch(e){}
 if(LIVE[0]&&!document.documentElement.classList.contains("embed")){curEp=LIVE[0];dockFill(curEp);mediaSession(curEp);aud.src=curEp.audio;const p0=loadPos(curEp);
@@ -986,7 +988,7 @@ function render(i,push=true){
   cleanup=(day.kind==="duel"?vizDuel:day.kind==="bars"?vizBars:day.kind==="bilan"?vizBilan:vizStrip)(day);
   $("#prev").disabled=i>=DAYS.length-1;$("#next").disabled=i<=0;
   document.title=`${day.title} | Datactu`;
-  if(push&&view==="day")history.replaceState(null,"","#"+day.date);
+  if(push&&view==="day")history.replaceState(null,"",dayURL(i));
   archive();
 }
 /* chaque chiffre a aussi sa page fixe (pour les moteurs de recherche), si le site l'a générée */
