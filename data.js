@@ -36,8 +36,8 @@ window.DAYS=[
    ]
   ],
   "chartCaption": "Âge moyen estimé de départ du domicile parental, en années : 2024 (pointillé) et 2025 (barre).",
-  "big": "23,8 ans",
-  "bigLabel": "c'est l'âge moyen auquel les jeunes quittent le domicile de leurs parents en France (2025).",
+  "big": "23,8",
+  "bigLabel": "ans : c'est l'âge moyen auquel les jeunes quittent le domicile de leurs parents en France (2025).",
   "why": "En France, on quitte ses parents 2,5 ans plus tôt que la moyenne européenne, et plus de six ans avant les Italiens ou les Espagnols. Mais l'âge remonte un peu : 23,8 ans en 2025, contre 23,5 ans en 2024."
  },
  "data": {
