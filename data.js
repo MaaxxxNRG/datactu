@@ -5,6 +5,152 @@ var DEATHS=[552757,538864,551852,562370,582481,551304,562613,558500,567389,56076
 if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique incomplète");
 
 window.DAYS=[
+{
+ "date": "2026-12-17",
+ "kind": "bars",
+ "theme": "Société",
+ "field": [
+  "#ff6a3d",
+  "#8a2a12"
+ ],
+ "src": [
+  "Eurostat",
+  "âge moyen estimé de départ du domicile parental (yth_demo_030)"
+ ],
+ "title": "Quitter ses parents : 23,8 ans en France",
+ "lede": "Plus de six ans avant l'Italie, 2,5 ans avant l'UE.",
+ "card": "Départ de chez les parents : 23,8 ans",
+ "ig": {
+  "ro": [
+   [
+    "30,2 ans",
+    "en Italie et en Espagne"
+   ],
+   [
+    "26,3 ans",
+    "moyenne de l'UE"
+   ],
+   [
+    "24,1 ans",
+    "en Allemagne"
+   ]
+  ],
+  "chartCaption": "Âge moyen estimé de départ du domicile parental, en années : 2024 (pointillé) et 2025 (barre).",
+  "big": "23,8 ans",
+  "bigLabel": "c'est l'âge moyen auquel les jeunes quittent le domicile de leurs parents en France (2025).",
+  "why": "En France, on quitte ses parents 2,5 ans plus tôt que la moyenne européenne, et plus de six ans avant les Italiens ou les Espagnols. Mais l'âge remonte un peu : 23,8 ans en 2025, contre 23,5 ans en 2024."
+ },
+ "data": {
+  "unit": "âge moyen, en années",
+  "unitShort": "ans",
+  "legend": [
+   "Départ le plus tardif",
+   "Autres"
+  ],
+  "extra": {
+   "v": "6,4 ans",
+   "l": "d'écart entre la France et l'Italie en 2025"
+  },
+  "years": [
+   "2024",
+   "2025"
+  ],
+  "rows": [
+   [
+    "Croatie",
+    31.3,
+    31.5
+   ],
+   [
+    "Italie",
+    30.1,
+    30.2
+   ],
+   [
+    "Espagne",
+    30,
+    30.2
+   ],
+   [
+    "Union européenne",
+    26.2,
+    26.3
+   ],
+   [
+    "Allemagne",
+    23.9,
+    24.1
+   ],
+   [
+    "France",
+    23.5,
+    23.8
+   ],
+   [
+    "Suède",
+    21.9,
+    23.1
+   ],
+   [
+    "Danemark",
+    21.7,
+    21.8
+   ]
+  ]
+ },
+ "prose": [
+  {
+   "h": "À quel âge quitte-t-on ses parents en France ?"
+  },
+  "En 2025, les jeunes Français quittent le domicile de leurs parents à 23,8 ans en moyenne, selon l'estimation publiée par Eurostat, l'office statistique de l'Union européenne. C'est 2,5 ans plus tôt que la moyenne des 27 pays de l'Union (26,3 ans) et plus de six ans avant les jeunes Italiens et Espagnols, qui ne partent qu'à 30,2 ans. Concrètement, à l'âge où un jeune Français a en général déjà son propre logement, seul, en colocation ou en couple, beaucoup de jeunes Italiens vivent encore chez leurs parents.",
+  "La France se classe parmi les pays où l'on part tôt, mais pas en tête. Les plus précoces sont les pays du Nord : 21,8 ans au Danemark, 23,1 ans en Suède. À l'autre bout du classement, la Croatie détient l'âge le plus élevé, 31,5 ans, devant la Grèce et la Slovaquie (30,9 ans). L'Allemagne (24,1 ans) et les Pays-Bas (23,4 ans) sont proches de la France.",
+  {
+   "h": "Les jeunes partent-ils plus tard qu'avant ?"
+  },
+  "Sur un an, l'âge de départ a légèrement augmenté en France : 23,8 ans en 2025 contre 23,5 ans en 2024. La hausse se voit aussi en Allemagne (de 23,9 à 24,1 ans) et surtout en Suède, où il passe de 21,9 à 23,1 ans. Pour l'ensemble de l'Union, la moyenne remonte à 26,3 ans, après 26,2 ans en 2024 et 26,3 ans en 2023 : sur trois ans, elle reste quasiment stable.",
+  "En France, ce départ n'est pas toujours définitif. D'après une étude du Céreq publiée par l'Insee, environ un premier départ sur dix est provisoire : 14 % des jeunes partis pendant leurs études et 13 % de ceux partis après sont revenus vivre chez leurs parents dans les cinq années suivantes. Les femmes partent plus tôt que les hommes : pendant leurs cinq premières années de vie active, 19 % d'entre elles vivent chez leurs parents, contre 34 % des hommes.",
+  {
+   "h": "Pourquoi certains restent-ils chez leurs parents ?"
+  },
+  "Le diplôme et l'emploi pèsent lourd. Selon la même étude de l'Insee, seuls 3 % des diplômés de bac+5 ou plus restent chez leurs parents pendant les cinq ans qui suivent leurs études, contre 51 % des non-diplômés. Cinq ans après la fin des études, 28 % des jeunes en emploi vivent encore chez leurs parents, contre 48 % de ceux qui n'ont pas d'emploi.",
+  "Une étude de l'Injep publiée en juin 2026 va dans le même sens : un jeune sur quatre vit encore chez ses parents à 23 ans, et un sur sept n'est jamais parti à 25 ans. 81 % des jeunes en CDI ont déjà quitté le domicile familial, contre 74 % de ceux en CDD. L'étude rappelle aussi le poids du logement : en Île-de-France, les loyers dépassent de 40 % ceux du reste du territoire.",
+  "Eurostat publie l'âge de départ en même temps que le taux d'emploi des 20-29 ans : 65,5 % en moyenne dans l'Union en 2025, 77 % en Allemagne et 84 % aux Pays-Bas, mais 58,2 % en Espagne et 47,6 % seulement en Italie, le plus bas de l'UE. Dans ces chiffres, les pays où l'on part le plus tard, comme l'Italie, l'Espagne ou la Croatie (60,8 %), sont aussi sous la moyenne pour l'emploi des jeunes.",
+  "Ce chiffre a ses limites. C'est un âge moyen estimé par Eurostat à partir d'enquêtes auprès des ménages : il ne dit pas si le jeune part seul, en couple ou en colocation, ni s'il reste aidé financièrement par ses parents. Il ne distingue pas un départ pour les études d'une installation durable, et ne montre pas les écarts entre régions, par exemple entre l'Île-de-France et le reste du pays."
+ ],
+ "sources": [
+  {
+   "t": "Eurostat, âge moyen estimé de départ du domicile parental (yth_demo_030)",
+   "u": "https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table?lang=fr",
+   "d": "Valeurs par pays, 2024 et 2025 (France 23,5 puis 23,8 ans ; UE 26,2 puis 26,3 ans)."
+  },
+  {
+   "t": "Eurostat, When do young people in the EU leave home? (23 septembre 2025)",
+   "u": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1",
+   "d": "Données 2024 : UE 26,2 ans, Italie 30,1, Espagne 30,0, Croatie 31,3, Suède 21,9, Danemark 21,7."
+  },
+  {
+   "t": "Eunews, les jeunes Italiens les plus lents à quitter le domicile parental (15 septembre 2026)",
+   "u": "https://www.eunews.it/en/2026/09/15/eu-eurostat-young-italians-slowest-to-leave-the-parental-home-last-in-employment/",
+   "d": "Données Eurostat 2025 : UE 26,3 ans, Croatie 31,5, Italie et Espagne 30,2, Allemagne 24,1 ; taux d'emploi des 20-29 ans."
+  },
+  {
+   "t": "Le Tribunal du Net, âge de départ du domicile parental en Europe (15 octobre 2026)",
+   "u": "https://www.letribunaldunet.fr/lifestyle/age-depart-domicile-parental-europe-classement.html",
+   "d": "Classement Eurostat 2025 : France 23,8 ans, Allemagne 24,1 ans."
+  },
+  {
+   "t": "Insee, France portrait social, Quitter le domicile parental (3 décembre 2020)",
+   "u": "https://www.insee.fr/fr/statistiques/4797666",
+   "d": "Étude du Céreq : rôle du diplôme et de l'emploi, retours chez les parents, écarts femmes-hommes."
+  },
+  {
+   "t": "Banque des Territoires, un quart des jeunes encore chez leurs parents à 23 ans selon l'Injep (15 juin 2026)",
+   "u": "https://www.banquedesterritoires.fr/logement-un-quart-des-jeunes-encore-chez-leurs-parents-23-ans-selon-une-etude-de-linjep",
+   "d": "Étude de l'Injep fondée sur l'enquête EVA : part des jeunes chez leurs parents à 23 et 25 ans, CDI et CDD, loyers."
+  }
+ ],
+ "caveat": "Âge moyen estimé par Eurostat à partir d'enquêtes auprès des ménages ; les valeurs peuvent être révisées. Les études de l'Insee et de l'Injep portent sur des générations et des champs différents de l'indicateur européen."
+},
 {"date":"2026-12-16","kind":"bars","theme":"Logement","field":["#ffa38f","#6e2418"],"src":["Eurostat","incapacité à chauffer correctement son logement, enquête EU-SILC 2025 (ilc_mdes01)"],"title":"Chauffage : deux fois pire qu'en Allemagne","lede":"11,5 % des habitants n'ont pas les moyens de bien se chauffer.","card":"Froid chez soi : 11,5 % en France","ig":{"ro":[["5,7 %","en Allemagne"],["8,8 %","moyenne de l'UE"],["5,6 %","en France de 2013 à 2019"]],"chartCaption":"Part de la population qui ne peut pas chauffer correctement son logement faute d'argent, en % : 2024 (pointillé) et 2025 (barre).","big":"11,5 %","bigLabel":"des habitants de la France ne peuvent pas chauffer assez leur logement, faute d'argent (2025).","why":"Plus d'une personne sur dix n'a pas les moyens de chauffer correctement son logement, deux fois plus qu'avant 2020. L'Insee relie cette hausse à celle des prix de l'énergie, et la France reste loin au-dessus de la moyenne européenne (8,8 %)."},"data":{"unit":"% de la population","unitShort":"%","legend":["Pays le plus touché","Autres"],"extra":{"v":"×2","l":"France face à l'Allemagne en 2025"},"years":["2024","2025"],"rows":[["Espagne",17.5,15.9],["Portugal",15.7,15.6],["France",11.8,11.5],["Union européenne",9.2,8.8],["Italie",8.6,8.6],["Pays-Bas",7.1,6.6],["Allemagne",6.3,5.7],["Belgique",4.8,4.2]]},"prose":["En 2025, 11,5 % des habitants de la France vivaient dans un ménage qui n'avait pas les moyens de chauffer correctement son logement, selon l'enquête européenne sur les conditions de vie publiée par Eurostat. Plus d'une personne sur dix déclare donc ne pas pouvoir maintenir une température suffisante chez elle, faute d'argent. En Allemagne, la part est de 5,7 %, soit deux fois moins.","La situation s'est nettement dégradée en quelques années. D'après l'Insee, en France métropolitaine, cette part était de 5,6 % en moyenne entre 2013 et 2019, puis de 6,7 % en 2020. Elle a bondi à 10,2 % en 2022, atteint 11,5 % en 2024 et se maintient à 11,4 % début 2025 (chiffre provisoire) : deux fois plus qu'avant 2020.","L'Insee relie cette privation à la hausse des prix de l'énergie des dernières années. Elle s'inscrit dans un tableau plus large : en 2025, 13,1 % de la population est en situation de privation matérielle et sociale, c'est-à-dire qu'elle ne peut pas s'offrir au moins 5 éléments d'une liste de 13 dépenses courantes.","La France fait mieux que l'Espagne (15,9 %) ou le Portugal (15,6 %), mais nettement moins bien que la moyenne de l'Union européenne (8,8 %), l'Italie (8,6 %) ou la Belgique (4,2 %). Sur un an, la part française recule légèrement (11,8 % en 2024). Il s'agit d'une déclaration des personnes interrogées : le chiffre ne mesure pas la température réelle des logements."],"sources":[{"t":"Eurostat, incapacité à chauffer correctement son logement (ilc_mdes01)","u":"https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes01/default/table?lang=en","d":"Données EU-SILC par pays, 2024 et 2025."},{"t":"Insee Focus n° 380, Privation matérielle et sociale en 2025 (15 avril 2026)","u":"https://www.insee.fr/fr/statistiques/8967255","d":"Série France métropolitaine : 5,6 % en 2013-2019, 6,7 % en 2020, 11,4 % début 2025 ; taux de privation de 13,1 %."},{"t":"Destatis, pas assez d'argent pour chauffer son logement en Europe (12 mai 2026)","u":"https://www.destatis.de/Europa/EN/Topic/Population-Labour-Social-Issues/Social-issues-living-conditions/WarmHome.html","d":"Données Eurostat 2025 : UE 8,8 %, Allemagne 5,7 %, Espagne 15,9 %."},{"t":"Selectra, précarité énergétique : la France face à l'Allemagne (9 février 2026)","u":"https://selectra.info/energie/actualites/marche/precarite-energetique-france-pire-allemagne-pologne","d":"Valeurs 2024 par pays, d'après Eurostat."}],"caveat":"Indicateur déclaratif de l'enquête EU-SILC (SRCV en France) : part des personnes dont le ménage ne peut pas chauffer correctement son logement pour des raisons financières. Le chiffre Eurostat (11,5 %) et celui de l'Insee (11,4 %, provisoire, France métropolitaine) diffèrent légèrement selon le champ retenu."},
 {"date":"2026-12-15","kind":"bars","theme":"Transports","field":["#ffd23f","#6e5600"],"src":["Île-de-France Mobilités","grille tarifaire 2027 votée le 9 décembre 2026"],"title":"Passe Navigo : +24 % depuis 2020","lede":"93,40 € par mois dès janvier, contre 75,20 € en 2020.","card":"Navigo : 93,40 € par mois en 2027","ig":{"ro":[["+2,60 €","de plus par mois sur le Navigo"],["+6,4 %","pour le ticket aéroport"],["2,60 €","le ticket métro-train-RER"]],"chartCaption":"Prix des titres de transport en Île-de-France, en euros : 2026 (pointillé) et 2027 (barre). Imagine R : années scolaires 2026-2027 et 2027-2028.","big":"+24 %","bigLabel":"Le passe Navigo mensuel coûtera 93,40 € au 1er janvier 2027, contre 75,20 € en 2020.","why":"Au 1er janvier 2027, un abonné au Navigo mensuel paiera 2,60 € de plus chaque mois, soit 31,20 € sur l'année. Depuis 2020, le passe a pris 18,20 € par mois, et la hausse reste plafonnée à l'inflation plus un point jusqu'en 2031."},"data":{"unit":"euros","unitShort":"€","legend":["Titre le plus cher","Autres"],"extra":{"v":"+24 %","l":"Navigo Mois depuis 2020"},"years":["2026","2027"],"rows":[["Navigo Annuel",998.8,1027.4],["Imagine R",393.3,404.1],["Navigo Mois",90.8,93.4],["Navigo Semaine",32.4,33.4],["Ticket aéroport",14,14.9]]},"prose":["Au 1er janvier 2027, le passe Navigo mensuel passera de 90,80 € à 93,40 €, soit 2,60 € de plus chaque mois. Le Navigo Annuel grimpe à 1 027,40 €, contre 998,80 € cette année : 28,60 € de plus. Pour un salarié dont l'employeur rembourse la moitié de l'abonnement, le reste à charge sera de 46,70 € par mois. Le ticket métro-train-RER passe de 2,55 € à 2,60 €.","Ces tarifs ont été votés le 9 décembre 2026 par le conseil d'administration d'Île-de-France Mobilités, avec une hausse moyenne de 2,8 %. Ils s'ajoutent aux hausses précédentes : le Navigo mensuel coûtait 75,20 € en 2020, puis 84,10 € en 2023 après une hausse d'environ 12 %. En sept ans, il a pris 18,20 €, soit +24 %.","Selon IDFM, la hausse suit la règle fixée en 2023 avec l'État : jusqu'en 2031, les tarifs ne peuvent pas augmenter plus vite que l'inflation majorée d'un point. L'autorité met en avant le développement du réseau (nouvelles lignes, prolongements, trains neufs) et son budget de fonctionnement, passé d'environ 10 milliards d'euros à plus de 14 milliards depuis 2022.","Toutes les hausses ne se valent pas. Le ticket Paris Région-Aéroports passe de 14 € à 14,90 €, soit +6,4 %, plus du double de la hausse moyenne. À l'inverse, les tickets à tarif réduit restent à 1,30 € pour le métro-train-RER et à 1,05 € pour le bus-tram. Ces prix ne disent pas ce que paie chacun : de nombreux salariés se font rembourser au moins la moitié de leur passe."],"sources":[{"t":"Île-de-France Mobilités, Le passe Navigo à 93,40 € en 2027 : pourquoi ?","u":"https://www.iledefrance-mobilites.fr/en/actualites/passe-navigo-augmentation-pourquoi","d":"Prix 2027 du Navigo Mois et Annuel, règle « inflation plus un point », coûts de fonctionnement."},{"t":"Île-de-France Mobilités, rapport sur le budget primitif 2027 (séance du 9 décembre 2026)","u":"https://www.iledefrance-mobilites.fr/medias/portail-idfm/L7AJFgOhKepONabM_RapportBP2027.pdf","d":"Hausse des tarifs de 2,8 % en 2027, inflation majorée d'un point."},{"t":"Économie Matin, tous les nouveaux tarifs annoncés pour 2027","u":"https://www.economiematin.fr/?p=245347","d":"Grille complète des tarifs 2026 et 2027."},{"t":"Déplacements Pros, le Navigo à 90,80 € en 2026","u":"https://www.deplacementspros.com/transport/nouvelle-augmentation-du-prix-du-passe-navigo-qui-passera-a-9080-euros-en-2026","d":"Prix du Navigo Mois en 2020 (75,20 €) et en 2026."}],"caveat":"Tarifs pleins votés par IDFM le 9 décembre 2026 pour le 1er janvier 2027 ; l'Imagine R porte sur l'année scolaire. La comparaison avec 2020 est faite en euros courants, sans tenir compte de l'inflation."},
 {"date":"2026-12-14","kind":"bars","theme":"Économie","field":["#c9a7ff","#3d2470"],"src":["Eurostat","prix de l'électricité pour les ménages, données semestrielles (nrg_pc_204)"],"title":"Électricité : 11 centimes de moins qu'en Allemagne","lede":"Le kWh à 24,85 centimes en France, 36,18 outre-Rhin.","card":"Électricité : le kWh 31 % moins cher qu'en Allemagne","ig":{"ro":[["24,85 c","le kWh en France, taxes comprises"],["36,18 c","le kWh en Allemagne"],["28,32 c","moyenne de l'UE"]],"chartCaption":"Prix de l'électricité pour les ménages, en centimes d'euro par kWh, taxes comprises : 2e semestre 2025 (pointillé) et 1er semestre 2026 (barre).","big":"−31 %","bigLabel":"Le kWh coûte 31 % de moins en France qu'en Allemagne au 1er semestre 2026.","why":"Au premier semestre 2026, un ménage français paie son électricité 11,33 centimes de moins par kWh qu'un ménage allemand, et 12 % de moins que la moyenne européenne. Le prix français a aussi baissé de 3 % en six mois."},"data":{"unit":"centimes d'euro par kWh, taxes comprises","unitShort":"c","legend":["Pays le plus cher","Autres"],"extra":{"v":"−3 %","l":"France en six mois"},"years":["2e sem. 2025","1er sem. 2026"],"rows":[["Allemagne",38.69,36.18],["Italie",29.66,31.42],["Moyenne UE",28.96,28.32],["Espagne",26.69,25.09],["France",25.61,24.85]]},"prose":["Au premier semestre 2026, un ménage français a payé son électricité 24,85 centimes le kilowattheure, taxes et abonnement compris, selon Eurostat. En Allemagne, le même kilowattheure coûtait 36,18 centimes. L'écart atteint 11,33 centimes : sur 1 000 kWh consommés, cela représente environ 113 € de moins sur la facture d'un foyer français.","La France reste sous la moyenne de l'Union européenne, fixée à 28,32 centimes, soit 12 % de moins. Les prix ont reculé partout chez les grands voisins, sauf en Italie : −3 % en France par rapport au second semestre 2025, −6,5 % en Allemagne, −6 % en Espagne, mais +5,9 % en Italie, où le kWh atteint 31,42 centimes. Sur un an, le prix français a baissé de 7 %.","Le prix mesuré par Eurostat additionne l'énergie, le réseau et les taxes. En France, les taxes et contributions représentaient environ 30 % du prix au second semestre 2025, d'après les données d'Eurostat reprises par Selectra. Au premier semestre 2026, la moyenne européenne a baissé de 2,2 % sur six mois.","L'Allemagne n'est pas tout en haut : l'Irlande (38,71 centimes) et la Belgique (35,75 centimes) suivent de près ou la dépassent, tandis que la Hongrie affiche le prix le plus bas de l'UE, 11,39 centimes. En pouvoir d'achat, l'écart se resserre : la France est à 23,3 SPA pour 100 kWh contre 32,4 pour l'Allemagne."],"sources":[{"t":"Eurostat, Electricity price statistics (Statistics Explained), 1er semestre 2026","u":"https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_price_statistics","d":"données extraites en octobre 2026"},{"t":"Eurostat, Household electricity prices ease in 1st half of 2026","u":"https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261030-2","d":"30 octobre 2026"},{"t":"Euronews, Dans l'UE, les factures d'électricité et de gaz des ménages ont reculé au 1er semestre 2026","u":"https://fr.euronews.com/2026/11/12/dans-lue-les-factures-delectricite-et-de-gaz-des-menages-ont-recule-au-1er-semestre-2026","d":"12 novembre 2026"},{"t":"JeChange et Selectra, prix Eurostat par pays (1er semestre 2026 et 2e semestre 2025)","u":"https://www.jechange.fr/energie/electricite/news/kwh-moins-cher-ue-hongrie-11-centimes-plus-cher-irlande-39-ecart-1-a-3","d":"tableaux détaillés par pays"}],"caveat":"Prix moyens pour un ménage consommant entre 2 500 et 5 000 kWh par an, toutes taxes et abonnement compris, calculés par Eurostat. Les montants en euros ne tiennent pas compte des différences de niveau de vie entre pays."},
