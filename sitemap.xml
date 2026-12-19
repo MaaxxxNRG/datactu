@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://datactu.fr/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://datactu.fr/chiffre/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://datactu.fr/podcast/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://datactu.fr/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://datactu.fr/chiffre/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://datactu.fr/podcast/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://datactu.fr/apropos.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://datactu.fr/chiffre/tomates-et-courgettes-24-en-un-an/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/plein-de-gazole-18-de-plus/</loc><lastmod>2026-12-18</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/quitter-ses-parents-23-8-ans-en-france/</loc><lastmod>2026-12-17</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/chauffage-deux-fois-pire-qu-en-allemagne/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq></url>
