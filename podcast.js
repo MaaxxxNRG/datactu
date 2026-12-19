@@ -34,7 +34,7 @@ window.EPISODES=[
    title:"Non, les jeux vidéo ne rendent pas violents",
    hook:"Trente ans d'études passées au crible.",
    summary:"Les jeux vidéo violents rendent-ils violents ? Trente ans de paniques morales, du flipper interdit à New York aux émeutes de 2023, puis la recherche passée au crible : la méta-analyse de 2010, le biais de publication, les études préenregistrées d'Oxford, l'expérience de deux mois sur GTA V et les données sur la criminalité réelle. Les arguments de ceux qui voient un effet sont aussi discutés.",
-   audio:"https://audio.ausha.co/JGNa8HwK1pE9.mp3",
+   audio:"https://audio.ausha.co/JGNa8HwK1pE9.mp3",cover:"podcast/ep3.jpg",
    url:"https://smartlink.ausha.co/n-importe-quoi/non-les-jeux-videos-ne-rendent-pas-violents",
    related:[]},
   {n:4,status:"à venir",theme:"Culture",
