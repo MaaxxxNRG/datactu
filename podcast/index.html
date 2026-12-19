@@ -957,9 +957,11 @@ function podPage(){
 /* sur datactu.fr (balise datactu-site), le podcast a sa vraie adresse /podcast/ ; dans l'artefact, on reste sur des # */
 const SITE=!!document.querySelector('meta[name="datactu-site"]')&&!document.documentElement.classList.contains("embed");
 const dayURL=i=>SITE?(i===0?"/":"/#"+DAYS[i].date):(i===0?location.pathname+location.search:"#"+DAYS[i].date);
+/* l'accueil garde un titre fixe : sinon il concurrence la page du chiffre du jour dans Google */
+const dayTitle=i=>SITE&&i===0?"Datactu : un chiffre par jour sur la France et le monde":`${DAYS[i].title} | Datactu`;
 function showView(v,push=true){
   view=v;const r=document.documentElement;
-  document.title=v==="pod"?"N'importe quoi, le podcast de Datactu":`${DAYS[current].title} | Datactu`;
+  document.title=v==="pod"?"N'importe quoi, le podcast de Datactu":dayTitle(current);
   if(v==="pod"){r.dataset.view="pod";podPage()}else{delete r.dataset.view}
   const b=$("#podBtn");b.innerHTML=(v==="pod"?ICON.bars:ICON.head)+`<span class="lbl">${v==="pod"?"Le chiffre":"Le podcast"}</span>`;
   b.setAttribute("aria-label",v==="pod"?"Revenir au chiffre du jour":"Ouvrir la page du podcast");
@@ -994,7 +996,7 @@ function render(i,push=true){
   $("#tbl").classList.remove("on");$("#tblBtn").setAttribute("aria-expanded","false");$("#tblBtn").textContent="Voir les données";
   cleanup=(day.kind==="duel"?vizDuel:day.kind==="bars"?vizBars:day.kind==="bilan"?vizBilan:vizStrip)(day);
   $("#prev").disabled=i>=DAYS.length-1;$("#next").disabled=i<=0;
-  document.title=`${day.title} | Datactu`;
+  document.title=dayTitle(i);
   if(push&&view==="day")history.replaceState(null,"",dayURL(i));
   archive();
 }

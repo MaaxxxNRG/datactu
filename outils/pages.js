@@ -28,6 +28,16 @@ for (const d of DAYS) {
 }
 const href = d => `/chiffre/${MAP[d.date]}/`;
 
+/* ---- titre pour Google (balise title) : chiffre/seo.json s'il y en a un pour la date,
+   sinon le premier intertitre en forme de question, sinon le titre d'affiche.
+   Le grand titre visible et le titre de partage restent ceux de data.js. ---- */
+let SEO = {}; try { SEO = JSON.parse(fs.readFileSync(path.join(ROOT, "chiffre", "seo.json"), "utf8")); } catch (e) { if (e.code !== "ENOENT") throw e; }
+const seoTitle = d => {
+  const q = d.kind === "bilan" ? null : (d.prose || []).find(p => p && p.h && /\?\s*$/.test(p.h));
+  const t = SEO[d.date] || (q && q.h) || d.title;
+  return t.length <= 58 ? `${t} | Datactu` : t;
+};
+
 /* ---- styles partagés ---- */
 const CSS = `
 :root{color-scheme:light dark;--paper:#f7ecda;--card:#fff7e8;--ink:#1b1310;--ink-2:#4a3b33;--ink-3:#76665b;--rule:#d9c7ab;--sig:#ff6a3d;--focus:#2340d9;--fl:#ff6a3d;--band:var(--fl);--hl:#1b1310;--on-band:#1b1310;--f-head:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--f-body:"Golos Text",system-ui,sans-serif}
@@ -108,7 +118,7 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
 `;
 const HOME = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9.5 10 3.5l7 6V17h-4.5v-4.5h-5V17H3z"/></svg>';
 const ARROW = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7"/></svg>';
-const head = ({ title, desc, canon, img, fl, ld, noindex }) => `<!DOCTYPE html>
+const head = ({ title, share, desc, canon, img, fl, ld, noindex }) => `<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
@@ -119,7 +129,7 @@ const head = ({ title, desc, canon, img, fl, ld, noindex }) => `<!DOCTYPE html>
 ${noindex ? '<meta name="robots" content="noindex">\n' : ""}<meta property="og:type" content="article">
 <meta property="og:site_name" content="Datactu">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="${esc(title)}">
+<meta property="og:title" content="${esc(share || title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${canon}">
 ${img ? `<meta property="og:image" content="${img}">\n<meta name="twitter:card" content="summary_large_image">\n` : ""}<meta name="theme-color" content="${fl}">
@@ -138,7 +148,7 @@ const foot = `<footer><div class="wrap"><span>Datactu : un chiffre par jour, tir
 function page(d, i) {
   const fl = col((d.field || [])[0]), canon = SITE + href(d), ig = d.ig || {};
   const imgPath = path.join(ROOT, "ig", d.date, "slide-1.jpg"), img = fs.existsSync(imgPath) ? `${SITE}/ig/${d.date}/slide-1.jpg` : null;
-  const title = `${d.title} | Datactu`;
+  const title = seoTitle(d), share = `${d.title} | Datactu`;
   const desc = short([d.lede, ig.bigLabel].filter(Boolean).join(" "), 158);
   const prose = (d.prose || []).map(p => typeof p === "string" ? `<p>${nb(p)}</p>` : p && p.h ? `<h3>${nb(p.h)}</h3>` : "").join("\n");
   const words = (d.prose || []).map(p => typeof p === "string" ? p : (p && p.h) || "").join(" ").split(/\s+/).filter(Boolean).length;
@@ -147,7 +157,7 @@ function page(d, i) {
   const bil = d.kind === "bilan" && d.data && Array.isArray(d.data.items);
   const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: short(d.title, 110), description: desc, datePublished: d.date + "T07:00:00+01:00", dateModified: d.date + "T07:00:00+01:00", inLanguage: "fr-FR", mainEntityOfPage: canon, articleSection: d.theme, wordCount: words, author: { "@type": "Organization", name: "Datactu", url: SITE + "/" }, publisher: { "@type": "Organization", name: "Datactu", url: SITE + "/", logo: { "@type": "ImageObject", url: SITE + "/icon-512.png" } }, citation: (d.sources || []).filter(s => url(s.u)).map(s => ({ "@type": "CreativeWork", name: s.t, url: s.u })) };
   if (img) ld.image = [img];
-  return `${head({ title, desc, canon, img, fl, ld })}
+  return `${head({ title, share, desc, canon, img, fl, ld })}
 <body>
 ${top(`<a class="btn ghost" href="/chiffre/">Tous les chiffres</a>`)}
 <section class="hero"><div class="wrap hgrid"><div class="hl">
@@ -187,7 +197,7 @@ DAYS.forEach((d, i) => { const dir = path.join(outDir, MAP[d.date]); fs.mkdirSyn
 fs.writeFileSync(MAP_FILE, JSON.stringify(MAP, null, 1) + "\n");
 
 /* ---- page « Tous les chiffres » ---- */
-const list = `${head({ title: "Tous les chiffres | Datactu", desc: "Tous les chiffres publiés par Datactu : un chiffre par jour tiré de données publiques, expliqué et sourcé.", canon: SITE + "/chiffre/", fl: "#ff6a3d" })}
+const list = `${head({ title: "Tous les chiffres sur la France et le monde | Datactu", desc: "Tous les chiffres publiés par Datactu : un chiffre par jour tiré de données publiques, expliqué et sourcé.", canon: SITE + "/chiffre/", fl: "#ff6a3d" })}
 <body>
 ${top("")}
 <section class="hero"><div class="wrap"><h1>Tous les chiffres</h1><p class="lede">Un chiffre par jour, tiré de données publiques, expliqué et sourcé.</p></div></section>
@@ -203,7 +213,7 @@ fs.writeFileSync(path.join(outDir, "index.html"), list);
   let h = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
   h = h.replace("<head>", '<head>\n<base href="/">');
   h = h.replace('<link rel="canonical" href="https://datactu.fr/">', '<link rel="canonical" href="https://datactu.fr/podcast/">');
-  h = h.replace("<title>Datactu</title>", "<title>N'importe quoi, le podcast de Datactu</title>");
+  h = h.replace(/<title>[^<]*<\/title>/, "<title>N'importe quoi, le podcast de Datactu</title>");
   h = h.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="N\'importe quoi, le podcast de Datactu : une question simple, une enquête de plus de 30 minutes, au moins dix sources. Tous les épisodes à écouter, avec leurs chapitres et leurs sources.">');
   if (!h.includes('<base href="/">')) throw new Error("index.html : balise <head> introuvable");
   fs.mkdirSync(path.join(ROOT, "podcast"), { recursive: true });
