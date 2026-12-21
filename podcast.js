@@ -37,7 +37,11 @@ window.EPISODES=[
    audio:"https://audio.ausha.co/JGNa8HwK1pE9.mp3",cover:"podcast/ep3.jpg",
    url:"https://smartlink.ausha.co/n-importe-quoi/non-les-jeux-videos-ne-rendent-pas-violents",
    related:[]},
-  {n:4,status:"à venir",theme:"Culture",
-   title:"Netflix nous prend-il pour des idiots ?",cover:"podcast/ep4.jpg",
-   hook:"Bientôt sur toutes les plateformes.",related:[]}
+  {n:4,status:"en ligne",date:"2026-12-21",secs:2911,dur:"48 min",theme:"Culture",
+   title:"Netflix nous prend-il pour des idiots ?",
+   hook:"Répéter l'intrigue pour ceux qui sont sur leur téléphone : vrai ou faux ?",
+   summary:"En janvier 2026, Matt Damon affirme que Netflix veut des films qui répètent l'intrigue trois ou quatre fois, parce que vous êtes sur votre téléphone. Netflix dément. Ben Affleck aussi. Alors, qui croire, et surtout : que fait vraiment notre cerveau devant une série ?",
+   audio:"https://audio.ausha.co/03nD6iJWvQ33.mp3",cover:"podcast/ep4.jpg",
+   url:"https://smartlink.ausha.co/n-importe-quoi/netflix-nous-prend-il-pour-des-idiots",
+   related:[]}
 ];
