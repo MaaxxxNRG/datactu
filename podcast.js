@@ -38,6 +38,6 @@ window.EPISODES=[
    url:"https://smartlink.ausha.co/n-importe-quoi/non-les-jeux-videos-ne-rendent-pas-violents",
    related:[]},
   {n:4,status:"à venir",theme:"Culture",
-   title:"Netflix nous prend-il pour des idiots ?",
+   title:"Netflix nous prend-il pour des idiots ?",cover:"podcast/ep4.jpg",
    hook:"Bientôt sur toutes les plateformes.",related:[]}
 ];
