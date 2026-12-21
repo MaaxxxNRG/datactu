@@ -6,6 +6,54 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+  date:"2026-12-21", kind:"panels", theme:"Politique", field:["#a9b8ff","#232f6b"],
+  src:["Journal officiel et HATVP","déclarations de situation patrimoniale d'Emmanuel Macron (2017, 2021, 2026)"],
+  title:"Macron : son patrimoine en trois dates",
+  lede:"En 2026, l'assurance-vie devient le premier poste financier déclaré.",
+  card:"Patrimoine déclaré d'Emmanuel Macron : 2017, 2021, 2026",
+  ig:{
+    ro:[["113 412 €","un contrat, fin 2021"],["472 378 €","deux contrats, fin 2026"],["3 %","des parts d'une SCI, en 2026"]],
+    chartCaption:"Montants déclarés en euros, hors dettes, au 30 novembre 2026 (barre) et en décembre 2021 (pointillé).",
+    big:"472 k€",
+    bigLabel:"C'est la valeur des deux assurances-vie déclarées fin 2026. Fin 2021, il n'y en avait qu'une.",
+    why:"Dans le même temps, les comptes et livrets passent de 466 622 € à 48 266 €. Ces montants incluent des lignes du couple, et pas seulement du président. La HATVP n'a pas encore rendu son avis : aucun total net officiel n'existe pour 2026."
+  },
+  data:{
+    unit:"euros déclarés", unitShort:"€",
+    totalLabel:"Somme des postes affichés (hors dettes)",
+    panels:[
+      {label:"Mars 2017",sub:"Déclaration de candidat",note:"Comptes joints et lignes au titulaire masqué compris, hors dettes (300 490 €). Aucun bien immobilier déclaré.",
+       rows:[["Comptes et livrets",116177],["Assurance-vie",91955],["PEA et comptes-titres",65626],["Titres non cotés",62246],["Droits d'auteur à venir",274141],["Immobilier direct et SCI",0]]},
+      {label:"Déc. 2021",sub:"Fin du premier mandat",note:"Comptes joints et lignes au titulaire masqué compris, hors dettes (126 854 €). Aucun bien immobilier déclaré.",
+       rows:[["Comptes et livrets",466622],["Assurance-vie",113412],["PEA et comptes-titres",70293],["Titres non cotés",23516],["Droits d'auteur à venir",1107],["Immobilier direct et SCI",0]]},
+      {label:"Déc. 2026",sub:"Fin du second mandat",note:"Au 30 novembre 2026, comptes joints et lignes au titulaire masqué compris. SCI : 3 % des parts, déclarées 30 €. Tiret : pas de montant trouvé.",
+       rows:[["Comptes et livrets",48266],["Assurance-vie",472378],["PEA et comptes-titres",81151],["Titres non cotés",1385],["Droits d'auteur à venir",null],["Immobilier direct et SCI",30]]}
+    ]
+  },
+  prose:[
+    {h:"Quel est le patrimoine d'Emmanuel Macron en 2026 ?"},
+    "Le Journal officiel du 19 décembre 2026 publie la déclaration de patrimoine de fin de mandat d'Emmanuel Macron, arrêtée au 30 novembre. Premier poste financier : deux assurances-vie, pour 472 378 €. L'une, ouverte en 2011, vaut 153 119 €. L'autre, ouverte en 2023, vaut 319 259 €, et le nom de son titulaire est masqué à la publication.",
+    "Viennent ensuite 81 151 € sur des PEA et des comptes-titres, 48 266 € sur les comptes et livrets, et 1 385 € de titres non cotés. Le président déclare aussi 3 % d'une SCI, des parts évaluées à 30 €. Cette société possède une maison de 420 m², achetée 2,3 millions d'euros hors frais, avec 1 099 248 € de travaux.",
+    "Côté revenus, la déclaration totalise 974 234 € de mai 2022 à novembre 2026, dont 954 875 € d'indemnités. L'indemnité annuelle était de 207 166 € en 2023 et de 210 807 € en 2025, soit 17 567 € par mois en moyenne cette année-là. S'y ajoutent notamment 13 317 € de plus-values sur l'ensemble de la période.",
+    {h:"Qu'est-ce qui a changé depuis 2017 et 2021 ?"},
+    "En mars 2017, le plus gros poste était une somme à recevoir : 274 141 € de droits d'auteur pour son livre « Révolution ». Les comptes et livrets totalisaient 116 177 €, l'assurance-vie 91 955 €. Aucun bien immobilier n'était déclaré, ni en 2017 ni en 2021.",
+    "Fin 2021, l'argent était surtout sur les comptes et livrets : 466 622 €, dont 166 686 € sur un compte joint. L'assurance-vie se limitait à un contrat de 113 412 €. Cinq ans plus tard, l'ordre s'inverse : les comptes baissent, l'assurance-vie monte. Les sources consultées ne disent pas quelles sommes sont passées d'un placement à l'autre.",
+    "Les dettes ont aussi évolué. Un prêt de 350 000 €, souscrit en 2011 pour des travaux, laissait 246 837 € à rembourser en 2017, puis 126 854 € fin 2021. Il a été soldé en mai 2025 par un remboursement de 32 877 €, financé par une vente immobilière. En 2026, la rubrique des dettes personnelles indique « néant ». La SCI, elle, a son propre passif.",
+    {h:"Pourquoi n'y a-t-il pas de total officiel en 2026 ?"},
+    "La Haute Autorité pour la transparence de la vie publique (HATVP) rendra son avis en janvier 2027. Il portera sur la variation du patrimoine entre le début et la fin des fonctions. Pour le premier mandat, elle avait retenu un patrimoine net, dettes déduites, de 309 655 € en 2017 et de 548 096 € en 2021. Elle avait jugé que cette hausse de 238 441 € ne présentait « pas de caractère anormal ».",
+    "Attention donc aux additions rapides. Les trois déclarations mélangent des biens propres, des comptes joints et des lignes au nom d'un autre titulaire, masqué. Emmanuel et Brigitte Macron sont mariés sous le régime de la communauté légale. Quant à la maison, elle appartient à la SCI : son prix ne s'ajoute pas aux placements du président. La somme des barres n'est pas un patrimoine net."
+  ],
+  sources:[
+    {t:"Journal officiel du 19 décembre 2026, déclaration de fin de mandat",u:"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055295764",d:"Déclaration officielle, arrêtée au 30 novembre 2026"},
+    {t:"Journal officiel du 9 décembre 2021, déclaration de fin de premier mandat",u:"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044454045",d:"Déclaration officielle de décembre 2021, avec le détail des comptes et du prêt"},
+    {t:"Journal officiel, déclaration de candidat de 2017",u:"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000034674118",d:"Déclaration officielle du début du premier mandat"},
+    {t:"HATVP, délibération n° 2021-230 du 14 décembre 2021",u:"https://www.hatvp.fr/wordpress/wp-content/uploads/2021/12/2021-230-Emmanuel-Macron_14122021.pdf",d:"Patrimoine net en 2017 et 2021, avis sur le premier mandat"},
+    {t:"HATVP, avis sur le second mandat attendu en janvier 2027",u:"https://www.hatvp.fr/presse/la-haute-autorite-publiera-en-janvier-2027-son-avis-sur-la-variation-de-patrimoine-du-president-de-la-republique",d:"Communiqué de la Haute Autorité, calendrier et objet de l'avis"},
+    {t:"Polradar, la déclaration de patrimoine d'Emmanuel Macron",u:"https://polradar.fr/breves/macron-patrimoine-second-mandat/",d:"Relevé de la déclaration de 2026, avec la somme par poste"}
+  ],
+  caveat:"Montants arrondis à l'euro, additionnés par poste et hors dettes ; ils comprennent des comptes joints et des lignes au nom d'un autre titulaire, masqué au Journal officiel. Le total 2026 des comptes et livrets (dix soldes) est celui calculé par Polradar ; aucun patrimoine net officiel n'existe encore pour 2026."
+},
+{
   date:"2026-12-20", kind:"bars", theme:"Santé", field:["#ff9ec4","#6d1d42"],
   src:["Drees","enquête Urgences 2013 et 2023 (Études et Résultats n° 1372, juin 2026)"],
   title:"Urgences : +55 minutes en dix ans",
