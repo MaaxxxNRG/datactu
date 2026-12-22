@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://datactu.fr/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://datactu.fr/chiffre/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://datactu.fr/podcast/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://datactu.fr/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://datactu.fr/chiffre/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://datactu.fr/podcast/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://datactu.fr/apropos.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://datactu.fr/chiffre/routes-72-morts-de-moins-en-novembre/</loc><lastmod>2026-12-22</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/macron-son-patrimoine-en-trois-dates/</loc><lastmod>2026-12-21</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/urgences-55-minutes-en-dix-ans/</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/tomates-et-courgettes-24-en-un-an/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq></url>
