@@ -17,7 +17,7 @@ window.DAYS=[
   "La Poste et Arcep",
   "tarifs du courrier au 1er janvier 2027"
  ],
- "title": "Prix du timbre : +146 % depuis 2015",
+ "title": "Prix du timbre, +146 % depuis 2015",
  "lede": "La Lettre verte passe à 1,67 € le 1er janvier 2027.",
  "card": "Timbre vert à 1,67 € en 2027 : +146 % depuis 2015",
  "ig": {
@@ -35,14 +35,14 @@ window.DAYS=[
     "le timbre allemand en 2027"
    ]
   ],
-  "chartCaption": "Prix de la Lettre verte (lettre de 20 g) au 1er janvier, en euros : 2015, 2020, 2025, 2026 et 2027.",
+  "chartCaption": "Prix de la Lettre verte (lettre de 20 g) au 1er janvier, en centimes d'euro : 2015, 2020, 2025, 2026 et 2027.",
   "big": "+146 %",
   "bigLabel": "de hausse pour la Lettre verte entre 2015 et 2027 : de 0,68 € à 1,67 €, presque deux fois et demie plus cher.",
   "why": "La Poste justifie ces hausses par la baisse continue du courrier et le maintien du service universel partout en France. L'Arcep l'autorise à augmenter ses tarifs de 7,5 % par an en moyenne jusqu'en 2029."
  },
  "data": {
-  "unit": "euros",
-  "unitShort": "€",
+  "unit": "centimes d'euro",
+  "unitShort": "cts",
   "x": [
    "2015",
    "2020",
@@ -53,13 +53,7 @@ window.DAYS=[
   "series": [
    {
     "name": "Lettre verte 20 g",
-    "v": [
-     0.68,
-     0.97,
-     1.39,
-     1.52,
-     1.67
-    ]
+    "v": [68, 97, 139, 152, 167]
    }
   ],
   "note": "Tarif du timbre pour une lettre de 20 g distribuée en trois jours, au 1er janvier de chaque année."
