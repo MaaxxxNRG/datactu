@@ -5,6 +5,118 @@ var DEATHS=[552757,538864,551852,562370,582481,551304,562613,558500,567389,56076
 if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique incomplète");
 
 window.DAYS=[
+{
+ "date": "2026-12-23",
+ "kind": "line",
+ "theme": "Économie",
+ "field": [
+  "#c9a7ff",
+  "#3d2470"
+ ],
+ "src": [
+  "La Poste et Arcep",
+  "tarifs du courrier au 1er janvier 2027"
+ ],
+ "title": "Prix du timbre : +146 % depuis 2015",
+ "lede": "La Lettre verte passe à 1,67 € le 1er janvier 2027.",
+ "card": "Timbre vert à 1,67 € en 2027 : +146 % depuis 2015",
+ "ig": {
+  "ro": [
+   [
+    "1,67 €",
+    "la Lettre verte au 1er janvier 2027"
+   ],
+   [
+    "+9,9 %",
+    "en un an (1,52 € en 2026)"
+   ],
+   [
+    "1,15 €",
+    "le timbre allemand en 2027"
+   ]
+  ],
+  "chartCaption": "Prix de la Lettre verte (lettre de 20 g) au 1er janvier, en euros : 2015, 2020, 2025, 2026 et 2027.",
+  "big": "+146 %",
+  "bigLabel": "de hausse pour la Lettre verte entre 2015 et 2027 : de 0,68 € à 1,67 €, presque deux fois et demie plus cher.",
+  "why": "La Poste justifie ces hausses par la baisse continue du courrier et le maintien du service universel partout en France. L'Arcep l'autorise à augmenter ses tarifs de 7,5 % par an en moyenne jusqu'en 2029."
+ },
+ "data": {
+  "unit": "euros",
+  "unitShort": "€",
+  "x": [
+   "2015",
+   "2020",
+   "2025",
+   "2026",
+   "2027"
+  ],
+  "series": [
+   {
+    "name": "Lettre verte 20 g",
+    "v": [
+     0.68,
+     0.97,
+     1.39,
+     1.52,
+     1.67
+    ]
+   }
+  ],
+  "note": "Tarif du timbre pour une lettre de 20 g distribuée en trois jours, au 1er janvier de chaque année."
+ },
+ "prose": [
+  {
+   "h": "Combien coûte un timbre en 2027 ?"
+  },
+  "Au 1er janvier 2027, le timbre de la Lettre verte, celui des envois du quotidien jusqu'à 20 grammes, passe de 1,52 € à 1,67 €. Cela fait 15 centimes de plus, soit une hausse de 9,9 % en un an. La Poste a annoncé ces nouveaux tarifs le 27 juillet 2026, après un avis de l'Arcep, le régulateur des postes, rendu le 21 juillet. Concrètement, poster 20 cartes de vœux en janvier coûtera 33,40 € en timbres, contre 30,40 € en décembre 2026 et 13,60 € en 2015.",
+  "Le reste de la grille suit le même chemin. La lettre recommandée de 20 grammes passe de 6,11 € à 6,47 €, la Lettre services plus de 3,47 € à 3,67 € et l'e-lettre rouge de 1,60 € à 1,70 €. La lettre internationale devient un tarif unique de 2,45 € pour tous les pays, contre 2,25 € en 2026. Seule l'option de suivi reste à 0,50 €. En moyenne, les tarifs du service universel augmentent de 6,73 %, après 7,4 % en 2026.",
+  {
+   "h": "Pourquoi le prix du timbre augmente-t-il autant ?"
+  },
+  "La hausse de 2027 n'a rien d'exceptionnel : le prix grimpe chaque année. La Lettre verte coûtait 0,68 € en 2015, 0,97 € en 2020, 1,39 € en 2025 et 1,52 € en 2026. En douze ans, son prix a augmenté de 146 %, presque deux fois et demie. Depuis 2020, la hausse atteint 72 %, et 20 % rien que sur les deux dernières années. En 2025 déjà, l'ensemble des tarifs du courrier et des colis avait pris 6,8 % en moyenne.",
+  "La Poste justifie ces augmentations par la baisse persistante des volumes de courrier et par la nécessité d'assurer le service universel postal avec une qualité élevée, sur tout le territoire. Les chiffres de l'Arcep montrent l'ampleur du recul : les volumes de courrier ont baissé de 8,8 % par an en moyenne entre 2018 et 2023, et le régulateur retient une baisse de 10,3 % en 2026 puis de 9,6 % en 2027. Moins de lettres pour un réseau de distribution qui reste présent partout, cela veut dire un coût plus élevé pour chaque envoi.",
+  "Ces hausses sont encadrées. Par une décision du 10 juin 2025, l'Arcep a fixé pour la période 2026-2029 une hausse moyenne de 7,5 % par an au maximum pour les tarifs du service universel, avec un plafond de 10 % sur une seule année. Le régulateur estime que les tarifs de 2027 respectent ce cadre. Avec +9,9 %, la Lettre verte de 20 grammes augmente donc nettement plus vite que la moyenne de la grille, tout en restant juste sous le plafond annuel.",
+  {
+   "h": "Le timbre est-il moins cher en Allemagne ?"
+  },
+  "Oui, même si les prix y montent aussi. En Allemagne, le Standardbrief de la Deutsche Post coûte 0,95 € depuis 2025 et passera à 1,15 € le 1er janvier 2027, une hausse de 21 % validée par la Bundesnetzagentur, le régulateur allemand, le 18 décembre 2026. Malgré ce bond, le timbre allemand restera 52 centimes moins cher que la Lettre verte française, qui coûtera environ 45 % de plus.",
+  "Pour les ménages français, la facture totale reste modeste, parce qu'on écrit de moins en moins. Selon La Poste, un ménage dépense en moyenne moins de 27 € par an en produits postaux, soit environ 0,1 % de son budget, et cette dépense doit baisser de 8,7 % en 2027 avec la diminution des envois. Le timbre coûte donc beaucoup plus cher, mais on en achète de moins en moins. Acheter son timbre en ligne sur MonTimbrenLigne fait économiser 4 centimes : 1,63 € au lieu de 1,67 €.",
+  "Ces chiffres ont leurs limites. Ce sont des prix publics en euros courants, qui ne tiennent pas compte de l'inflation sur la période. La comparaison avec l'Allemagne porte sur deux produits proches mais pas identiques, avec des délais et des conditions de distribution différents. Enfin, la dépense moyenne par ménage ne dit pas qui envoie encore beaucoup de courrier : pour ces foyers, la hausse pèse bien plus que la moyenne."
+ ],
+ "sources": [
+  {
+   "t": "La Poste, tarifs au 1er janvier 2027",
+   "u": "https://www.caissedesdepots.fr/sites/ms-cdc-fr/files/2026-07/CP_La_Poste_tarifs_au_010127.pdf",
+   "d": "Communiqué officiel du 27 juillet 2026 : Lettre verte à 1,67 €, hausse moyenne de 6,73 %, autres tarifs et dépense des ménages."
+  },
+  {
+   "t": "Arcep, avis n° 2026-1295 du 21 juillet 2026",
+   "u": "https://www.arcep.fr/uploads/tx_gsavis/26-1295.pdf",
+   "d": "Avis du régulateur : Lettre verte de 1,52 € à 1,67 € (+9,9 %), encadrement 2026-2029 et prévisions de volumes."
+  },
+  {
+   "t": "Bundesnetzagentur, porto 2027",
+   "u": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html",
+   "d": "Régulateur allemand, 18 décembre 2026 : Standardbrief à 1,15 € en 2027, contre 0,95 €."
+  },
+  {
+   "t": "La Poste, tarifs au 1er janvier 2026",
+   "u": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/aIeE8FGsbswqTWUN_CPLaPoste-Tarifscourriercolis2026_.pdf",
+   "d": "Communiqué officiel : Lettre verte de 1,39 € (2025) à 1,52 € (2026), 5,6 milliards de lettres par an, dépense des ménages."
+  },
+  {
+   "t": "La Poste, tarifs au 1er janvier 2020",
+   "u": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/ae46a75b-4acc-4681-957f-f5c02171b12e_20190725+CP+Evolution+tarifs+courrier-colis.pdf",
+   "d": "Communiqué officiel : Lettre verte de 0,88 € à 0,97 €, hausse moyenne de 4,7 %."
+  },
+  {
+   "t": "La Poste, tarifs au 1er janvier 2015",
+   "u": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/73e03521-9d86-45b4-9b5b-6c47966c19dc_cp_2014_10_01_v2.pdf",
+   "d": "Communiqué officiel : Lettre verte de 0,61 € à 0,68 €, hausse moyenne de 7 %."
+  }
+ ],
+ "caveat": "Prix publics de la Lettre verte de 20 g au 1er janvier de chaque année, en euros courants, sans correction de l'inflation. La comparaison avec l'Allemagne porte sur le Standardbrief, dont les délais et conditions de distribution diffèrent."
+},
 { "date": "2026-12-22", "kind": "parts", "theme": "Transports", "field": [ "#ffd23f", "#6e5600" ], "src": [ "ONISR", "baromètre mensuel de l'accidentalité routière, novembre 2026" ], "title": "Routes : 72 morts de moins en novembre", "lede": "203 tués dans l'Hexagone en novembre, contre 275 en 2025.", "card": "Routes : 203 morts en novembre, −26 % sur un an", "ig": { "ro": [ [ "203", "tués en novembre 2026" ], [ "−72", "par rapport à novembre 2025" ], [ "+8 %", "de blessés graves sur 12 mois" ] ], "chartCaption": "Les 203 personnes tuées sur les routes de France hexagonale en novembre 2026, selon leur mode de déplacement (chiffres provisoires de l'ONISR).", "big": "−26 %", "bigLabel": "de morts sur les routes de l'Hexagone en novembre 2026 par rapport à novembre 2025 : 203 tués contre 275.", "why": "Plus d'un mort sur deux était en voiture. Mais sur douze mois, le nombre de tués ne baisse que de 2 % et les blessés graves augmentent de 8 % : un bon mois ne fait pas encore une tendance." }, "data": { "unit": "personnes tuées", "unitShort": "tués", "parts": [ [ "Automobilistes", 117 ], [ "Piétons", 38 ], [ "Deux-roues motorisés", 19 ], [ "Cyclistes", 16 ], [ "Autres usagers", 11 ], [ "Trottinettes et EDP", 2 ] ], "center": { "v": "203", "l": "tués en novembre" }, "note": "« Autres usagers » : écart entre le total de 203 tués et les cinq catégories détaillées par l'ONISR." }, "prose": [ { "h": "Combien de morts sur les routes en novembre ?" }, "En novembre 2026, 203 personnes sont mortes sur les routes de France hexagonale, selon le baromètre mensuel de l'Observatoire national interministériel de la sécurité routière (ONISR), publié mi-décembre. Un an plus tôt, en novembre 2025, elles étaient 275. Cela fait 72 morts de moins, soit une baisse de 26 %. Ramené au calendrier, c'est un peu moins de sept morts par jour, contre un peu plus de neuf.", "La baisse touche aussi les accidents moins graves. Dans l'Hexagone, 3 798 accidents corporels ont été recensés, 11 % de moins qu'en novembre 2025, et 1 043 blessés graves, en recul de 17 %. Outre-mer, le bilan va dans l'autre sens : 20 personnes tuées, soit 7 de plus qu'un an plus tôt. Sur la France entière, la Sécurité routière compte 223 morts en novembre 2026, environ 23 % de moins qu'en novembre 2025.", { "h": "Les routes sont-elles plus sûres en 2026 ?" }, "Un seul mois ne fait pas une tendance, et les cumuls de l'ONISR le montrent. Sur les douze derniers mois, de décembre 2025 à novembre 2026, 3 176 personnes ont été tuées sur les routes de l'Hexagone, soit 2 % de moins que sur les douze mois précédents. De janvier à novembre 2026, le compteur affiche 2 884 morts, en baisse de 3 % sur un an. Sur septembre, octobre et novembre, la baisse atteint 8 %, avec 772 tués.", "Les blessés graves, eux, augmentent. Sur douze mois, l'ONISR en estime 18 095, soit 8 % de plus qu'un an plus tôt et 11 % de plus qu'en 2019, l'année de référence d'avant la crise sanitaire. Depuis janvier, ils sont 16 873, en hausse de 9 %. Par rapport à 2019, le nombre de tués sur douze mois n'a reculé que de 2 %. Autrement dit : nettement moins de morts en novembre, mais pas encore de vraie baisse sur la durée.", { "h": "Qui sont les victimes de la route ?" }, "En novembre 2026, plus d'un mort sur deux se trouvait en voiture : 117 automobilistes ont été tués, soit 58 % du total. Viennent ensuite 38 piétons, 19 usagers de deux-roues motorisés (motos, scooters), 16 cyclistes et 2 utilisateurs de trottinettes électriques ou d'autres engins de déplacement personnel motorisés. Les routes hors agglomération restent les plus meurtrières : 126 tués, contre 67 en ville et 9 sur autoroute.", "Les tendances diffèrent selon la façon de se déplacer. Sur douze mois, les morts reculent chez les automobilistes (1 482, −4 %), les piétons (481, −4 %) et les deux-roues motorisés (640, −7 %). Elles augmentent chez les cyclistes (254 tués, +12 %) et chez les utilisateurs de trottinettes et d'engins motorisés (85 tués, +13 %). Par rapport à 2019, les cyclistes tués sont 36 % plus nombreux, alors que les motards et scootéristes tués sont 15 % moins nombreux.", "L'âge compte aussi. Sur douze mois, 952 personnes de 65 ans ou plus ont été tuées sur la route, 3 % de plus qu'un an plus tôt et 12 % de plus qu'en 2019. En novembre, elles représentaient 66 des 203 morts, près d'un tiers. Les 18-24 ans comptent 33 tués en novembre et 500 sur douze mois, en baisse de 2 %, et les moins de 18 ans 14 tués en novembre.", "Ces chiffres ont leurs limites. Ceux de 2026 sont des estimations, arrêtées au 8 décembre, qui peuvent encore bouger ; ceux de 2025 sont définitifs. Les blessés graves sont estimés par un modèle de l'ONISR et de l'université Gustave Eiffel. Le baromètre ne couvre que l'Hexagone et n'avance pas d'explication à la baisse de novembre. Le bilan de décembre, mois des fêtes et des départs en vacances, sera publié le mois prochain." ], "sources": [ { "t": "ONISR, baromètre de l'accidentalité routière, novembre 2026 (PDF)", "u": "https://www.onisr.securite-routiere.gouv.fr/sites/default/files/2026-12/Barometre_M_novembre_2026%20ONISR.pdf", "d": "Source officielle : tués, blessés graves et accidents dans l'Hexagone, par usager, âge et réseau, cumuls sur 3, 11 et 12 mois." }, { "t": "Sécurité routière, chiffres de l'accidentalité routière du mois de novembre 2026", "u": "https://www.securite-routiere.gouv.fr/actualites/chiffres-de-laccidentalite-routiere-du-mois-de-novembre-2026", "d": "Communiqué officiel : Hexagone, outre-mer et France entière (223 tués)." }, { "t": "JeChange, les routes ont fait 203 morts en novembre", "u": "https://www.jechange.fr/assurance/auto/news/routes-203-morts-novembre-2026-quart-de-moins-novembre-2025", "d": "Recoupement : 203 tués contre 275, accidents corporels, cumuls (16 décembre 2026)." }, { "t": "L'Automobiliste, sécurité routière : 203 morts en novembre", "u": "https://lautomobiliste.fr/16/12/2026/securite-routiere-novembre-2026-baisse-mortalite-bilan-onisr/", "d": "Recoupement du bilan mensuel et de la tendance sur douze mois." }, { "t": "CNews, mortalité routière en baisse de 26 % en novembre", "u": "https://www.cnews.fr/france/2026-12-17/mortalite-routiere-le-nombre-de-tues-en-baisse-de-26-en-novembre-en-france", "d": "Recoupement de la baisse de 26 % dans l'Hexagone (17 décembre 2026)." } ], "caveat": "Chiffres provisoires de l'ONISR pour novembre 2026 (arrêtés au 8 décembre), France hexagonale. « Autres usagers » est calculé comme l'écart entre le total de 203 tués et les cinq catégories détaillées ; les parts de l'anneau sont arrondies." },
 {
   date:"2026-12-21", kind:"panels", theme:"Politique", field:["#a9b8ff","#232f6b"],
