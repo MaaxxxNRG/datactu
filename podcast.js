@@ -48,7 +48,7 @@ window.EPISODES=[
    title:"Non, Coca-Cola n'a pas inventé le Père Noël",
    hook:"La légende du réveillon, démontée source par source.",
    summary:"Au réveillon, il y a toujours quelqu'un pour affirmer que Coca-Cola a inventé le Père Noël rouge. Même la marque dit le contraire. De saint Nicolas de Myre au poème de 1823, du dessinateur Thomas Nast aux vraies publicités Coca-Cola, l'histoire du personnage, avec un détour par Dijon, où l'on a brûlé le Père Noël en 1951.",
-   audio:"https://audio.ausha.co/zA8a3HVKwLp0.mp3",
+   audio:"https://audio.ausha.co/zA8a3HVKwLp0.mp3",cover:"https://image.ausha.co/wtmdhvNV8oD7CTyL6x8D9t3ZnjPhWkOOJKkazBXy_400x400.jpeg",
    url:"https://smartlink.ausha.co/n-importe-quoi/coca-invente-pere-noel",
    related:[]}
 ];
