@@ -43,5 +43,12 @@ window.EPISODES=[
    summary:"En janvier 2026, Matt Damon affirme que Netflix veut des films qui répètent l'intrigue trois ou quatre fois, parce que vous êtes sur votre téléphone. Netflix dément. Ben Affleck aussi. Alors, qui croire, et surtout : que fait vraiment notre cerveau devant une série ?",
    audio:"https://audio.ausha.co/03nD6iJWvQ33.mp3",cover:"podcast/ep4.jpg",
    url:"https://smartlink.ausha.co/n-importe-quoi/netflix-nous-prend-il-pour-des-idiots",
+   related:[]},
+  {n:5,status:"en ligne",date:"2026-12-24",secs:1908,dur:"31 min",theme:"Histoire",
+   title:"Non, Coca-Cola n'a pas inventé le Père Noël",
+   hook:"La légende du réveillon, démontée source par source.",
+   summary:"Au réveillon, il y a toujours quelqu'un pour affirmer que Coca-Cola a inventé le Père Noël rouge. Même la marque dit le contraire. De saint Nicolas de Myre au poème de 1823, du dessinateur Thomas Nast aux vraies publicités Coca-Cola, l'histoire du personnage, avec un détour par Dijon, où l'on a brûlé le Père Noël en 1951.",
+   audio:"https://audio.ausha.co/zA8a3HVKwLp0.mp3",
+   url:"https://smartlink.ausha.co/n-importe-quoi/coca-invente-pere-noel",
    related:[]}
 ];
