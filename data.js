@@ -6,6 +6,129 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+ "date": "2026-12-24",
+ "kind": "line",
+ "theme": "Société",
+ "field": [
+  "#ff6a3d",
+  "#8a2a12"
+ ],
+ "src": [
+  "Insee",
+  "Insee Focus n° 360, naissances par jour de l'année 2015-2024 (état civil)"
+ ],
+ "title": "Noël : 22 % de bébés en moins",
+ "lede": "Le 25 décembre, jour de l'année où naissent le moins de bébés.",
+ "card": "Noël, le jour où naissent le moins de bébés",
+ "ig": {
+  "ro": [
+   [
+    "1 600",
+    "bébés nés un 25 décembre"
+   ],
+   [
+    "2 030",
+    "un jour moyen"
+   ],
+   [
+    "−17,2 %",
+    "le 1er janvier"
+   ]
+  ],
+  "chartCaption": "Écart du nombre de naissances à un jour moyen de l'année, en %, du 21 décembre au 2 janvier. Moyennes 2015-2024, France.",
+  "big": "−22 %",
+  "bigLabel": "C'est le nombre de naissances en moins le 25 décembre, par rapport à un jour moyen en France (moyenne 2015-2024).",
+  "why": "Noël est le jour de l'année où il naît le moins de bébés : environ 1 600, contre 2 030 d'habitude. Selon l'Insee, les jours de repos comptent moins d'accouchements programmés, et tout le calendrier des fêtes s'en ressent."
+ },
+ "data": {
+  "unit": "écart à un jour moyen, en %",
+  "unitShort": "%",
+  "x": [
+   "21 déc",
+   "22 déc",
+   "23 déc",
+   "24 déc",
+   "25 déc",
+   "26 déc",
+   "27 déc",
+   "28 déc",
+   "29 déc",
+   "30 déc",
+   "31 déc",
+   "1er janv",
+   "2 janv"
+  ],
+  "series": [
+   {
+    "name": "Écart à un jour moyen",
+    "v": [
+     1.3,
+     -3.3,
+     -8,
+     -12.2,
+     -22.2,
+     -7.8,
+     0.2,
+     2.5,
+     -0.5,
+     -3.5,
+     -7.5,
+     -17.2,
+     -7.8
+    ]
+   }
+  ],
+  "note": "25 décembre : −22,2 %"
+ },
+ "prose": [
+  {
+   "h": "Combien de bébés naissent le 25 décembre ?"
+  },
+  "Le 25 décembre est le jour de l'année où il naît le moins de bébés en France. Entre 2015 et 2024, environ 1 600 enfants ont vu le jour chaque 25 décembre, contre 2 030 un jour moyen, selon l'Insee. Cela fait 22,2 % de naissances en moins, soit environ 430 bébés de moins qu'un jour ordinaire. Aucune autre date du calendrier ne descend aussi bas.",
+  "Toute la période des fêtes est creuse. Le 24 décembre compte 12,2 % de naissances de moins qu'un jour moyen, le 23 décembre 8,0 % et le 26 décembre 7,8 %. Le Nouvel An suit le même chemin : 7,5 % de moins le 31 décembre et 17,2 % de moins le 1er janvier. Entre les deux, du 27 au 29 décembre, les maternités retrouvent un rythme presque normal.",
+  "Le jour de la semaine n'explique pas ce creux. Noël ne tombe pas toujours le même jour, et l'Insee a donc refait le calcul en neutralisant cet effet. Le déficit reste de 21,2 % le 25 décembre, de 16,1 % le 1er janvier et de 10,2 % le 24 décembre.",
+  {
+   "h": "Pourquoi naît-on moins le jour de Noël ?"
+  },
+  "L'Insee avance une explication simple : il y aurait moins d'accouchements programmés les jours de repos. Aujourd'hui en France, 7 % des naissances ont lieu par césarienne programmée et 26 % après un accouchement déclenché, qui peut être programmé ou non. Une partie des dates de naissance peut donc être fixée à l'avance, et elle tombe moins souvent un jour férié.",
+  "Les autres jours fériés le confirment. Le 1er mai compte 11,0 % de naissances de moins qu'un jour moyen, le 8 mai 9,3 %, le 1er novembre 9,2 %, le 11 novembre 6,6 % et le 15 août 5,7 %. Le 14 juillet est moins touché, avec 3,1 % de moins. Même la rentrée laisse une trace : 2 à 3 % de naissances en moins du 1er au 3 septembre, un creux que l'Insee relie à la garde des enfants et à la présence du personnel médical.",
+  "Le même phénomène vide les maternités le week-end. Le dimanche, il naît environ 1 760 bébés, 13,2 % de moins qu'un jour moyen, et le samedi 1 840. Le mardi et le vendredi atteignent environ 2 150 naissances. Ce creux du week-end s'est creusé de 1975 à 1995, passant de 4,5 % à 18,8 %, probablement avec la hausse des accouchements programmés selon l'Insee, avant de revenir à 10,8 % en 2024.",
+  {
+   "h": "Quel jour naît-on le plus en France ?"
+  },
+  "Le record revient au 20 juillet : environ 2 210 naissances en moyenne, 9,2 % de plus qu'un jour moyen. Selon l'Insee, ces bébés ont en général été conçus vers le 29 octobre, pendant les vacances de la Toussaint. Juillet est le mois le plus chargé, avec 2 120 naissances par jour, quand mars et avril restent 4 % sous la moyenne. Dans les années 1970, le pic des naissances tombait encore au printemps.",
+  "Ces chiffres sont des moyennes sur dix ans, de 2015 à 2024, pour toutes les naissances ayant eu lieu en France, tirées de l'état civil. Ils ne disent pas qui choisit la date ni si les bébés nés autour de Noël arrivent plus tôt ou plus tard que prévu. Ils ne décrivent pas non plus une année précise : ce sont des moyennes, et le jour de la semaine où tombe Noël change d'une année à l'autre."
+ ],
+ "sources": [
+  {
+   "t": "Insee Focus 360 : quel jour naît-on le plus ?",
+   "u": "https://www.insee.fr/fr/statistiques/8640664",
+   "d": "Source officielle, septembre 2025 : écarts au nombre moyen de naissances pour chaque jour de l'année, jours de la semaine, explications (2015-2024)."
+  },
+  {
+   "t": "Ouest-France, Quel jour naît-on le plus en France ? Voici les nouveaux chiffres de l'Insee",
+   "u": "https://www.ouest-france.fr/economie/demographie/infographies-quel-jour-nait-on-le-plus-en-france-voici-les-nouveaux-chiffres-de-linsee-eedb9b4a-9469-11f0-8aaf-26b4770f0f96",
+   "d": "Recoupement : 2 030 naissances par jour en moyenne, 2 210 le 20 juillet (+9 %)."
+  },
+  {
+   "t": "24matins, une date domine les statistiques de naissances depuis une décennie",
+   "u": "https://www.24matins.fr/en-france-une-date-annuelle-domine-les-statistiques-de-naissances-depuis-une-decennie-explications-1395615",
+   "d": "Recoupement : environ 1 600 naissances le 25 décembre, soit 22 % de moins."
+  },
+  {
+   "t": "Lola et Louis, date d'anniversaire la plus courante en France",
+   "u": "https://www.lolaetlouis.fr/date-anniversaire-plus-courante-france",
+   "d": "Recoupement des écarts du 25 décembre (-22,2 %), du 1er janvier (-17,2 %) et du 24 décembre (-12,2 %)."
+  },
+  {
+   "t": "Insee, en un siècle, le pic des naissances s'est décalé de l'hiver à l'été",
+   "u": "https://www.insee.fr/fr/statistiques/4655279",
+   "d": "Contexte historique : saisonnalité des naissances et creux du week-end."
+  }
+ ],
+ "caveat": "Écarts en % au nombre moyen de naissances par jour, moyennes 2015-2024, naissances ayant eu lieu en France (état civil). Le graphique montre les écarts bruts (la prose cite aussi les écarts corrigés du jour de la semaine) ; la série du week-end depuis 1975 porte sur l'Hexagone jusqu'en 1997, puis sur la France hors Mayotte jusqu'en 2013."
+},
+{
  "date": "2026-12-23",
  "kind": "line",
  "theme": "Économie",
