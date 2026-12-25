@@ -109,16 +109,6 @@ window.DAYS=[
    "d": "Source officielle, 18 mars 2025 : tableau des surcroîts de décembre par produit (2011-2019, 2021-2023, 2024)."
   },
   {
-   "t": "Insee, Note de conjoncture de mars 2025",
-   "u": "https://www.insee.fr/fr/statistiques/8388028",
-   "d": "Page de la publication sur le site de l'Insee."
-  },
-  {
-   "t": "Insee, Household consumption during the holiday season (version anglaise)",
-   "u": "https://www.insee.fr/en/statistiques/fichier/8539108/ndc-mars-2025-ecl4-ConsoNoel-eng.pdf",
-   "d": "Même tableau, recoupement des valeurs par produit et du +16,9 %."
-  },
-  {
    "t": "JeChange, Budget de Noël : les achats des ménages bondissent de 16,9 % en décembre",
    "u": "https://www.jechange.fr/banques/news/budget-noel-achats-menages-16-9-pourcent-decembre-78-pourcent-livres-insee",
    "d": "Recoupement des chiffres 2024 : livres, bijoux, électronique, vêtements, alimentation (6 décembre 2026)."
@@ -127,6 +117,16 @@ window.DAYS=[
    "t": "JeChange, Téléphones, télés, ordinateurs : le Black Friday détrône Noël",
    "u": "https://www.jechange.fr/telecom/mobile/news/telephones-teles-ordinateurs-black-friday-detrone-noel-novembre-depasse-decembre-insee",
    "d": "Recoupement des moyennes 2011-2019 et 2021-2023, et du basculement vers novembre (17 décembre 2026)."
+  },
+  {
+   "t": "Insee, Note de conjoncture de mars 2025",
+   "u": "https://www.insee.fr/fr/statistiques/8388028",
+   "d": "Page de la publication sur le site de l'Insee."
+  },
+  {
+   "t": "Insee, Household consumption during the holiday season (version anglaise)",
+   "u": "https://www.insee.fr/en/statistiques/fichier/8539108/ndc-mars-2025-ecl4-ConsoNoel-eng.pdf",
+   "d": "Même tableau, recoupement des valeurs par produit et du +16,9 %."
   }
  ],
  "caveat": "Rapport entre la consommation brute de décembre et la consommation corrigée des variations saisonnières et des jours ouvrables, en volume, France, comptes nationaux trimestriels de l'Insee. Moyennes 2011-2019 et 2021-2023 (2020 exclue), et année 2024, dernière année étudiée."
