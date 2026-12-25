@@ -6,6 +6,132 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+ "date": "2026-12-25",
+ "kind": "bars",
+ "theme": "Économie",
+ "field": [
+  "#c9a7ff",
+  "#3d2470"
+ ],
+ "src": [
+  "Insee",
+  "Note de conjoncture de mars 2025, éclairage sur la consommation des ménages pendant les fêtes"
+ ],
+ "title": "Noël : 78 % de livres en plus",
+ "lede": "En décembre 2024, on a acheté bien plus de livres qu'en moyenne.",
+ "card": "Noël : livres +78 %, les bijoux font moins rêver",
+ "ig": {
+  "ro": [
+   [
+    "+78 %",
+    "de livres en décembre"
+   ],
+   [
+    "+64 %",
+    "bijoux (+93 % en 2011-2019)"
+   ],
+   [
+    "+16,9 %",
+    "d'achats de biens au total"
+   ]
+  ],
+  "chartCaption": "Surcroît d'achats en décembre par rapport à un mois moyen, en volume, en % : moyenne 2011-2019 (pointillé) et 2024 (barre). France.",
+  "big": "+78 %",
+  "bigLabel": "En décembre 2024, les Français ont acheté 78 % de livres de plus qu'un mois moyen de l'année (en volume).",
+  "why": "Parmi les produits suivis par l'Insee, le livre est celui dont les achats bondissent le plus à Noël. À l'inverse, l'effet Noël fond pour les bijoux et l'électronique, dont une partie des achats a glissé vers le Black Friday de novembre."
+ },
+ "data": {
+  "unit": "surcroît d'achats en décembre par rapport à un mois moyen (%)",
+  "unitShort": "%",
+  "legend": [
+   "Livres",
+   "Autres produits"
+  ],
+  "extra": {
+   "v": "+16,9 %",
+   "l": "d'achats de biens en décembre 2024"
+  },
+  "years": [
+   "2011-2019",
+   "2024"
+  ],
+  "rows": [
+   [
+    "Livres",
+    73,
+    78
+   ],
+   [
+    "Montres et bijoux",
+    93,
+    64
+   ],
+   [
+    "Électronique",
+    57,
+    33
+   ],
+   [
+    "Électroménager",
+    21,
+    18
+   ],
+   [
+    "Ensemble des biens",
+    15,
+    16
+   ]
+  ]
+ },
+ "prose": [
+  {
+   "h": "Combien achète-t-on de plus à Noël ?"
+  },
+  "En décembre 2024, les ménages ont acheté 16,9 % de biens de plus que pendant les autres mois de l'année, en volume, d'après l'Insee. Les fêtes font gonfler presque tous les paniers : les courses alimentaires dépassent de 17 % celles d'un mois moyen, et les achats de vêtements et de chaussures de 24 %.",
+  "Le produit qui s'envole le plus, c'est le livre. En décembre 2024, les Français en ont acheté 78 % de plus qu'un mois moyen. Autrement dit, pour 100 livres achetés un mois ordinaire, il s'en achète environ 178 en décembre. Aucun autre produit suivi par l'Insee dans cette étude ne fait mieux à Noël.",
+  "Derrière, on trouve les montres et les bijoux, avec 64 % d'achats en plus en décembre 2024. L'électronique, qui regroupe téléphones, télévisions et ordinateurs, progresse de 33 %, et l'électroménager de 18 %. Ces chiffres sont tous mesurés en volume, hors effet des prix : ils comptent les quantités achetées, pas les euros dépensés.",
+  {
+   "h": "Les achats de Noël ont-ils changé ?"
+  },
+  "Le livre, lui, ne faiblit pas. Entre 2011 et 2019, son pic de décembre atteignait en moyenne 73 % au-dessus d'un mois ordinaire. Il est monté à 78 % en moyenne sur 2021-2023, puis encore 78 % en 2024. Pour l'ensemble des biens, le surplus de décembre est resté du même ordre : 15 % en moyenne en 2011-2019, 18 % en 2021-2023, 16 % en 2024.",
+  "Pour d'autres cadeaux, l'effet Noël s'est nettement tassé. Les montres et les bijoux affichaient 93 % d'achats en plus en décembre en moyenne sur 2011-2019, contre 64 % en 2024. L'électronique est passée de 57 % à 36 % en moyenne sur 2021-2023, puis à 33 % en 2024. L'électroménager recule plus légèrement, de 21 % à 18 %.",
+  "L'Insee relie ce recul de l'électronique au Black Friday, fixé au dernier vendredi de novembre. Le surplus d'achats électroniques du mois de novembre augmente depuis 2011 et, depuis 2021, il est même légèrement supérieur à celui de décembre. Une partie des cadeaux high-tech s'achète donc avant les fêtes. En 2024, le Black Friday tombait le 29 novembre, et certaines livraisons ont été comptées en décembre.",
+  {
+   "h": "Que ne dit pas ce chiffre ?"
+  },
+  "Ces pourcentages comparent les achats bruts du mois de décembre à des données corrigées des variations saisonnières, issues des comptes nationaux trimestriels de l'Insee. Ils mesurent un surcroît de quantités achetées, pas un budget. Ils ne disent pas combien chaque foyer dépense pour Noël, ni le prix moyen des cadeaux, ni la part achetée en ligne.",
+  "La catégorie livres compte tous les livres achetés en décembre, qu'ils soient offerts sous le sapin ou gardés pour soi. L'étude porte sur les biens : les dépenses de services, comme le restaurant ou les voyages pendant les fêtes, n'y figurent pas. Enfin, la dernière année analysée est 2024 : les mois de décembre 2025 et 2026 n'étaient pas encore étudiés dans cette publication, et elle ne compare pas la France à d'autres pays."
+ ],
+ "sources": [
+  {
+   "t": "Insee, Note de conjoncture de mars 2025 : la consommation des ménages pendant les fêtes de fin d'année",
+   "u": "https://www.insee.fr/fr/statistiques/fichier/8388028/ndc-mars-2025-ecl4-consonoel.pdf",
+   "d": "Source officielle, 18 mars 2025 : tableau des surcroîts de décembre par produit (2011-2019, 2021-2023, 2024)."
+  },
+  {
+   "t": "Insee, Note de conjoncture de mars 2025",
+   "u": "https://www.insee.fr/fr/statistiques/8388028",
+   "d": "Page de la publication sur le site de l'Insee."
+  },
+  {
+   "t": "Insee, Household consumption during the holiday season (version anglaise)",
+   "u": "https://www.insee.fr/en/statistiques/fichier/8539108/ndc-mars-2025-ecl4-ConsoNoel-eng.pdf",
+   "d": "Même tableau, recoupement des valeurs par produit et du +16,9 %."
+  },
+  {
+   "t": "JeChange, Budget de Noël : les achats des ménages bondissent de 16,9 % en décembre",
+   "u": "https://www.jechange.fr/banques/news/budget-noel-achats-menages-16-9-pourcent-decembre-78-pourcent-livres-insee",
+   "d": "Recoupement des chiffres 2024 : livres, bijoux, électronique, vêtements, alimentation (6 décembre 2026)."
+  },
+  {
+   "t": "JeChange, Téléphones, télés, ordinateurs : le Black Friday détrône Noël",
+   "u": "https://www.jechange.fr/telecom/mobile/news/telephones-teles-ordinateurs-black-friday-detrone-noel-novembre-depasse-decembre-insee",
+   "d": "Recoupement des moyennes 2011-2019 et 2021-2023, et du basculement vers novembre (17 décembre 2026)."
+  }
+ ],
+ "caveat": "Rapport entre la consommation brute de décembre et la consommation corrigée des variations saisonnières et des jours ouvrables, en volume, France, comptes nationaux trimestriels de l'Insee. Moyennes 2011-2019 et 2021-2023 (2020 exclue), et année 2024, dernière année étudiée."
+},
+{
  "date": "2026-12-24",
  "kind": "line",
  "theme": "Société",
