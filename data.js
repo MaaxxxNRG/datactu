@@ -62,7 +62,7 @@ window.DAYS=[
     56.7
    ],
    [
-    "Ensemble des personnes à risque",
+    "Ensemble à risque",
     46.5,
     49.6
    ],
