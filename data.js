@@ -6,6 +6,127 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+ "date": "2026-12-26",
+ "kind": "bars",
+ "theme": "Santé",
+ "field": [
+  "#ff9ec4",
+  "#6d1d42"
+ ],
+ "src": [
+  "Santé publique France",
+  "Bulletin infections respiratoires aiguës, bilan de la saison grippale 2025-2026"
+ ],
+ "title": "Grippe : 43 % des seniors pas vaccinés",
+ "lede": "L'hiver dernier, 43 % des 65 ans et plus n'étaient pas vaccinés.",
+ "card": "Grippe : 43 % des seniors sans vaccin l'hiver dernier",
+ "ig": {
+  "ro": [
+   [
+    "56,7 %",
+    "des 65 ans et plus vaccinés"
+   ],
+   [
+    "28,9 %",
+    "des moins de 65 ans à risque"
+   ],
+   [
+    "75 %",
+    "objectif de santé publique"
+   ]
+  ],
+  "chartCaption": "Couverture vaccinale contre la grippe en fin de campagne, en % : saison 2024-2025 (pointillé) et 2025-2026 (barre). France.",
+  "big": "43 %",
+  "bigLabel": "des 65 ans et plus n'étaient pas vaccinés contre la grippe à la fin de la campagne 2025-2026.",
+  "why": "L'épidémie de grippe touche cet hiver toutes les régions de l'Hexagone. Selon Santé publique France, le vaccin évite environ 9 000 hospitalisations par an chez les 65 ans et plus, mais la couverture reste loin de l'objectif de 75 %."
+ },
+ "data": {
+  "unit": "couverture vaccinale contre la grippe en fin de campagne (%)",
+  "unitShort": "%",
+  "legend": [
+   "65 ans et plus",
+   "Autres groupes à risque"
+  ],
+  "extra": {
+   "v": "75 %",
+   "l": "objectif de santé publique"
+  },
+  "years": [
+   "2024-2025",
+   "2025-2026"
+  ],
+  "rows": [
+   [
+    "65 ans et plus",
+    53.7,
+    56.7
+   ],
+   [
+    "Ensemble des personnes à risque",
+    46.5,
+    49.6
+   ],
+   [
+    "Moins de 65 ans à risque",
+    25.3,
+    28.9
+   ]
+  ]
+ },
+ "prose": [
+  {
+   "h": "Combien de seniors vaccinés contre la grippe ?"
+  },
+  "À la fin de la campagne de vaccination 2025-2026, close le 28 février 2026, 56,7 % des personnes de 65 ans et plus avaient reçu leur vaccin contre la grippe en France, selon Santé publique France. Autrement dit, 43 % ne l'avaient pas fait : autour d'une table de Noël, sur dix grands-parents, plus de quatre ont passé l'hiver sans protection.",
+  "Chez les moins de 65 ans atteints d'une maladie chronique qui expose à une grippe sévère, la couverture tombe à 28,9 % : plus de sept sur dix ne sont pas vaccinés. Sur l'ensemble des personnes visées par la campagne, la couverture atteint 49,6 %, soit à peine une sur deux.",
+  "C'est pourtant mieux que l'année d'avant. En 2024-2025, la couverture n'était que de 53,7 % chez les 65 ans et plus et de 25,3 % chez les moins de 65 ans à risque. Elle a donc gagné 3 points chez les seniors et 3,6 points chez les plus jeunes à risque. Mais Santé publique France rappelle que les couvertures sont globalement en baisse depuis la crise du Covid-19, et l'objectif de santé publique reste d'au moins 75 %.",
+  {
+   "h": "Pourquoi la grippe inquiète cet hiver ?"
+  },
+  "L'épidémie de grippe 2026-2027 est bien lancée. Dans son bulletin du 23 décembre 2026, Santé publique France indique que toutes les régions de l'Hexagone sont en épidémie, la Corse étant la dernière à basculer, et Mayotte l'est depuis la mi-octobre. Le virus A(H1N1) domine, et les recours aux soins pour grippe sont en nette hausse dans toutes les classes d'âge. L'agence s'attend à une nouvelle hausse dans les deux semaines suivantes, avec un impact potentiellement important sur le système de santé.",
+  "L'hiver dernier donne une idée de ce que pèse une épidémie. Celle de 2025-2026 a duré dix semaines dans l'Hexagone, de début décembre 2025 à début février 2026. Elle a entraîné environ 1,2 million de consultations chez le médecin, environ 115 000 passages aux urgences, dont 21 % suivis d'une hospitalisation, et plus de 12 000 décès en excès, toutes causes confondues. La saison précédente, 2024-2025, avait été encore plus sévère, avec près de 30 000 hospitalisations après un passage aux urgences.",
+  {
+   "h": "Le vaccin contre la grippe sert-il vraiment ?"
+  },
+  "D'après une estimation publiée par Santé publique France le 19 novembre 2026, la vaccination a évité en moyenne environ 9 000 hospitalisations par an chez les 65 ans et plus, sur les trois dernières saisons, de 2023-2024 à 2025-2026. Avec une couverture de 75 %, l'objectif fixé, davantage de seniors seraient protégés : on en reste à plus de 18 points.",
+  "L'écart entre les groupes frappe : les seniors sont près de deux fois plus souvent vaccinés que les moins de 65 ans à risque, alors que ces derniers sont eux aussi exposés aux complications. Chez eux, la couverture n'a jamais atteint un tiers sur les deux dernières saisons.",
+  "Ces chiffres ont leurs limites. Ils ne disent pas pourquoi tant de personnes passent leur tour, ni qui s'est fait vacciner hors campagne. Pour la campagne 2026-2027, en cours, les premiers décomptes divergent selon les sources : le vrai bilan ne sera connu qu'à la fin de la campagne."
+ ],
+ "sources": [
+  {
+   "t": "Santé publique France, bulletin infections respiratoires aiguës, bilan de la saison 2025-2026",
+   "u": "https://www.santepubliquefrance.fr/content/download/814853/5048388?version=1",
+   "d": "Source officielle, 15 avril 2026 : couvertures vaccinales au 28 février 2026 (56,7 %, 28,9 %, 49,6 %), passages aux urgences, hospitalisations, décès."
+  },
+  {
+   "t": "Santé publique France, épidémie de grippe 2025-2026 en France hexagonale (BEH n° 22)",
+   "u": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/article/epidemie-de-grippe-2025-2026-en-france-hexagonale-intensite-moderee-en-ville-mais-elevee-en",
+   "d": "13 octobre 2026 : dix semaines d'épidémie, 1,2 million de consultations, 115 000 passages aux urgences dont 21 % hospitalisés, surmortalité."
+  },
+  {
+   "t": "Santé publique France, infections respiratoires aiguës, bulletin du 23 décembre 2026",
+   "u": "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261223.pdf",
+   "d": "Situation de l'épidémie 2026-2027 : toutes les régions de l'Hexagone en épidémie, virus A(H1N1) dominant."
+  },
+  {
+   "t": "Santé publique France, communiqué du 19 novembre 2026 : vaccination contre la grippe chez les seniors",
+   "u": "https://www.santepubliquefrance.fr/sites/default/files/2026-11/cp_vaccination_grippe_hospitalisations_20261119.pdf",
+   "d": "Environ 9 000 hospitalisations évitées par an chez les 65 ans et plus, 57 % de seniors vaccinés en 2025-2026, objectif de 75 %."
+  },
+  {
+   "t": "Santé publique France, évolution des couvertures vaccinales contre la grippe saisonnière",
+   "u": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/article/evolution-des-couvertures-vaccinales-nationales-contre-la-grippe-saisonniere-chez-les-personnes-a",
+   "d": "15 septembre 2026 : couvertures 2024-2025 (53,7 % et 25,3 %), en baisse depuis la crise du Covid-19."
+  },
+  {
+   "t": "VIDAL, saison grippale 2025-2026 : la couverture vaccinale gagne des points",
+   "u": "https://www.vidal.fr/actualites/37739-saison-grippale-2025-2026-la-couverture-vaccinale-gagne-des-points.html",
+   "d": "21 avril 2026 : confirme les couvertures 2025-2026 et leurs hausses sur un an."
+  }
+ ],
+ "caveat": "Couvertures mesurées en fin de campagne (28 février 2026 pour 2025-2026), France ; celle de l'ensemble des personnes à risque en 2024-2025 est déduite de la hausse publiée (+3,1 points). Les décès en excès sont une estimation toutes causes pendant l'épidémie, pas des décès tous dus à la grippe."
+},
+{
  "date": "2026-12-25",
  "kind": "bars",
  "theme": "Économie",

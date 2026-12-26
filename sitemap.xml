@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://datactu.fr/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://datactu.fr/chiffre/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://datactu.fr/podcast/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://datactu.fr/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://datactu.fr/chiffre/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://datactu.fr/podcast/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://datactu.fr/apropos.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://datactu.fr/chiffre/grippe-43-des-seniors-pas-vaccines/</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/noel-78-de-livres-en-plus/</loc><lastmod>2026-12-25</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/noel-22-de-bebes-en-moins/</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/prix-du-timbre-146-depuis-2015/</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq></url>
