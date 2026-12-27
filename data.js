@@ -6,6 +6,118 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+ "date": "2026-12-27",
+ "kind": "line",
+ "theme": "Économie",
+ "field": [
+  "#c9a7ff",
+  "#3d2470"
+ ],
+ "src": [
+  "Commission de régulation de l'énergie (CRE)",
+  "Prix repère de vente du gaz naturel, publications mensuelles 2026-2027"
+ ],
+ "title": "Prix du gaz, +57 % en un an",
+ "lede": "Le prix repère du gaz a bondi de 57 % en un an.",
+ "card": "Prix du gaz : +57 % entre janvier 2026 et janvier 2027",
+ "ig": {
+  "ro": [
+   [
+    "214,37 €",
+    "le MWh de gaz au 1er janvier 2027"
+   ],
+   [
+    "+3,9 %",
+    "en un mois, après +5,8 % en décembre"
+   ],
+   [
+    "40 %",
+    "des ménages au gaz en offre fixe"
+   ]
+  ],
+  "chartCaption": "Prix repère de vente du gaz, moyenne TTC en euros par MWh, au 1er janvier, avril, juillet et octobre 2026, puis au 1er janvier 2027. France.",
+  "big": "+57 %",
+  "bigLabel": "de hausse pour le prix repère du gaz entre janvier 2026 et janvier 2027 : de 136,88 € à 214,37 € le MWh.",
+  "why": "Depuis la fin des tarifs réglementés en 2023, ce prix sert de référence aux offres indexées, choisies par environ six ménages au gaz sur dix. La CRE explique la flambée par la hausse des prix sur les marchés, après la crise au Moyen-Orient."
+ },
+ "data": {
+  "unit": "euros TTC par mégawattheure",
+  "unitShort": "€/MWh",
+  "x": [
+   "Janv. 2026",
+   "Avr. 2026",
+   "Juil. 2026",
+   "Oct. 2026",
+   "Janv. 2027"
+  ],
+  "series": [
+   {
+    "name": "Prix repère moyen",
+    "v": [
+     136.88,
+     139.12,
+     164.21,
+     182.88,
+     214.37
+    ]
+   }
+  ],
+  "note": "Prix repère de vente du gaz moyen TTC au 1er du mois, tous consommateurs résidentiels confondus, publié par la CRE."
+ },
+ "prose": [
+  {
+   "h": "Combien coûte le gaz en janvier 2027 ?"
+  },
+  "Au 1er janvier 2027, le prix repère de vente du gaz publié par la Commission de régulation de l'énergie (CRE) atteint en moyenne 214,37 euros TTC le mégawattheure. C'est 3,9 % de plus qu'en décembre 2026, où il valait 206,26 euros. Un an plus tôt, en janvier 2026, il n'était que de 136,88 euros : en douze mois, le prix du gaz de référence a donc grimpé de 57 %, soit 77,49 euros de plus par mégawattheure.",
+  "Pour la facture de janvier, la CRE estime la hausse à 12 euros TTC en moyenne par rapport à décembre, pour les ménages dont le contrat suit ce prix repère. Ceux qui se chauffent au gaz, et en consomment donc beaucoup plus, la sentent davantage : en octobre 2026 déjà, le kilowattheure leur revenait en moyenne à 0,14557 euro TTC, avec un abonnement de 360,79 euros par an.",
+  "Le prix repère n'est pas un tarif imposé. Depuis la fin des tarifs réglementés du gaz, en 2023, il sert de référence aux fournisseurs pour leurs offres indexées et aux consommateurs pour comparer les offres. Au 30 juin 2026, les ménages français détenaient 10,23 millions de contrats de gaz naturel.",
+  {
+   "h": "Pourquoi le prix du gaz augmente autant ?"
+  },
+  "La courbe se lit en deux temps. Début 2026, le prix repère reste presque stable : 139,12 euros en avril. Puis, au 1er mai, il bondit de 15,4 %, à 160,54 euros. La CRE l'explique par la guerre en Iran et la crise au Moyen-Orient, qui ont fait monter les prix sur les marchés du gaz, jusqu'à les doubler par moments. Après un repli en juin, à 152,86 euros, il reprend 7,4 % au 1er juillet, à 164,21 euros, puis atteint 182,88 euros en octobre.",
+  "En juillet, la CRE cite aussi la hausse des coûts de fourniture, notamment des certificats d'économies d'énergie, et celle du tarif d'acheminement par les réseaux de distribution. Pour janvier 2027, elle parle d'une « hausse des prix sur les marchés du gaz ». Sa présidente, Emmanuelle Wargon, relie cette tension au recul de l'offre depuis la crise dans le détroit d'Ormuz, qui complique les exportations de gaz du Qatar. Or la France importe 95 % de son gaz.",
+  {
+   "h": "Qui paie la hausse du gaz en 2027 ?"
+  },
+  "Tout le monde n'est pas logé à la même enseigne. Environ 40 % des consommateurs résidentiels avaient choisi une offre à prix fixe fin 2025 : leur prix du kilowattheure ne bouge pas chaque mois, même s'ils ont subi en juillet la hausse de la part acheminement. Les autres, environ six ménages au gaz sur dix, ont une offre indexée et encaissent chaque variation mensuelle du prix repère.",
+  "Sur la seule seconde moitié de l'année, entre juillet 2026 et janvier 2027, le prix repère a pris 30,5 %, et 54 % depuis avril 2026. Pour un foyer indexé, l'hiver 2026-2027 se chauffe donc à un prix bien plus élevé que le printemps dernier.",
+  "Ce chiffre a ses limites. Le prix repère est une moyenne calculée par la CRE pour l'ensemble des consommateurs résidentiels : il ne dit pas ce que paie chaque foyer, qui dépend de son offre, de son usage et de sa consommation. Les montants sont en euros courants, sans correction de l'inflation. Et il ne prédit pas la suite : en septembre, la présidente de la CRE jugeait « vraiment trop tôt » pour avoir de la visibilité sur les prix de 2027."
+ ],
+ "sources": [
+  {
+   "t": "Service-public.fr, prix repère du gaz au 1er janvier 2027",
+   "u": "https://www.service-public.gouv.fr/particuliers/actualites/A19181",
+   "d": "Site officiel de l'administration : 214,37 € TTC/MWh en janvier 2027 contre 206,26 € en décembre 2026 (+3,9 %), environ 12 € de plus sur la facture des offres indexées."
+  },
+  {
+   "t": "CRE, communiqué du 10 juin 2026 : prix repère de juillet 2026",
+   "u": "https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2026/260610_CP_CRE_PRVG_juillet_2026.pdf",
+   "d": "Source officielle : 164,21 € TTC/MWh en juillet contre 152,86 € en juin (+7,4 %), causes de la hausse, 40 % de consommateurs en offre fixe."
+  },
+  {
+   "t": "CRE, communiqué du 8 avril 2026 : prix repère de mai 2026",
+   "u": "https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2026/260408_CP_CRE_PRVGmai26.pdf",
+   "d": "Source officielle : 160,54 € TTC/MWh en mai contre 139,12 € en avril (+15,4 %), effet de la guerre en Iran et de la crise au Moyen-Orient."
+  },
+  {
+   "t": "Médiateur national de l'énergie (energie-info.fr), prix repère de janvier 2026",
+   "u": "https://www.energie-info.fr/janvier-2026-publication-du-prix-repere-du-gaz-par-la-cre/?pdf=7810",
+   "d": "Service public d'information : prix repère moyen de 136,88 € TTC/MWh en janvier 2026."
+  },
+  {
+   "t": "AFP via Connaissance des énergies, prix repère de janvier 2027 (10 décembre 2026)",
+   "u": "https://www.connaissancedesenergies.org/afp/france-le-prix-de-reference-du-gaz-augmentera-de-39-en-janvier-regulateur-261210",
+   "d": "Confirme 214,37 € et 206,26 €, 10,23 millions de contrats, 95 % de gaz importé, explications de la présidente de la CRE."
+  },
+  {
+   "t": "AFP via Connaissance des énergies, prix repère d'octobre 2026 (15 septembre 2026)",
+   "u": "https://www.connaissancedesenergies.org/afp/gaz-la-facture-moyenne-2026-superieure-de-120-euros-a-2025-calcule-le-regulateur-de-lenergie-260915",
+   "d": "182,88 € TTC/MWh en octobre 2026, prix du kWh et abonnement pour le chauffage, déclarations de la présidente de la CRE."
+  }
+ ],
+ "caveat": "Prix repère moyen TTC publié par la CRE pour le 1er de chaque mois, tous consommateurs résidentiels confondus, en euros courants. Ce n'est pas un tarif imposé : la facture réelle dépend de l'offre (indexée ou à prix fixe), de l'usage et de la consommation."
+},
+{
  "date": "2026-12-26",
  "kind": "bars",
  "theme": "Santé",
