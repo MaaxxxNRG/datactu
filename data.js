@@ -6,6 +6,132 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+ "date": "2026-12-28",
+ "kind": "parts",
+ "theme": "Logement",
+ "field": [
+  "#ffa38f",
+  "#6e2418"
+ ],
+ "src": [
+  "Insee",
+  "Insee Première n° 2110, la consommation des ménages en 2025"
+ ],
+ "title": "Le logement, 28 % du budget des ménages",
+ "lede": "Loyers, énergie, eau : 433 milliards d'euros dépensés en 2025.",
+ "card": "Logement : 28 % de la consommation des ménages en 2025",
+ "ig": {
+  "ro": [
+   [
+    "28 %",
+    "pour le logement, l'eau et l'énergie"
+   ],
+   [
+    "12,5 %",
+    "pour l'alimentation"
+   ],
+   [
+    "+23 %",
+    "de dépenses au resto depuis 2019"
+   ]
+  ],
+  "chartCaption": "Répartition des 1 545,9 milliards d'euros de dépense de consommation des ménages en France en 2025, par poste (comptes nationaux provisoires de l'Insee).",
+  "big": "28 %",
+  "bigLabel": "de la dépense de consommation des ménages est partie dans le logement, l'eau et l'énergie en 2025 : 433 milliards d'euros.",
+  "why": "C'est plus que les transports (12,6 %) et l'alimentation (12,5 %) réunis. Et depuis 2019, les dépenses au restaurant et à l'hôtel ont bondi de 23 % en volume, quand celles d'alcool et de tabac ont chuté de 15,5 %."
+ },
+ "data": {
+  "unit": "milliards d'euros",
+  "unitShort": "Md€",
+  "parts": [
+   [
+    "Logement, énergie",
+    433
+   ],
+   [
+    "Transports",
+    194.9
+   ],
+   [
+    "Alimentation",
+    192.8
+   ],
+   [
+    "Restaurants, hôtels",
+    141
+   ],
+   [
+    "Assurances, banque",
+    121.3
+   ],
+   [
+    "Loisirs, culture",
+    107.9
+   ],
+   [
+    "Soins, services divers",
+    96.7
+   ],
+   [
+    "Autres postes",
+    258.3
+   ]
+  ],
+  "center": {
+   "v": "1 546",
+   "l": "milliards d'euros"
+  },
+  "note": "« Autres postes » : santé, meubles, téléphone et internet, alcool et tabac, habits, enseignement, moins 20 milliards d'euros de correction territoriale."
+ },
+ "prose": [
+  {
+   "h": "Logement : quelle part du budget en 2025 ?"
+  },
+  "En 2025, les ménages en France ont dépensé 1 545,9 milliards d'euros pour leur consommation, selon les comptes nationaux provisoires publiés par l'Insee en juin 2026 (Insee Première n° 2110). Le premier poste, et de loin, c'est le logement : loyers, eau, électricité, gaz et autres combustibles ont représenté 433 milliards d'euros, soit 28 % du total. Plus d'un euro sur quatre dépensé par les ménages sert donc à se loger, se chauffer et s'éclairer.",
+  "Derrière, les transports pèsent 194,9 milliards d'euros (12,6 %) et l'alimentation et les boissons non alcoolisées 192,8 milliards (12,5 %). À eux deux, ces postes restent en dessous du logement seul. Suivent les restaurants et l'hébergement (141 milliards, 9,1 %), les assurances et services financiers (121,3 milliards, 7,8 %) et les loisirs, le sport et la culture (107,9 milliards, 7 %). Les habits et chaussures ne représentent plus que 2,8 % du budget, l'enseignement 0,8 %.",
+  "La santé ne pèse que 3,9 % de la dépense des ménages, avec 61 milliards d'euros. La raison est connue : l'Insee rappelle que les dépenses payées par les ménages, avant remboursement des mutuelles, ne représentent que 21,5 % de leur consommation de santé. Le reste est financé par les administrations publiques et n'apparaît donc pas dans ce budget.",
+  {
+   "h": "Pourquoi le logement pèse-t-il autant ?"
+  },
+  "En 2025, la dépense de logement a progressé de 1 % en volume, et ses prix de 1,2 %, selon l'Insee. L'énergie n'est pas en cause cette année : les prix de l'électricité et du gaz ont baissé de 3 % après avoir bondi de 12,4 % en 2024, et les dépenses d'électricité, de gaz et de combustibles sont restées quasi stables (+0,4 %). Ce sont plutôt les loyers qui pèsent : d'après le compte du logement du SDES, le service statistique du ministère, ils ont augmenté de 2,9 % en 2025.",
+  "Le SDES, qui compte les dépenses de logement de façon plus large, arrive au même ordre de grandeur : 621 milliards d'euros en 2025, dont 470 milliards de dépenses courantes (loyers, charges, énergie, entretien), soit 28 % de la consommation des ménages, une part en hausse de 0,2 point en un an. Selon le SDES, le poids du logement dans le budget a plus que doublé depuis les années 1960.",
+  {
+   "h": "Qu'est-ce qui a changé depuis 2019 ?"
+  },
+  "Par rapport à 2019, avant la crise sanitaire, le panier des ménages s'est transformé. En volume, c'est-à-dire une fois l'effet des prix retiré, les dépenses de restaurants et d'hébergement ont grimpé de 23 %, celles d'information et de communication (téléphone, internet, ordinateurs) de 20,7 % et celles de santé de 16,5 %. Le logement progresse de 6,4 %. À l'inverse, les achats d'alcool et de tabac ont chuté de 15,5 %, ceux d'habits et de chaussures de 10,6 %, et les achats alimentaires reculent de 0,4 %.",
+  "Dans l'ensemble, la consommation des ménages a ralenti en 2025 : +0,4 % en volume, après +0,8 % en 2024, alors que les prix de la consommation n'ont augmenté que de 0,8 %, contre 2,2 % un an plus tôt. Les ménages ont préféré mettre de côté : leur taux d'épargne atteint 17,9 % de leur revenu disponible, contre 14,4 % en moyenne entre 2011 et 2019. Les achats de tabac, eux, ont encore baissé de 6,4 %, après −9,1 % en 2024.",
+  "Ces parts restent des moyennes nationales : elles ne disent rien de l'écart entre locataires, propriétaires et accédants, ni entre villes et campagnes. Dans les comptes nationaux, le poste logement inclut aussi des loyers dits imputés, c'est-à-dire le loyer que les propriétaires occupants se verseraient à eux-mêmes. Enfin, les chiffres 2025 sont provisoires, et le total intègre une correction territoriale de 20 milliards d'euros liée aux dépenses des touristes."
+ ],
+ "sources": [
+  {
+   "t": "Insee, la consommation des ménages en 2025 (Insee Première n° 2110)",
+   "u": "https://www.insee.fr/fr/statistiques/9006503",
+   "d": "Source officielle : dépense de consommation par poste en milliards d'euros, évolutions en volume et en prix, comparaison avec 2019, taux d'épargne (16 juin 2026)."
+  },
+  {
+   "t": "Vie publique, dépenses pour le logement en 2025",
+   "u": "https://www.vie-publique.fr/en-bref/304564-depenses-pour-le-logement-en-hausse-de-04-en-2025",
+   "d": "Compte du logement 2025 du SDES : 621 milliards d'euros, logement à 28 % de la consommation des ménages."
+  },
+  {
+   "t": "Banque des Territoires, le logement représente 28 % du budget des ménages",
+   "u": "https://www.banquedesterritoires.fr/le-logement-represente-28-du-budget-des-menages",
+   "d": "Recoupement du compte du logement : 470 milliards de dépenses courantes, loyers en hausse de 2,9 % (14 septembre 2026)."
+  },
+  {
+   "t": "Insee Première n° 2110, version texte",
+   "u": "https://www.insee.fr/fr/statistiques/fichier/version-html/9006503/IP2110.pdf",
+   "d": "Texte complet : prix de l'énergie, santé, enseignement (11,6 milliards) et correction territoriale (−20 milliards)."
+  },
+  {
+   "t": "Geopix, où part l'argent des Français en 2025",
+   "u": "https://geopix.blog/depenses-menages-francais-2025-logement-transports-alimentation-insee/",
+   "d": "Recoupement des parts par poste calculées à partir de l'Insee : logement 28 %, transports 12,6 %, alimentation 12,5 %."
+  }
+ ],
+ "caveat": "Comptes nationaux provisoires de l'Insee pour 2025, dépense de consommation des ménages en valeur (France). Les parts sont calculées sur le total de 1 545,9 milliards d'euros ; « Autres postes » regroupe six fonctions et la correction territoriale de −20 milliards, et le logement inclut les loyers imputés des propriétaires."
+},
+{
  "date": "2026-12-27",
  "kind": "line",
  "theme": "Économie",
