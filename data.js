@@ -6,6 +6,162 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+ "date": "2026-12-29",
+ "kind": "bars",
+ "theme": "Santé",
+ "field": [
+  "#ff9ec4",
+  "#6d1d42"
+ ],
+ "src": [
+  "Douanes (DGDDI)",
+  "Nomenclature des prix de vente au détail des tabacs au 1er janvier 2027"
+ ],
+ "title": "Tabac 2027 : le Marlboro passe à 14 €",
+ "lede": "Au 1er janvier, le paquet prend jusqu'à 1,40 € de plus.",
+ "card": "Prix du tabac au 1er janvier 2027 : Marlboro à 14 €",
+ "ig": {
+  "ro": [
+   [
+    "14 €",
+    "le paquet de 20 Marlboro au 1er janvier 2027"
+   ],
+   [
+    "+1,40 €",
+    "la plus forte hausse sur un paquet de 20"
+   ],
+   [
+    "5 110 €",
+    "par an pour un paquet de Marlboro par jour"
+   ]
+  ],
+  "chartCaption": "Prix de vente d'un paquet de 20 cigarettes en France hors outre-mer, en euros : prix en vigueur fin 2026 (pointillé) et au 1er janvier 2027 (barre), pour dix marques courantes.",
+  "big": "14 €",
+  "bigLabel": "le prix du paquet de 20 Marlboro Red ou Gold au 1er janvier 2027, contre 13,50 € en 2026.",
+  "why": "Un paquet par jour coûtera 5 110 € sur l'année, soit 182,50 € de plus. Sur un paquet à 13,50 €, l'État prélève plus de 11 € en accise et en TVA, selon les douanes."
+ },
+ "data": {
+  "unit": "€ le paquet de 20 cigarettes",
+  "unitShort": "€",
+  "legend": [
+   "Paquet le plus cher",
+   "Autres"
+  ],
+  "extra": {
+   "v": "+1,40 €",
+   "l": "sur le Sterling SuperKing, la plus forte hausse"
+  },
+  "years": [
+   "Fin 2026",
+   "1er janvier 2027"
+  ],
+  "rows": [
+   [
+    "Gitanes",
+    14.6,
+    15
+   ],
+   [
+    "Mayfair",
+    13.1,
+    14.3
+   ],
+   [
+    "Silk Cut",
+    13.1,
+    14.3
+   ],
+   [
+    "Sterling SuperKing",
+    12.7,
+    14.1
+   ],
+   [
+    "Marlboro",
+    13.5,
+    14
+   ],
+   [
+    "Philip Morris",
+    13,
+    13.5
+   ],
+   [
+    "Chesterfield",
+    13,
+    13.5
+   ],
+   [
+    "Camel Blue",
+    13,
+    13.3
+   ],
+   [
+    "Winston Blue",
+    13,
+    13.3
+   ],
+   [
+    "Gauloises Blondes",
+    13,
+    13.2
+   ]
+  ]
+ },
+ "prose": [
+  {
+   "h": "Combien coûte un paquet de cigarettes en 2027 ?"
+  },
+  "Au 1er janvier 2027, le paquet de 20 Marlboro Red ou Gold passe de 13,50 € à 14 € chez les buralistes en France, hors départements d'outre-mer. C'est ce que fixe la nomenclature des prix publiée par les douanes le 4 décembre 2026, en annexe d'un arrêté du 25 novembre 2026. Philip Morris et Chesterfield montent de 13 € à 13,50 €, Camel Blue et Winston Blue de 13 € à 13,30 €, Gauloises Blondes de 13 € à 13,20 €. Les Gitanes atteignent 15 € le paquet, contre 14,60 € auparavant.",
+  "Les plus fortes hausses touchent des marques moins connues. Le Sterling SuperKing 100's prend 1,40 €, de 12,70 € à 14,10 €, soit 11 % de plus d'un coup : c'est le maximum annoncé par Service-public pour un paquet de 20. Mayfair King Size et Silk Cut gagnent 1,20 €, de 13,10 € à 14,30 €. Toutes les références ne bougent pas : certaines gardent leur prix, et l'administration prévoit déjà d'autres changements de tarifs au 1er février, au 1er mars, au 1er juin, au 1er septembre et au 1er novembre 2027.",
+  "Pour un fumeur d'un paquet de Marlboro par jour, la facture annuelle passe de 4 927,50 € à 5 110 €, soit 182,50 € de plus sur l'année. Avec des Gitanes, elle atteint 5 475 €. Le tabac à rouler n'échappe pas à la tendance : selon l'OFDT, son prix moyen avait déjà bondi de 70,9 % entre 2017 et 2023, de 11,47 € à 20,60 €.",
+  {
+   "h": "Pourquoi le prix du tabac augmente-t-il encore ?"
+  },
+  "Les prix sont proposés par les fabricants, mais ils sont surtout tirés par les taxes. Selon les douanes, sur un paquet « premium » à 13,50 € début 2026, l'accise pesait 8,89 € (un taux de 55 % du prix plus 1,47 € fixe par paquet) et la TVA 2,25 €. Au total, 11,14 € partent en taxes, soit 82,5 % du prix. Le buraliste touche 1,39 €, et il reste 0,97 € au fabricant.",
+  "La hausse est continue depuis des années. D'après l'Observatoire français des drogues et des tendances addictives (OFDT), le prix moyen du paquet de la marque la plus vendue est passé de 7,05 € en 2017 à 9,95 € en 2020, puis 10,92 € en 2023, soit près de 49 % de plus en six ans. Le programme national de lutte contre le tabac visait un paquet à 13 € en 2027 : pour le Marlboro, ce seuil est déjà dépassé.",
+  "Depuis la loi de financement de la sécurité sociale pour 2023, les taxes sur le tabac sont indexées sur l'inflation, rappelle l'OFDT. La part fixe de l'accise est ainsi passée de 68,10 € pour 1 000 cigarettes en 2023 à 73,30 € en 2026, selon les douanes, soit 7,6 % de plus. Chaque hausse de taxe se répercute ensuite sur le prix demandé aux fumeurs.",
+  {
+   "h": "Et ailleurs en Europe ?"
+  },
+  "La France fait partie des pays qui taxent le plus le tabac en Europe. Selon les données de la Commission européenne compilées par la Tax Foundation, l'accise moyenne sur un paquet de 20 cigarettes atteignait 8,09 € en France au 1er janvier 2026. C'est moins qu'en Irlande, le pays de l'Union qui taxe le plus les cigarettes, avec 10,71 € par paquet. La Tax Foundation souligne que ces écarts de taxes d'un pays à l'autre alimentent les achats à l'étranger et le marché parallèle.",
+  "Ces prix ne disent pas tout. Ils valent pour la France hors outre-mer, où les règles et les tarifs sont différents, et ils ne concernent que les références citées : la nomenclature officielle en compte plusieurs centaines. Ils ne disent pas non plus combien de personnes fument, ni combien elles achètent réellement en bureau de tabac. L'OFDT relevait par exemple que les ventes de cigarettes du réseau des buralistes avaient reculé de 7,5 % en 2023, à nombre de jours équivalent, avec 29 122 tonnes vendues."
+ ],
+ "sources": [
+  {
+   "t": "Douanes, nomenclature des prix de vente au détail des tabacs au 1er janvier 2027",
+   "u": "https://www.douane.gouv.fr/la-douane/opendata/categories/tabacs-manufactures/homologation-des-prix-arretes",
+   "d": "Source officielle : liste des prix par référence, annexée à l'arrêté du 25 novembre 2026, publiée le 4 décembre 2026."
+  },
+  {
+   "t": "Service-public, prix du tabac au 1er janvier 2027",
+   "u": "https://www.service-public.gouv.fr/particuliers/actualites/A16993?lang=fr",
+   "d": "Arrêté du 25 novembre 2026 : hausse jusqu'à 1,40 € pour un paquet de 20, calendrier des prochains changements de prix en 2027."
+  },
+  {
+   "t": "Douanes, fiscalité des tabacs et composition du prix de vente",
+   "u": "https://www.douane.gouv.fr/fiche/la-fiscalite-appliquee-aux-tabacs-manufactures-et-la-composition-du-prix-de-vente-au-detail",
+   "d": "Composition d'un paquet à 13,50 € au 1er janvier 2026 : accise, TVA, remise du buraliste, part du fabricant."
+  },
+  {
+   "t": "OFDT, tabagisme et arrêt du tabac, bilan annuel",
+   "u": "https://ofdt.fr/ofdt/fr/tt_24bil.pdf",
+   "d": "Prix moyen du paquet de la marque la plus vendue de 2017 à 2023, ventes de cigarettes, objectifs du programme national de lutte contre le tabac."
+  },
+  {
+   "t": "JeChange, prix des cigarettes au 1er janvier 2027 par marque",
+   "u": "https://www.jechange.fr/banques/news/prix-cigarettes-1er-janvier-2027-marlboro-14-euros-paquet-par-jour-5000-euros-liste-par-marque",
+   "d": "Recoupement des prix avant et après le 1er janvier 2027 et du coût annuel d'un paquet par jour (recoupé avec Upside24 et le Journal de l'économie)."
+  },
+  {
+   "t": "Tax Foundation, Cigarette Taxes in Europe, 2026",
+   "u": "https://taxfoundation.org/data/all/eu/cigarette-taxes-europe/",
+   "d": "Accise par paquet de 20 cigarettes dans l'Union européenne au 1er janvier 2026, d'après la Commission européenne (recoupé avec Reason)."
+  }
+ ],
+ "caveat": "Prix de vente au détail homologués pour la France hors départements d'outre-mer, paquet de 20 cigarettes ; « fin 2026 » désigne le prix en vigueur juste avant le 1er janvier 2027. La sélection de dix marques n'est pas représentative de toutes les références, et le prix moyen de l'OFDT ne porte pas forcément sur le même produit chaque année."
+},
+{
  "date": "2026-12-28",
  "kind": "parts",
  "theme": "Logement",

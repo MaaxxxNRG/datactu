@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://datactu.fr/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://datactu.fr/chiffre/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://datactu.fr/podcast/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://datactu.fr/</loc><lastmod>2026-12-29</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://datactu.fr/chiffre/</loc><lastmod>2026-12-29</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://datactu.fr/podcast/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://datactu.fr/apropos.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://datactu.fr/chiffre/tabac-2027-le-marlboro-passe-a-14/</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/le-logement-28-du-budget-des-menages/</loc><lastmod>2026-12-28</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/prix-du-gaz-57-en-un-an/</loc><lastmod>2026-12-27</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://datactu.fr/chiffre/grippe-43-des-seniors-pas-vaccines/</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq></url>
