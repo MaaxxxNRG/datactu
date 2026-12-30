@@ -6,6 +6,237 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+ "date": "2026-12-30",
+ "kind": "bilan",
+ "theme": "Bilan 2026",
+ "field": [
+  "#7ee08a",
+  "#1d5b2a"
+ ],
+ "src": [
+  "Bilan 2026",
+  "8 chiffres de l'année"
+ ],
+ "title": "L'année 2026 a apporté huit bonnes nouvelles",
+ "lede": "Prix, santé, train : ces bonnes nouvelles reposent sur des chiffres officiels.",
+ "card": "Bilan 2026 : huit bonnes nouvelles de l'année",
+ "ig": {
+  "ro": [
+   [
+    "+22,4 %",
+    "d'entrées au cinéma en 2026"
+   ],
+   [
+    "−7 %",
+    "sur le prix du kWh en un an"
+   ],
+   [
+    "85,9 ans",
+    "d'espérance de vie pour les femmes"
+   ]
+  ],
+  "chartCaption": "",
+  "big": "+22,4 %",
+  "bigLabel": "Les entrées au cinéma ont augmenté de 22,4 % de janvier à novembre 2026.",
+  "why": "En 2026, la facture d'électricité s'est allégée, les trains et les salles de cinéma se sont remplis, et les cambriolages ont reculé. Chacun de ces huit chiffres est vérifié auprès de sa source officielle."
+ },
+ "data": {
+  "tone": "pos",
+  "year": "2026",
+  "items": [
+   {
+    "v": "−7 %",
+    "dir": "down",
+    "w": "Prix du kWh pour les ménages",
+    "d": "Au 1er semestre 2026, un ménage payait en moyenne 24,9 centimes le kWh, taxes comprises, soit 7 % de moins qu'un an plus tôt.",
+    "s": "Eurostat",
+    "u": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261030-2"
+   },
+   {
+    "v": "85,9 ans",
+    "dir": "up",
+    "w": "Espérance de vie des femmes",
+    "d": "En 2025, l'espérance de vie à la naissance atteint 85,9 ans pour les femmes et 80,3 ans pour les hommes, 0,1 an de plus qu'en 2024.",
+    "s": "Insee",
+    "u": "https://www.insee.fr/fr/statistiques/8721209"
+   },
+   {
+    "v": "+4 %",
+    "dir": "up",
+    "w": "Voyageurs dans les trains",
+    "d": "Les voyageurs ont parcouru 118 milliards de kilomètres en train en 2025, 4 % de plus qu'en 2024 : c'est un quatrième record d'affilée.",
+    "s": "ART",
+    "u": "https://www.autorite-transports.fr/wp-content/uploads/2026/06/art-bilan-ferroviaire-france-premiers-chiffres-2025.pdf"
+   },
+   {
+    "v": "+22,4 %",
+    "dir": "up",
+    "w": "Entrées au cinéma",
+    "d": "De janvier à novembre 2026, les salles ont vendu 165,55 millions d'entrées, contre 135,29 millions sur la même période de 2025.",
+    "s": "CNC",
+    "u": "https://www.cnc.fr/professionnels/communiques-de-presse/avec-plus-de-165-millions-dentree-fin-novembre-la-frequentation-depasse-deja-celle-de-lannee-2025_2711476"
+   },
+   {
+    "v": "−3 %",
+    "dir": "down",
+    "w": "Cambriolages de logements",
+    "d": "Police et gendarmerie ont enregistré 3 % de cambriolages de logements de moins en 2025 qu'en 2024, selon le service statistique de l'Intérieur.",
+    "s": "SSMSI",
+    "u": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/insecurite-et-delinquance-en-2025-bilan-statistique-et-atlas-departemental"
+   },
+   {
+    "v": "−2,1 %",
+    "dir": "down",
+    "w": "Émissions de gaz à effet de serre",
+    "d": "La France a émis 359 millions de tonnes équivalent CO2 en 2025, hors puits de carbone, contre 367 millions en 2024.",
+    "s": "Citepa",
+    "u": "https://www.citepa.org/wp-content/uploads/2026/06/Synthese-et-messages-cles-Secten-2026.pdf"
+   },
+   {
+    "v": "−0,7 pt",
+    "dir": "down",
+    "w": "Jeunes sortis de l'école sans diplôme",
+    "d": "En 2025, 7,2 % des 18-24 ans avaient quitté l'école sans CAP, BEP ni bac et sans formation en cours, contre 7,9 % en 2024.",
+    "s": "Insee",
+    "u": "https://www.insee.fr/fr/statistiques/8992675"
+   },
+   {
+    "v": "692 GW",
+    "dir": "up",
+    "w": "Renouvelables installées dans le monde",
+    "d": "Le monde a installé 692 gigawatts de capacités renouvelables en 2025, un record : le parc mondial a grandi de 15,5 % en un an.",
+    "s": "Irena",
+    "u": "https://www.zawya.com/en/press-release/research-and-studies/near-700-gw-surge-in-2025-proves-renewable-energy-resilience-dize36ne"
+   }
+  ]
+ },
+ "prose": [
+  "Une année de chiffres ne se résume pas aux hausses de prix et aux records de chaleur. En 2026, plusieurs indicateurs publiés par la statistique publique sont allés dans le bon sens pour la vie de tous les jours : une facture d'électricité plus légère, des trains mieux remplis, des salles de cinéma qui retrouvent leur public, moins de cambriolages et une espérance de vie qui progresse encore.",
+  "Datactu a retenu huit de ces bonnes nouvelles, chacune confirmée par sa source officielle et par un deuxième organisme ou média. La plupart comparent la dernière année publiée à la précédente : 2025 face à 2024 pour les bilans annuels parus en 2026, et 2026 face à 2025 quand les données de l'année en cours existent déjà, comme pour le cinéma ou l'électricité.",
+  {
+   "h": "Le prix de l'électricité a baissé de 7 % en un an"
+  },
+  "Selon Eurostat, un ménage français payait en moyenne 24,9 centimes le kilowattheure au premier semestre 2026, taxes et abonnement compris. C'est 7 % de moins qu'au premier semestre 2025, et 3 % de moins qu'au second semestre 2025. Le prix français reste aussi inférieur à la moyenne de l'Union européenne, qui atteint 28,3 centimes. Ces moyennes valent pour une consommation de 2 500 à 5 000 kWh par an : la baisse réelle dépend du contrat et du fournisseur de chacun.",
+  {
+   "h": "L'espérance de vie a atteint un niveau record en 2025"
+  },
+  "D'après le bilan démographique de l'Insee publié le 13 janvier 2026, l'espérance de vie à la naissance atteint 85,9 ans pour les femmes et 80,3 ans pour les hommes en 2025. Elle gagne 0,1 an pour les deux sexes et atteint, selon l'Insee, un niveau historiquement élevé. En 2024, les Françaises vivaient déjà plus longtemps que la moyenne des Européennes, 85,8 ans contre 84,4 ans. Le gain reste modeste, et ces chiffres sont encore provisoires.",
+  {
+   "h": "Les trains ont battu leur record de fréquentation en 2025"
+  },
+  "Selon les premiers chiffres de l'Autorité de régulation des transports (ART), les voyageurs ont parcouru 118 milliards de kilomètres en train en France en 2025, soit 4 % de plus qu'en 2024. C'est le quatrième record d'affilée. Les RER progressent de 6 %, et l'Île-de-France dépasse pour la première fois son niveau de 2019. Les trains sont aussi mieux remplis : 52 % des places sont occupées en moyenne, près de 77 % dans les TGV. Seule ombre au tableau, les retards des TGV ont un peu augmenté.",
+  {
+   "h": "Les salles de cinéma ont retrouvé leur public en 2026"
+  },
+  "Du 1er janvier au 30 novembre 2026, les salles françaises ont vendu 165,55 millions d'entrées, contre 135,29 millions sur la même période de 2025, soit 22,4 % de plus, selon le Centre national du cinéma (CNC). Fin novembre, 2026 avait déjà dépassé toute l'année 2025, qui s'était arrêtée à 156,2 millions d'entrées. Le mois d'août a même établi un record depuis 1980. Les chiffres de décembre ne sont pas encore connus, et ceux de novembre restent des estimations, fiables à 5 % près.",
+  {
+   "h": "Les cambriolages de logements ont reculé de 3 % en 2025"
+  },
+  "Le service statistique du ministère de l'Intérieur (SSMSI) a recensé 3 % de cambriolages de logements de moins en 2025 qu'en 2024. D'autres vols reculent aussi : les vols de véhicules baissent de 9 %, et les vols avec armes de 7 %. Ces chiffres ne comptent que les faits enregistrés par la police et la gendarmerie, et un cambriolage qui n'a pas été déclaré n'y figure pas. Le risque reste plus élevé dans les grandes villes, rappelle Dégrouptest à partir de l'atlas départemental publié en juillet 2026.",
+  {
+   "h": "La France a émis moins de gaz à effet de serre en 2025"
+  },
+  "Selon le rapport Secten 2026 du Citepa, l'organisme chargé de l'inventaire officiel, la France a émis 359 millions de tonnes équivalent CO2 en 2025, hors puits de carbone, contre 367 millions en 2024. La baisse atteint 2,1 %, soit 7,6 millions de tonnes de moins. Une première estimation, publiée en avril, ne donnait que 1,5 % de baisse. Le ministère chargé de l'écologie parle pourtant d'une baisse légère, qui met en risque les objectifs climatiques du pays : le progrès est réel, mais trop lent.",
+  {
+   "h": "Moins de jeunes ont quitté l'école sans diplôme en 2025"
+  },
+  "En 2025, 7,2 % des jeunes de 18 à 24 ans étaient des « sortants précoces » : ils ne suivaient plus d'études ni de formation, et n'avaient ni CAP, ni BEP, ni bac. Ils étaient 7,9 % un an plus tôt, selon l'Insee et le ministère de l'Éducation nationale. Les garçons restent plus concernés que les filles, 8,7 % contre 5,6 %. Dans « L'état de l'École 2026 », le ministère rappelle que cette part a été divisée par cinq depuis la fin des années 1970.",
+  {
+   "h": "Le monde a installé un record d'énergies renouvelables en 2025"
+  },
+  "D'après l'Agence internationale pour les énergies renouvelables (Irena), le monde a ajouté 692 gigawatts de capacités renouvelables en 2025, un record. Le parc mondial a grandi de 15,5 % et atteint 5 149 GW. Le solaire en fournit l'essentiel, avec 511 GW, devant l'éolien, avec 159 GW. Les renouvelables représentent 85,6 % des nouvelles capacités électriques de l'année. Une capacité installée ne dit pas combien d'électricité est produite, et l'Irena a ensuite révisé le total à 693 GW en juillet.",
+  "Ces huit chiffres ne gomment pas le reste de l'année, et certains progrès restent fragiles, à commencer par la baisse des émissions, jugée trop lente. Ils montrent pourtant que des tendances de fond tiennent bon : on vit un peu plus longtemps, on prend davantage le train, on retourne au cinéma et on paie son électricité un peu moins cher. Rendez-vous demain, 31 décembre, pour l'autre colonne du bilan, celle des mauvaises nouvelles."
+ ],
+ "sources": [
+  {
+   "t": "Eurostat, Household electricity prices ease in 1st half of 2026",
+   "u": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261030-2",
+   "d": "Source officielle : prix de l'électricité des ménages par pays, 30 octobre 2026."
+  },
+  {
+   "t": "Euronews, Dans l'UE, les factures d'électricité et de gaz des ménages ont reculé au 1er semestre 2026",
+   "u": "https://fr.euronews.com/2026/11/12/dans-lue-les-factures-delectricite-et-de-gaz-des-menages-ont-recule-au-1er-semestre-2026",
+   "d": "Recoupement : 24,9 € les 100 kWh en France, −7 % en un an (12 novembre 2026)."
+  },
+  {
+   "t": "Insee, Bilan démographique 2025 (Insee Première n° 2087)",
+   "u": "https://www.insee.fr/fr/statistiques/8721209",
+   "d": "Source officielle : espérance de vie à la naissance en 2025, publiée le 13 janvier 2026."
+  },
+  {
+   "t": "Vidal, La baisse des naissances s'est poursuivie en 2025 en France",
+   "u": "https://www.vidal.fr/actualites/37334-la-baisse-des-naissances-s-est-poursuivie-en-2025-en-france-les-deces-sont-desormais-plus-nombreux-insee.html",
+   "d": "Recoupement : 85,9 ans pour les femmes, 80,3 ans pour les hommes (15 janvier 2026)."
+  },
+  {
+   "t": "Autorité de régulation des transports, Marché du transport ferroviaire, premiers chiffres 2025 (PDF)",
+   "u": "https://www.autorite-transports.fr/wp-content/uploads/2026/06/art-bilan-ferroviaire-france-premiers-chiffres-2025.pdf",
+   "d": "Source officielle : fréquentation, occupation et ponctualité des trains en 2025."
+  },
+  {
+   "t": "L'Écho touristique, Le rail français face à son succès",
+   "u": "https://www.lechotouristique.com/article/le-rail-francais-face-a-son-succes-rames-pleines-offre-stagnante-et-prix-contrastes",
+   "d": "Recoupement : quatrième record consécutif de fréquentation (25 juin 2026)."
+  },
+  {
+   "t": "CNC, Avec plus de 165 millions d'entrées fin novembre, la fréquentation dépasse déjà celle de l'année 2025",
+   "u": "https://www.cnc.fr/professionnels/communiques-de-presse/avec-plus-de-165-millions-dentree-fin-novembre-la-frequentation-depasse-deja-celle-de-lannee-2025_2711476",
+   "d": "Source officielle : entrées en salles de janvier à novembre 2026."
+  },
+  {
+   "t": "The Media Leader, Les salles ont déjà dépassé 2025 avec 165,55 millions d'entrées",
+   "u": "https://fr.themedialeader.com/les-salles-ont-deja-depasse-2025-avec-16555-millions-dentrees/",
+   "d": "Recoupement des chiffres du CNC."
+  },
+  {
+   "t": "Ministère de l'Intérieur, Insécurité et délinquance en 2025 : bilan statistique et atlas départemental",
+   "u": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/insecurite-et-delinquance-en-2025-bilan-statistique-et-atlas-departemental",
+   "d": "Source officielle : −3 % de cambriolages de logements (9 juillet 2026)."
+  },
+  {
+   "t": "Vie publique, Insécurité et délinquance : les premiers chiffres pour 2025",
+   "u": "https://www.vie-publique.fr/en-bref/301862-insecurite-et-delinquance-les-premiers-chiffres-pour-2025",
+   "d": "Recoupement : cambriolages −3 %, vols de véhicules −9 %, vols avec armes −7 %."
+  },
+  {
+   "t": "Dégrouptest, Les cambriolages ont reculé en 2025",
+   "u": "https://www.degrouptest.com/actualite/cambriolages-recul-2025-ssmsi-disparites-regionales",
+   "d": "Recoupement et écarts entre territoires (8 août 2026)."
+  },
+  {
+   "t": "Citepa, Secten 2026, synthèse et messages clés (PDF)",
+   "u": "https://www.citepa.org/wp-content/uploads/2026/06/Synthese-et-messages-cles-Secten-2026.pdf",
+   "d": "Source officielle : 367 Mt CO2e en 2024, 359 Mt CO2e estimées en 2025, −2,1 %."
+  },
+  {
+   "t": "Ministère de la Transition écologique, fiche Secten 2026 (PDF)",
+   "u": "https://www.ecologie.gouv.fr/sites/default/files/documents/Fiche_SECTEN_2026_V4_mini-site_SNBC_clean.pdf",
+   "d": "Recoupement : 359,4 Mt CO2e en 2025 hors puits de carbone."
+  },
+  {
+   "t": "Insee, Niveau de formation (sortants précoces)",
+   "u": "https://www.insee.fr/fr/statistiques/8992675",
+   "d": "Source officielle : 7,2 % de sortants précoces en 2025, 7,9 % en 2024 (7 décembre 2026)."
+  },
+  {
+   "t": "Ministère de l'Éducation nationale (DEPP), L'état de l'École 2026 (PDF)",
+   "u": "https://www.education.gouv.fr/sites/default/files/document/l-tat-de-l-cole-2026-523020.pdf",
+   "d": "Recoupement : 7 % de sortants précoces en 2025."
+  },
+  {
+   "t": "Irena, Near-700 GW surge in 2025 proves renewable energy resilience (communiqué)",
+   "u": "https://www.zawya.com/en/press-release/research-and-studies/near-700-gw-surge-in-2025-proves-renewable-energy-resilience-dize36ne",
+   "d": "Source officielle : 692 GW ajoutés en 2025, +15,5 %, 5 149 GW au total."
+  },
+  {
+   "t": "Anadolu Agency, Global renewable capacity up 15.5% with record growth, IRENA says",
+   "u": "https://www.aa.com.tr/en/energy/renewable/global-renewable-capacity-up-155-with-record-growth-irena-says/56030",
+   "d": "Recoupement : 692 GW, dont 511 GW de solaire et 159 GW d'éolien (1er avril 2026)."
+  }
+ ],
+ "caveat": "Les années de référence diffèrent selon les chiffres : 2025 face à 2024 pour la plupart des bilans annuels publiés en 2026, janvier à novembre 2026 pour le cinéma, premier semestre 2026 pour l'électricité. Plusieurs valeurs sont provisoires et peuvent être révisées."
+},
+{
  "date": "2026-12-29",
  "kind": "bars",
  "theme": "Santé",
@@ -17,9 +248,9 @@ window.DAYS=[
   "Douanes (DGDDI)",
   "Nomenclature des prix de vente au détail des tabacs au 1er janvier 2027"
  ],
- "title": "Tabac 2027 : le Marlboro passe à 14 €",
- "lede": "Au 1er janvier, le paquet prend jusqu'à 1,40 € de plus.",
- "card": "Prix du tabac au 1er janvier 2027 : Marlboro à 14 €",
+ "title": "Le paquet de Marlboro passe à 14 € en 2027",
+ "lede": "Au 1er janvier, certains paquets prennent jusqu'à 1,40 € de plus.",
+ "card": "Prix du tabac au 1er janvier 2027 : le Marlboro passe à 14 €",
  "ig": {
   "ro": [
    [
@@ -37,7 +268,7 @@ window.DAYS=[
   ],
   "chartCaption": "Prix de vente d'un paquet de 20 cigarettes en France hors outre-mer, en euros : prix en vigueur fin 2026 (pointillé) et au 1er janvier 2027 (barre), pour dix marques courantes.",
   "big": "14 €",
-  "bigLabel": "le prix du paquet de 20 Marlboro Red ou Gold au 1er janvier 2027, contre 13,50 € en 2026.",
+  "bigLabel": "Le paquet de 20 Marlboro coûte 14 € au 1er janvier 2027, contre 13,50 € en 2026.",
   "why": "Un paquet par jour coûtera 5 110 € sur l'année, soit 182,50 € de plus. Sur un paquet à 13,50 €, l'État prélève plus de 11 € en accise et en TVA, selon les douanes."
  },
  "data": {
@@ -122,7 +353,7 @@ window.DAYS=[
   "La hausse est continue depuis des années. D'après l'Observatoire français des drogues et des tendances addictives (OFDT), le prix moyen du paquet de la marque la plus vendue est passé de 7,05 € en 2017 à 9,95 € en 2020, puis 10,92 € en 2023, soit près de 49 % de plus en six ans. Le programme national de lutte contre le tabac visait un paquet à 13 € en 2027 : pour le Marlboro, ce seuil est déjà dépassé.",
   "Depuis la loi de financement de la sécurité sociale pour 2023, les taxes sur le tabac sont indexées sur l'inflation, rappelle l'OFDT. La part fixe de l'accise est ainsi passée de 68,10 € pour 1 000 cigarettes en 2023 à 73,30 € en 2026, selon les douanes, soit 7,6 % de plus. Chaque hausse de taxe se répercute ensuite sur le prix demandé aux fumeurs.",
   {
-   "h": "Et ailleurs en Europe ?"
+   "h": "Le tabac est-il plus taxé en France qu'ailleurs en Europe ?"
   },
   "La France fait partie des pays qui taxent le plus le tabac en Europe. Selon les données de la Commission européenne compilées par la Tax Foundation, l'accise moyenne sur un paquet de 20 cigarettes atteignait 8,09 € en France au 1er janvier 2026. C'est moins qu'en Irlande, le pays de l'Union qui taxe le plus les cigarettes, avec 10,71 € par paquet. La Tax Foundation souligne que ces écarts de taxes d'un pays à l'autre alimentent les achats à l'étranger et le marché parallèle.",
   "Ces prix ne disent pas tout. Ils valent pour la France hors outre-mer, où les règles et les tarifs sont différents, et ils ne concernent que les références citées : la nomenclature officielle en compte plusieurs centaines. Ils ne disent pas non plus combien de personnes fument, ni combien elles achètent réellement en bureau de tabac. L'OFDT relevait par exemple que les ventes de cigarettes du réseau des buralistes avaient reculé de 7,5 % en 2023, à nombre de jours équivalent, avec 29 122 tonnes vendues."
@@ -173,8 +404,8 @@ window.DAYS=[
   "Insee",
   "Insee Première n° 2110, la consommation des ménages en 2025"
  ],
- "title": "Le logement, 28 % du budget des ménages",
- "lede": "Loyers, énergie, eau : 433 milliards d'euros dépensés en 2025.",
+ "title": "Le logement absorbe 28 % du budget des ménages",
+ "lede": "Loyers, énergie et eau ont coûté 433 milliards d'euros aux ménages.",
  "card": "Logement : 28 % de la consommation des ménages en 2025",
  "ig": {
   "ro": [
@@ -193,8 +424,8 @@ window.DAYS=[
   ],
   "chartCaption": "Répartition des 1 545,9 milliards d'euros de dépense de consommation des ménages en France en 2025, par poste (comptes nationaux provisoires de l'Insee).",
   "big": "28 %",
-  "bigLabel": "de la dépense de consommation des ménages est partie dans le logement, l'eau et l'énergie en 2025 : 433 milliards d'euros.",
-  "why": "C'est plus que les transports (12,6 %) et l'alimentation (12,5 %) réunis. Et depuis 2019, les dépenses au restaurant et à l'hôtel ont bondi de 23 % en volume, quand celles d'alcool et de tabac ont chuté de 15,5 %."
+  "bigLabel": "En 2025, le logement, l'eau et l'énergie ont pris 28 % des dépenses des ménages.",
+  "why": "Le logement pèse plus que les transports (12,6 %) et l'alimentation (12,5 %) réunis. Depuis 2019, les dépenses au restaurant et à l'hôtel ont bondi de 23 % en volume, quand celles d'alcool et de tabac ont chuté de 15,5 %."
  },
  "data": {
   "unit": "milliards d'euros",
@@ -241,18 +472,18 @@ window.DAYS=[
  },
  "prose": [
   {
-   "h": "Logement : quelle part du budget en 2025 ?"
+   "h": "Quelle part de leur budget les ménages consacrent-ils au logement ?"
   },
   "En 2025, les ménages en France ont dépensé 1 545,9 milliards d'euros pour leur consommation, selon les comptes nationaux provisoires publiés par l'Insee en juin 2026 (Insee Première n° 2110). Le premier poste, et de loin, c'est le logement : loyers, eau, électricité, gaz et autres combustibles ont représenté 433 milliards d'euros, soit 28 % du total. Plus d'un euro sur quatre dépensé par les ménages sert donc à se loger, se chauffer et s'éclairer.",
   "Derrière, les transports pèsent 194,9 milliards d'euros (12,6 %) et l'alimentation et les boissons non alcoolisées 192,8 milliards (12,5 %). À eux deux, ces postes restent en dessous du logement seul. Suivent les restaurants et l'hébergement (141 milliards, 9,1 %), les assurances et services financiers (121,3 milliards, 7,8 %) et les loisirs, le sport et la culture (107,9 milliards, 7 %). Les habits et chaussures ne représentent plus que 2,8 % du budget, l'enseignement 0,8 %.",
   "La santé ne pèse que 3,9 % de la dépense des ménages, avec 61 milliards d'euros. La raison est connue : l'Insee rappelle que les dépenses payées par les ménages, avant remboursement des mutuelles, ne représentent que 21,5 % de leur consommation de santé. Le reste est financé par les administrations publiques et n'apparaît donc pas dans ce budget.",
   {
-   "h": "Pourquoi le logement pèse-t-il autant ?"
+   "h": "Pourquoi le logement pèse-t-il autant dans le budget ?"
   },
   "En 2025, la dépense de logement a progressé de 1 % en volume, et ses prix de 1,2 %, selon l'Insee. L'énergie n'est pas en cause cette année : les prix de l'électricité et du gaz ont baissé de 3 % après avoir bondi de 12,4 % en 2024, et les dépenses d'électricité, de gaz et de combustibles sont restées quasi stables (+0,4 %). Ce sont plutôt les loyers qui pèsent : d'après le compte du logement du SDES, le service statistique du ministère, ils ont augmenté de 2,9 % en 2025.",
   "Le SDES, qui compte les dépenses de logement de façon plus large, arrive au même ordre de grandeur : 621 milliards d'euros en 2025, dont 470 milliards de dépenses courantes (loyers, charges, énergie, entretien), soit 28 % de la consommation des ménages, une part en hausse de 0,2 point en un an. Selon le SDES, le poids du logement dans le budget a plus que doublé depuis les années 1960.",
   {
-   "h": "Qu'est-ce qui a changé depuis 2019 ?"
+   "h": "Comment les dépenses des ménages ont-elles changé depuis 2019 ?"
   },
   "Par rapport à 2019, avant la crise sanitaire, le panier des ménages s'est transformé. En volume, c'est-à-dire une fois l'effet des prix retiré, les dépenses de restaurants et d'hébergement ont grimpé de 23 %, celles d'information et de communication (téléphone, internet, ordinateurs) de 20,7 % et celles de santé de 16,5 %. Le logement progresse de 6,4 %. À l'inverse, les achats d'alcool et de tabac ont chuté de 15,5 %, ceux d'habits et de chaussures de 10,6 %, et les achats alimentaires reculent de 0,4 %.",
   "Dans l'ensemble, la consommation des ménages a ralenti en 2025 : +0,4 % en volume, après +0,8 % en 2024, alors que les prix de la consommation n'ont augmenté que de 0,8 %, contre 2,2 % un an plus tôt. Les ménages ont préféré mettre de côté : leur taux d'épargne atteint 17,9 % de leur revenu disponible, contre 14,4 % en moyenne entre 2011 et 2019. Les achats de tabac, eux, ont encore baissé de 6,4 %, après −9,1 % en 2024.",
@@ -299,8 +530,8 @@ window.DAYS=[
   "Commission de régulation de l'énergie (CRE)",
   "Prix repère de vente du gaz naturel, publications mensuelles 2026-2027"
  ],
- "title": "Prix du gaz, +57 % en un an",
- "lede": "Le prix repère du gaz a bondi de 57 % en un an.",
+ "title": "Le prix du gaz a augmenté de 57 % en un an",
+ "lede": "La plupart des ménages au gaz ont une offre indexée sur le prix repère.",
  "card": "Prix du gaz : +57 % entre janvier 2026 et janvier 2027",
  "ig": {
   "ro": [
@@ -319,7 +550,7 @@ window.DAYS=[
   ],
   "chartCaption": "Prix repère de vente du gaz, moyenne TTC en euros par MWh, au 1er janvier, avril, juillet et octobre 2026, puis au 1er janvier 2027. France.",
   "big": "+57 %",
-  "bigLabel": "de hausse pour le prix repère du gaz entre janvier 2026 et janvier 2027 : de 136,88 € à 214,37 € le MWh.",
+  "bigLabel": "Le prix repère du gaz est passé de 136,88 € à 214,37 € le MWh en un an.",
   "why": "Depuis la fin des tarifs réglementés en 2023, ce prix sert de référence aux offres indexées, choisies par environ six ménages au gaz sur dix. La CRE explique la flambée par la hausse des prix sur les marchés, après la crise au Moyen-Orient."
  },
  "data": {
@@ -354,7 +585,7 @@ window.DAYS=[
   "Pour la facture de janvier, la CRE estime la hausse à 12 euros TTC en moyenne par rapport à décembre, pour les ménages dont le contrat suit ce prix repère. Ceux qui se chauffent au gaz, et en consomment donc beaucoup plus, la sentent davantage : en octobre 2026 déjà, le kilowattheure leur revenait en moyenne à 0,14557 euro TTC, avec un abonnement de 360,79 euros par an.",
   "Le prix repère n'est pas un tarif imposé. Depuis la fin des tarifs réglementés du gaz, en 2023, il sert de référence aux fournisseurs pour leurs offres indexées et aux consommateurs pour comparer les offres. Au 30 juin 2026, les ménages français détenaient 10,23 millions de contrats de gaz naturel.",
   {
-   "h": "Pourquoi le prix du gaz augmente autant ?"
+   "h": "Pourquoi le prix du gaz augmente-t-il autant ?"
   },
   "La courbe se lit en deux temps. Début 2026, le prix repère reste presque stable : 139,12 euros en avril. Puis, au 1er mai, il bondit de 15,4 %, à 160,54 euros. La CRE l'explique par la guerre en Iran et la crise au Moyen-Orient, qui ont fait monter les prix sur les marchés du gaz, jusqu'à les doubler par moments. Après un repli en juin, à 152,86 euros, il reprend 7,4 % au 1er juillet, à 164,21 euros, puis atteint 182,88 euros en octobre.",
   "En juillet, la CRE cite aussi la hausse des coûts de fourniture, notamment des certificats d'économies d'énergie, et celle du tarif d'acheminement par les réseaux de distribution. Pour janvier 2027, elle parle d'une « hausse des prix sur les marchés du gaz ». Sa présidente, Emmanuelle Wargon, relie cette tension au recul de l'offre depuis la crise dans le détroit d'Ormuz, qui complique les exportations de gaz du Qatar. Or la France importe 95 % de son gaz.",
@@ -411,8 +642,8 @@ window.DAYS=[
   "Santé publique France",
   "Bulletin infections respiratoires aiguës, bilan de la saison grippale 2025-2026"
  ],
- "title": "Grippe : 43 % des seniors pas vaccinés",
- "lede": "L'hiver dernier, 43 % des 65 ans et plus n'étaient pas vaccinés.",
+ "title": "43 % des seniors se passent du vaccin antigrippe",
+ "lede": "La vaccination des 65 ans et plus reste loin de l'objectif de 75 %.",
  "card": "Grippe : 43 % des seniors sans vaccin l'hiver dernier",
  "ig": {
   "ro": [
@@ -431,7 +662,7 @@ window.DAYS=[
   ],
   "chartCaption": "Couverture vaccinale contre la grippe en fin de campagne, en % : saison 2024-2025 (pointillé) et 2025-2026 (barre). France.",
   "big": "43 %",
-  "bigLabel": "des 65 ans et plus n'étaient pas vaccinés contre la grippe à la fin de la campagne 2025-2026.",
+  "bigLabel": "En 2025-2026, 43 % des 65 ans et plus ne se sont pas fait vacciner contre la grippe.",
   "why": "L'épidémie de grippe touche cet hiver toutes les régions de l'Hexagone. Selon Santé publique France, le vaccin évite environ 9 000 hospitalisations par an chez les 65 ans et plus, mais la couverture reste loin de l'objectif de 75 %."
  },
  "data": {
@@ -469,13 +700,13 @@ window.DAYS=[
  },
  "prose": [
   {
-   "h": "Combien de seniors vaccinés contre la grippe ?"
+   "h": "Combien de seniors se font vacciner contre la grippe ?"
   },
   "À la fin de la campagne de vaccination 2025-2026, close le 28 février 2026, 56,7 % des personnes de 65 ans et plus avaient reçu leur vaccin contre la grippe en France, selon Santé publique France. Autrement dit, 43 % ne l'avaient pas fait : autour d'une table de Noël, sur dix grands-parents, plus de quatre ont passé l'hiver sans protection.",
   "Chez les moins de 65 ans atteints d'une maladie chronique qui expose à une grippe sévère, la couverture tombe à 28,9 % : plus de sept sur dix ne sont pas vaccinés. Sur l'ensemble des personnes visées par la campagne, la couverture atteint 49,6 %, soit à peine une sur deux.",
   "C'est pourtant mieux que l'année d'avant. En 2024-2025, la couverture n'était que de 53,7 % chez les 65 ans et plus et de 25,3 % chez les moins de 65 ans à risque. Elle a donc gagné 3 points chez les seniors et 3,6 points chez les plus jeunes à risque. Mais Santé publique France rappelle que les couvertures sont globalement en baisse depuis la crise du Covid-19, et l'objectif de santé publique reste d'au moins 75 %.",
   {
-   "h": "Pourquoi la grippe inquiète cet hiver ?"
+   "h": "Pourquoi la grippe inquiète-t-elle autant cet hiver ?"
   },
   "L'épidémie de grippe 2026-2027 est bien lancée. Dans son bulletin du 23 décembre 2026, Santé publique France indique que toutes les régions de l'Hexagone sont en épidémie, la Corse étant la dernière à basculer, et Mayotte l'est depuis la mi-octobre. Le virus A(H1N1) domine, et les recours aux soins pour grippe sont en nette hausse dans toutes les classes d'âge. L'agence s'attend à une nouvelle hausse dans les deux semaines suivantes, avec un impact potentiellement important sur le système de santé.",
   "L'hiver dernier donne une idée de ce que pèse une épidémie. Celle de 2025-2026 a duré dix semaines dans l'Hexagone, de début décembre 2025 à début février 2026. Elle a entraîné environ 1,2 million de consultations chez le médecin, environ 115 000 passages aux urgences, dont 21 % suivis d'une hospitalisation, et plus de 12 000 décès en excès, toutes causes confondues. La saison précédente, 2024-2025, avait été encore plus sévère, avec près de 30 000 hospitalisations après un passage aux urgences.",
@@ -532,9 +763,9 @@ window.DAYS=[
   "Insee",
   "Note de conjoncture de mars 2025, éclairage sur la consommation des ménages pendant les fêtes"
  ],
- "title": "Noël : 78 % de livres en plus",
- "lede": "En décembre 2024, on a acheté bien plus de livres qu'en moyenne.",
- "card": "Noël : livres +78 %, les bijoux font moins rêver",
+ "title": "À Noël, on achète 78 % de livres en plus",
+ "lede": "L'effet Noël faiblit pour les bijoux et l'électronique, selon l'Insee.",
+ "card": "Noël : on achète 78 % de livres en plus",
  "ig": {
   "ro": [
    [
@@ -552,7 +783,7 @@ window.DAYS=[
   ],
   "chartCaption": "Surcroît d'achats en décembre par rapport à un mois moyen, en volume, en % : moyenne 2011-2019 (pointillé) et 2024 (barre). France.",
   "big": "+78 %",
-  "bigLabel": "En décembre 2024, les Français ont acheté 78 % de livres de plus qu'un mois moyen de l'année (en volume).",
+  "bigLabel": "En décembre 2024, les Français ont acheté 78 % de livres de plus qu'un mois moyen.",
   "why": "Parmi les produits suivis par l'Insee, le livre est celui dont les achats bondissent le plus à Noël. À l'inverse, l'effet Noël fond pour les bijoux et l'électronique, dont une partie des achats a glissé vers le Black Friday de novembre."
  },
  "data": {
@@ -612,7 +843,7 @@ window.DAYS=[
   "Pour d'autres cadeaux, l'effet Noël s'est nettement tassé. Les montres et les bijoux affichaient 93 % d'achats en plus en décembre en moyenne sur 2011-2019, contre 64 % en 2024. L'électronique est passée de 57 % à 36 % en moyenne sur 2021-2023, puis à 33 % en 2024. L'électroménager recule plus légèrement, de 21 % à 18 %.",
   "L'Insee relie ce recul de l'électronique au Black Friday, fixé au dernier vendredi de novembre. Le surplus d'achats électroniques du mois de novembre augmente depuis 2011 et, depuis 2021, il est même légèrement supérieur à celui de décembre. Une partie des cadeaux high-tech s'achète donc avant les fêtes. En 2024, le Black Friday tombait le 29 novembre, et certaines livraisons ont été comptées en décembre.",
   {
-   "h": "Que ne dit pas ce chiffre ?"
+   "h": "Que ne disent pas les chiffres de l'Insee sur Noël ?"
   },
   "Ces pourcentages comparent les achats bruts du mois de décembre à des données corrigées des variations saisonnières, issues des comptes nationaux trimestriels de l'Insee. Ils mesurent un surcroît de quantités achetées, pas un budget. Ils ne disent pas combien chaque foyer dépense pour Noël, ni le prix moyen des cadeaux, ni la part achetée en ligne.",
   "La catégorie livres compte tous les livres achetés en décembre, qu'ils soient offerts sous le sapin ou gardés pour soi. L'étude porte sur les biens : les dépenses de services, comme le restaurant ou les voyages pendant les fêtes, n'y figurent pas. Enfin, la dernière année analysée est 2024 : les mois de décembre 2025 et 2026 n'étaient pas encore étudiés dans cette publication, et elle ne compare pas la France à d'autres pays."
