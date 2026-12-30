@@ -53,8 +53,8 @@ window.EPISODES=[
    related:[]},
   {n:6,status:"en ligne",date:"2026-12-30",secs:2819,dur:"46 min",theme:"Histoire",
    title:"Pourquoi fête-t-on le nouvel an le 1er janvier ?",
-   hook:"Pourquoi l'année commence en plein hiver, alors que rien ne se passe dans le ciel.",
-   summary:"Pourquoi fête-t-on le Nouvel An en plein hiver, alors que rien ne se passe dans le ciel ? Des fêtes de Babylone au compte à rebours de Times Square, l'histoire passe par un consul romain, l'année de 445 jours de Jules César, l'édit de Roussillon de Charles IX et les dix jours supprimés par le pape Grégoire XIII. Avec, au passage, ce que dit la science sur les bonnes résolutions.",
+   hook:"Une guerre en Espagne, un roi de 14 ans et un pape expliquent cette date.",
+   summary:"Le Nouvel An tombe en plein hiver, alors que rien ne se passe dans le ciel. Des fêtes de Babylone au compte à rebours de Times Square, l'épisode passe par un consul romain, l'année de 445 jours de Jules César, l'édit de Roussillon de Charles IX et les dix jours supprimés par le pape Grégoire XIII. Avec, au passage, ce que dit la science sur les bonnes résolutions.",
    audio:"https://audio.ausha.co/9pZWjfEWdVwW.mp3",cover:"https://image.ausha.co/bj4zmsDMCteKAHufBZ5aXQ07R0UBVzH5xOfAD5hV_400x400.jpeg",
    url:"https://smartlink.ausha.co/n-importe-quoi/pourquoi-nouvel-an-janvier",
    related:[]}
