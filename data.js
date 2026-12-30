@@ -47,7 +47,7 @@ window.DAYS=[
    {
     "v": "−7 %",
     "dir": "down",
-    "w": "Prix du kWh pour les ménages",
+    "w": "Prix de l'électricité des ménages",
     "d": "Au 1er semestre 2026, un ménage payait en moyenne 24,9 centimes le kWh, taxes comprises, soit 7 % de moins qu'un an plus tôt.",
     "s": "Eurostat",
     "u": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261030-2"
